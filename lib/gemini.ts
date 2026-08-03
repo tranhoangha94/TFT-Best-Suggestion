@@ -44,5 +44,5 @@ Hãy trả lời theo cấu trúc chuẩn:
 3. 🔮 **Lựa Chọn Lõi Công Nghệ**: (Khuyên chọn lõi nào trong số các lựa chọn)
 4. 📈 **Chiến Thuật Lên Cấp & Roll Vàng**: (Khi nào lên cấp, khi nào cạn tiền/ép cấp, vị trí đứng bài chống sát thủ hoặc khống chế)
 
-Độ dài vừa phải, ngắn gọn, dùng đúng thuật ngữ ĐTCL Tiếng Việt (BiS, Reroll, Fast 8, Tanker, Carry, Anima, N.O.V.A., Stargazer, Space Groove, Conduit, Tốc Đánh, Sát Thương Phép/Vật Lý).`;
+Độ dài vừa phải, ngắn gọn, dùng đúng thuật ngữ ĐTCL Tiếng Việt (BiS, Reroll, Fast 8, Tanker, Carry, Siêu Thú, N.O.V.A., Chiêm Tinh, Hành Tinh, Dẫn Truyền, Tốc Đánh, Sát Thương Phép/Vật Lý).`;
 }

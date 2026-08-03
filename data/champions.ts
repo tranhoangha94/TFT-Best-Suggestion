@@ -1,8 +1,5 @@
 import { Champion } from '@/types';
 
-const avatar = (name: string) =>
-  `https://ddragon.leagueoflegends.com/cdn/15.14.1/img/champion/${name}.png`;
-
 export const TFT_CHAMPIONS: Champion[] = [
   // COST 1
   {
@@ -10,7 +7,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Aatrox',
     cost: 1,
     traits: ['nova', 'bastion'],
-    avatar: avatar('Aatrox'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_aatrox/hud/tft17_aatrox_square.png',
     role: 'Main Tank',
     skillName: 'Stellar Slash',
     skillDescription:
@@ -23,7 +20,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Briar',
     cost: 1,
     traits: ['anima', 'primordian', 'rogue'],
-    avatar: avatar('Briar'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_briar/hud/tft17_briar_square.png',
     role: 'Assassin / Diver',
     skillName: 'Fish Frenzy',
     skillDescription:
@@ -36,7 +33,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Caitlyn',
     cost: 1,
     traits: ['nova', 'fateweaver'],
-    avatar: avatar('Caitlyn'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_caitlyn/hud/tft17_caitlyn_square.png',
     role: 'Physical Carry',
     skillName: 'Aim For The Head',
     skillDescription:
@@ -50,7 +47,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'ChoGath',
     cost: 1,
     traits: ['dark_star', 'brawler'],
-    avatar: avatar('Chogath'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_chogath/hud/tft17_chogath_square.png',
     role: 'Main Tank',
     skillName: 'Accretion',
     skillDescription:
@@ -63,7 +60,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Ezreal',
     cost: 1,
     traits: ['timebreaker', 'sniper'],
-    avatar: avatar('Ezreal'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_ezreal/hud/tft17_ezreal_square.png',
     role: 'Physical Carry',
     skillName: 'Temporal Shot',
     skillDescription:
@@ -76,7 +73,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Leona',
     cost: 1,
     traits: ['arbiter', 'vanguard'],
-    avatar: avatar('Leona'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_leona/hud/tft17_leona_square.png',
     role: 'Main Tank',
     skillName: 'Shield of Daybreak',
     skillDescription:
@@ -89,7 +86,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Lissandra',
     cost: 1,
     traits: ['dark_star', 'shepherd', 'replicator'],
-    avatar: avatar('Lissandra'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_lissandra/hud/tft17_lissandra_square.png',
     role: 'Magic Carry',
     skillName: 'Dark Matter',
     skillDescription:
@@ -102,7 +99,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Nasus',
     cost: 1,
     traits: ['space_groove', 'vanguard'],
-    avatar: avatar('Nasus'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_nasus/hud/tft17_nasus_square.png',
     role: 'Main Tank',
     skillName: "Groovin' Susan",
     skillDescription:
@@ -115,7 +112,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Poppy',
     cost: 1,
     traits: ['meeple', 'bastion'],
-    avatar: avatar('Poppy'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_poppy/hud/tft17_poppy_square.png',
     role: 'Main Tank',
     skillName: 'Huddle Up!',
     skillDescription:
@@ -129,7 +126,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'RekSai',
     cost: 1,
     traits: ['primordian', 'brawler'],
-    avatar: avatar('RekSai'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_reksai/hud/tft17_reksai_square.png',
     role: 'Main Tank',
     skillName: 'Upheaval',
     skillDescription:
@@ -142,7 +139,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Talon',
     cost: 1,
     traits: ['stargazer', 'rogue'],
-    avatar: avatar('Talon'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_talon/hud/tft17_talon_square.png',
     role: 'Assassin / Diver',
     skillName: "Diviner's Judgment",
     skillDescription:
@@ -155,7 +152,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Teemo',
     cost: 1,
     traits: ['space_groove', 'shepherd'],
-    avatar: avatar('Teemo'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_teemo/hud/tft17_teemo_square.png',
     role: 'Magic Carry',
     skillName: 'Double Time',
     skillDescription:
@@ -169,7 +166,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'TwistedFate',
     cost: 1,
     traits: ['stargazer', 'fateweaver'],
-    avatar: avatar('TwistedFate'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_twistedfate/hud/tft17_twistedfate_square.png',
     role: 'Magic Carry',
     skillName: "Fate's Gambit",
     skillDescription:
@@ -182,7 +179,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Veigar',
     cost: 1,
     traits: ['meeple', 'replicator'],
-    avatar: avatar('Veigar'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_veigar/hud/tft17_veigar_square.png',
     role: 'Magic Carry',
     skillName: 'Meepteor Shower',
     skillDescription:
@@ -197,7 +194,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Akali',
     cost: 2,
     traits: ['nova', 'marauder'],
-    avatar: avatar('Akali'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_akali/hud/tft17_akali_square.png',
     role: 'Assassin / Diver',
     skillName: 'Star Strike',
     skillDescription:
@@ -211,7 +208,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'Belveth',
     cost: 2,
     traits: ['primordian', 'challenger', 'marauder'],
-    avatar: avatar('Belveth'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_belveth/hud/tft17_belveth_square.png',
     role: 'Physical Carry',
     skillName: 'Tidal Slashes',
     skillDescription:
@@ -224,7 +221,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Gnar',
     cost: 2,
     traits: ['meeple', 'sniper'],
-    avatar: avatar('Gnar'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_gnar/hud/tft17_gnar_square.png',
     role: 'Physical Carry',
     skillName: 'Slingshot Maneuver',
     skillDescription:
@@ -237,7 +234,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Gragas',
     cost: 2,
     traits: ['psionic', 'brawler'],
-    avatar: avatar('Gragas'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_gragas/hud/tft17_gragas_square.png',
     role: 'Main Tank',
     skillName: 'Chemical Rage',
     skillDescription:
@@ -250,7 +247,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Gwen',
     cost: 2,
     traits: ['space_groove', 'rogue'],
-    avatar: avatar('Gwen'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_gwen/hud/tft17_gwen_square.png',
     role: 'Magic Carry',
     skillName: "Dance n' Dice",
     skillDescription:
@@ -263,7 +260,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Jax',
     cost: 2,
     traits: ['stargazer', 'bastion'],
-    avatar: avatar('Jax'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_jax/hud/tft17_jax_square.png',
     role: 'Main Tank',
     skillName: 'Counter Star-ike',
     skillDescription:
@@ -276,7 +273,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Jinx',
     cost: 2,
     traits: ['anima', 'challenger'],
-    avatar: avatar('Jinx'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_jinx/hud/tft17_jinx_square.png',
     role: 'Physical Carry',
     skillName: 'Explosive Attitude',
     skillDescription:
@@ -289,7 +286,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Meepsie',
     cost: 2,
     traits: ['meeple', 'shepherd', 'voyager'],
-    avatar: 'https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=150&auto=format&fit=crop&q=80',
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_ivernminion/hud/tft17_ivernminion_square.png',
     role: 'Utility',
     skillName: 'Meep Impact',
     skillDescription:
@@ -302,7 +299,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Milio',
     cost: 2,
     traits: ['timebreaker', 'fateweaver'],
-    avatar: avatar('Milio'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_milio/hud/tft17_milio_square.png',
     role: 'Magic Carry',
     skillName: 'Mega Time Kick',
     skillDescription:
@@ -315,7 +312,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Mordekaiser',
     cost: 2,
     traits: ['dark_star', 'conduit', 'vanguard'],
-    avatar: avatar('Mordekaiser'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_mordekaiser/hud/tft17_mordekaiser_square.png',
     role: 'Main Tank',
     skillName: 'Indestructible',
     skillDescription:
@@ -328,7 +325,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Pantheon',
     cost: 2,
     traits: ['timebreaker', 'brawler', 'replicator'],
-    avatar: avatar('Pantheon'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_pantheon/hud/tft17_pantheon_square.png',
     role: 'Main Tank',
     skillName: 'Advanced Defences',
     skillDescription:
@@ -341,7 +338,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Pyke',
     cost: 2,
     traits: ['psionic', 'voyager'],
-    avatar: avatar('Pyke'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_pyke/hud/tft17_pyke_square.png',
     role: 'Assassin / Diver',
     skillName: 'Marked for Death',
     skillDescription:
@@ -354,7 +351,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Zoe',
     cost: 2,
     traits: ['arbiter', 'conduit'],
-    avatar: avatar('Zoe'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_zoe/hud/tft17_zoe_square.png',
     role: 'Magic Carry',
     skillName: 'Paddle Star',
     skillDescription:
@@ -369,7 +366,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Aurora',
     cost: 3,
     traits: ['anima', 'voyager'],
-    avatar: avatar('Aurora'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_aurora/hud/tft17_aurora_square.png',
     role: 'Magic Carry',
     skillName: 'Hopped-Up Hacks',
     skillDescription:
@@ -382,7 +379,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Diana',
     cost: 3,
     traits: ['arbiter', 'challenger'],
-    avatar: avatar('Diana'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_diana/hud/tft17_diana_square.png',
     role: 'Magic Carry',
     skillName: 'Pale Cascade',
     skillDescription:
@@ -395,7 +392,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Illaoi',
     cost: 3,
     traits: ['anima', 'shepherd', 'vanguard'],
-    avatar: avatar('Illaoi'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_illaoi/hud/tft17_illaoi_square.png',
     role: 'Main Tank',
     skillName: 'Test of Spirit',
     skillDescription:
@@ -409,7 +406,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'Kaisa',
     cost: 3,
     traits: ['dark_star', 'rogue'],
-    avatar: avatar('Kaisa'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_kaisa/hud/tft17_kaisa_square.png',
     role: 'Physical Carry',
     skillName: 'Bullet Cluster',
     skillDescription:
@@ -422,7 +419,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Lulu',
     cost: 3,
     traits: ['stargazer', 'replicator'],
-    avatar: avatar('Lulu'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_lulu/hud/tft17_lulu_square.png',
     role: 'Utility',
     skillName: "It's Raining Stars",
     skillDescription:
@@ -435,7 +432,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Maokai',
     cost: 3,
     traits: ['nova', 'brawler'],
-    avatar: avatar('Maokai'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_maokai/hud/tft17_maokai_square.png',
     role: 'Main Tank',
     skillName: 'Grasp of Convergence',
     skillDescription:
@@ -449,7 +446,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'MissFortune',
     cost: 3,
     traits: ['gun_goddess'],
-    avatar: avatar('MissFortune'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_missfortune/hud/tft17_missfortune_square.png',
     role: 'Physical Carry',
     skillName: 'Gun Goddess Arsenal',
     skillDescription:
@@ -462,7 +459,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Ornn',
     cost: 3,
     traits: ['space_groove', 'bastion'],
-    avatar: avatar('Ornn'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_ornn/hud/tft17_ornn_square.png',
     role: 'Main Tank',
     skillName: 'Disco Inferno',
     skillDescription:
@@ -475,7 +472,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Rhaast',
     cost: 3,
     traits: ['redeemer'],
-    avatar: 'https://ddragon.leagueoflegends.com/cdn/15.14.1/img/champion/Kayn.png',
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_rhaast/hud/tft17_rhaast_square.png',
     role: 'Main Tank',
     skillName: 'Divine Scythe',
     skillDescription:
@@ -488,7 +485,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Samira',
     cost: 3,
     traits: ['space_groove', 'sniper'],
-    avatar: avatar('Samira'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_samira/hud/tft17_samira_square.png',
     role: 'Physical Carry',
     skillName: 'Jump and Jive',
     skillDescription:
@@ -501,7 +498,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Urgot',
     cost: 3,
     traits: ['mecha', 'brawler', 'marauder'],
-    avatar: avatar('Urgot'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_urgot/hud/tft17_urgot_square.png',
     role: 'Physical Carry',
     skillName: 'Unstoppable Dreadnought',
     skillDescription:
@@ -514,7 +511,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Viktor',
     cost: 3,
     traits: ['psionic', 'conduit'],
-    avatar: avatar('Viktor'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_viktor/hud/tft17_viktor_square.png',
     role: 'Magic Carry',
     skillName: 'Psionic Storm',
     skillDescription:
@@ -530,7 +527,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'AurelionSol',
     cost: 4,
     traits: ['mecha', 'conduit'],
-    avatar: avatar('AurelionSol'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_aurelionsol/hud/tft17_aurelionsol_square.png',
     role: 'Magic Carry',
     skillName: 'Deathbeam',
     skillDescription:
@@ -543,7 +540,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Corki',
     cost: 4,
     traits: ['meeple', 'fateweaver'],
-    avatar: avatar('Corki'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_corki/hud/tft17_corki_square.png',
     role: 'Physical Carry',
     skillName: 'Asteroid Blaster',
     skillDescription:
@@ -556,7 +553,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Karma',
     cost: 4,
     traits: ['dark_star', 'voyager'],
-    avatar: avatar('Karma'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_karma/hud/tft17_karma_square.png',
     role: 'Magic Carry',
     skillName: 'Singularity',
     skillDescription:
@@ -569,7 +566,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Kindred',
     cost: 4,
     traits: ['nova', 'challenger'],
-    avatar: avatar('Kindred'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_kindred/hud/tft17_kindred_square.png',
     role: 'Physical Carry',
     skillName: 'Cosmic Pursuit',
     skillDescription:
@@ -582,7 +579,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'LeBlanc',
     cost: 4,
     traits: ['arbiter', 'shepherd'],
-    avatar: avatar('Leblanc'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_leblanc/hud/tft17_leblanc_square.png',
     role: 'Magic Carry',
     skillName: 'Fracture Reality',
     skillDescription:
@@ -596,7 +593,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'MasterYi',
     cost: 4,
     traits: ['psionic', 'marauder'],
-    avatar: avatar('MasterYi'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_masteryi/hud/tft17_masteryi_square.png',
     role: 'Physical Carry',
     skillName: 'Psi Strikes',
     skillDescription:
@@ -609,7 +606,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Nami',
     cost: 4,
     traits: ['space_groove', 'replicator'],
-    avatar: avatar('Nami'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_nami/hud/tft17_nami_square.png',
     role: 'Magic Carry',
     skillName: 'Bubble Pop',
     skillDescription:
@@ -623,7 +620,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'Nunu',
     cost: 4,
     traits: ['stargazer', 'vanguard'],
-    avatar: avatar('Nunu'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_nunu/hud/tft17_nunu_square.png',
     role: 'Main Tank',
     skillName: 'Calamity',
     skillDescription:
@@ -636,7 +633,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Riven',
     cost: 4,
     traits: ['timebreaker', 'rogue'],
-    avatar: avatar('Riven'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_riven/hud/tft17_riven_square.png',
     role: 'Physical Carry',
     skillName: 'Time Warp',
     skillDescription:
@@ -650,7 +647,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     engName: 'TahmKench',
     cost: 4,
     traits: ['oracle', 'brawler'],
-    avatar: avatar('TahmKench'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_tahmkench/hud/tft17_tahmkench_square.png',
     role: 'Main Tank',
     skillName: 'Tongue Lash',
     skillDescription:
@@ -663,7 +660,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Xayah',
     cost: 4,
     traits: ['stargazer', 'sniper'],
-    avatar: avatar('Xayah'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_xayah/hud/tft17_xayah_square.png',
     role: 'Physical Carry',
     skillName: 'Stellar Ricochet',
     skillDescription:
@@ -676,7 +673,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Morgana',
     cost: 4,
     traits: ['dark_lady'],
-    avatar: avatar('Morgana'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_morgana/hud/tft17_morgana_square.png',
     role: 'Main Tank',
     skillName: 'Dark Form',
     skillDescription:
@@ -691,7 +688,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Bard',
     cost: 5,
     traits: ['meeple', 'conduit'],
-    avatar: avatar('Bard'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_bard/hud/tft17_bard_square.png',
     role: 'Magic Carry',
     skillName: 'Ultra Friendly Object',
     skillDescription:
@@ -704,7 +701,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Blitzcrank',
     cost: 5,
     traits: ['space_groove', 'party_animal', 'vanguard'],
-    avatar: avatar('Blitzcrank'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_blitzcrank/hud/tft17_blitzcrank_square.png',
     role: 'Main Tank',
     skillName: 'Party Crasher',
     skillDescription:
@@ -717,7 +714,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Fiora',
     cost: 5,
     traits: ['anima', 'divine_duelist', 'marauder'],
-    avatar: avatar('Fiora'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_fiora/hud/tft17_fiora_square.png',
     role: 'Physical Carry',
     skillName: 'Perfect Bladework',
     skillDescription:
@@ -730,7 +727,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Graves',
     cost: 5,
     traits: ['factory_new'],
-    avatar: avatar('Graves'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_graves/hud/tft17_graves_square.png',
     role: 'Physical Carry',
     skillName: 'Collateral Damage',
     skillDescription:
@@ -743,7 +740,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Jhin',
     cost: 5,
     traits: ['dark_star', 'eradicator', 'sniper'],
-    avatar: avatar('Jhin'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_jhin/hud/tft17_jhin_square.png',
     role: 'Physical Carry',
     skillName: 'Space Opera',
     skillDescription:
@@ -756,7 +753,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Shen',
     cost: 5,
     traits: ['bulwark', 'timebreaker', 'bastion'],
-    avatar: avatar('Shen'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_shen/hud/tft17_shen_square.png',
     role: 'Main Tank',
     skillName: 'Reality Tear',
     skillDescription:
@@ -769,7 +766,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Sona',
     cost: 5,
     traits: ['psionic', 'commander', 'shepherd'],
-    avatar: avatar('Sona'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_sona/hud/tft17_sona_square.png',
     role: 'Magic Carry',
     skillName: 'Psionic Crush',
     skillDescription:
@@ -782,7 +779,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Vex',
     cost: 5,
     traits: ['doomer', 'stargazer'],
-    avatar: avatar('Vex'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_vex/hud/tft17_vex_square.png',
     role: 'Magic Carry',
     skillName: 'Lend Me a Hand, Shadow!',
     skillDescription:
@@ -795,7 +792,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Zed',
     cost: 5,
     traits: ['galaxy_hunter'],
-    avatar: avatar('Zed'),
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_zed/hud/tft17_zed_square.png',
     role: 'Assassin / Diver',
     skillName: 'Quantum Clone',
     skillDescription:

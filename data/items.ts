@@ -4,7 +4,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'bf_sword',
     name: 'Kiếm B.F',
-    icon: '⚔️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_bfsword.png',
     isComponent: true,
     description: '+10 Sát Thương Vật Lý',
     stats: '+10 AD',
@@ -13,7 +13,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'recurve_bow',
     name: 'Cung Gỗ',
-    icon: '🏹',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_recurvebow.png',
     isComponent: true,
     description: '+10% Tốc Độ Đánh',
     stats: '+10% AS',
@@ -22,7 +22,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'needlessly_large_rod',
     name: 'Gậy Quá Khổ',
-    icon: '🪄',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_needlesslylargerod.png',
     isComponent: true,
     description: '+10 Sức Mạnh Phép Thuật',
     stats: '+10 AP',
@@ -31,7 +31,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'tear_of_the_goddess',
     name: 'Nước Mắt Mẹ',
-    icon: '💧',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_tearofthegoddess.png',
     isComponent: true,
     description: '+15 Năng Lượng Khởi Đầu',
     stats: '+15 Mana',
@@ -40,7 +40,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'chain_vest',
     name: 'Giáp Lưới',
-    icon: '🛡️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_chainvest.png',
     isComponent: true,
     description: '+20 Giáp',
     stats: '+20 Armor',
@@ -49,7 +49,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'negatron_cloak',
     name: 'Áo Mới Bạc',
-    icon: '🧥',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_negatroncloak.png',
     isComponent: true,
     description: '+20 Kháng Phép',
     stats: '+20 MR',
@@ -58,7 +58,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'giant_belt',
     name: 'Đai Máu',
-    icon: '🪵',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_giantsbelt.png',
     isComponent: true,
     description: '+150 Máu',
     stats: '+150 HP',
@@ -67,7 +67,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'sparring_gloves',
     name: 'Găng Đấu Sĩ',
-    icon: '🥊',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_sparringgloves.png',
     isComponent: true,
     description: '+20% Tỷ Lệ Chí Mạng',
     stats: '+20% Crit',
@@ -76,7 +76,7 @@ export const TFT_COMPONENTS: Item[] = [
   {
     id: 'spatula',
     name: 'Xẻng Vàng',
-    icon: '🍳',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_spatula.png',
     isComponent: true,
     description: 'Nguyên liệu ghép Ấn Tộc Hệ đặc biệt!',
     stats: '+Special Emblem',
@@ -89,7 +89,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'infinity_edge',
     name: 'Vô Cực Kiếm',
-    icon: '🗡️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_infinityedge.png',
     isComponent: false,
     recipe: ['bf_sword', 'sparring_gloves'],
     description: 'Kỹ năng có thể gây chí mạng. Cho +35% AD và +35% Crit Rate.',
@@ -99,7 +99,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'giant_slayer',
     name: 'Diệt Khổng Lồ',
-    icon: '🏹',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_madredsbloodrazor.png',
     isComponent: false,
     recipe: ['bf_sword', 'recurve_bow'],
     description: 'Gây thêm 25% sát thương. Nếu mục tiêu có > 1750 Máu tối đa, gây thêm 60% sát thương.',
@@ -109,7 +109,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'bloodthirster',
     name: 'Huyết Kiếm',
-    icon: '🩸',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_bloodthirster.png',
     isComponent: false,
     recipe: ['bf_sword', 'negatron_cloak'],
     description: 'Hút máu toàn phần 20%. Khi máu dưới 40%, nhận lá chắn bằng 25% Máu tối đa tồn tại 5s.',
@@ -119,7 +119,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'deathblade',
     name: 'Kiếm Tử Thần',
-    icon: '⚔️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_deathblade.png',
     isComponent: false,
     recipe: ['bf_sword', 'bf_sword'],
     description: 'Tăng mạnh Sát Thương Vật Lý cho tướng carry (+55% AD). Gây thêm 8% sát thương kết liễu.',
@@ -129,7 +129,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'guinsoos_rageblade',
     name: 'Cuồng Đao Guinsoo',
-    icon: '🔥',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_guinsoosrageblade.png',
     isComponent: false,
     recipe: ['recurve_bow', 'needlessly_large_rod'],
     description: 'Mỗi đòn đánh tăng +5% Tốc Độ Đánh cộng dồn vô hạn cho đến hết giao tranh.',
@@ -139,7 +139,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'last_whisper',
     name: 'Cung Xanh',
-    icon: '🏹',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_lastwhisper.png',
     isComponent: false,
     recipe: ['recurve_bow', 'sparring_gloves'],
     description: 'Gây sát thương vật lý giảm 30% Giáp của mục tiêu trong 3 giây.',
@@ -149,7 +149,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'titan_resolve',
     name: 'Quyền Nay Thần Trận',
-    icon: '🛡️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_titansresolve.png',
     isComponent: false,
     recipe: ['recurve_bow', 'chain_vest'],
     description: 'Nhận 2% AD & 2 AP khi nhận sát thương hoặc gây chí mạng (Tối đa 25 cộng dồn). Đủ 25 dồn nhận 20 Giáp & Kháng Phép.',
@@ -161,7 +161,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'spear_of_shojin',
     name: 'Ngọn Giáo Shojin',
-    icon: '🔱',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_spearofshojin.png',
     isComponent: false,
     recipe: ['bf_sword', 'tear_of_the_goddess'],
     description: 'Mỗi đòn đánh hồi thêm 5 Năng Lượng. Tăng thêm +20 Sức Mạnh Phép Thuật & AD.',
@@ -171,7 +171,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'jeweled_gauntlet',
     name: 'Găng Bảo Thạch',
-    icon: '💎',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_jeweledgauntlet.png',
     isComponent: false,
     recipe: ['needlessly_large_rod', 'sparring_gloves'],
     description: 'Sát thương kỹ năng có thể gây chí mạng. Cho +35 AP và +35% Tỷ lệ chí mạng.',
@@ -181,7 +181,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'rabadons_deathcap',
     name: 'Mũ Phù Thủy Rabadon',
-    icon: '🧙‍♂️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_rabadonsdeathcap.png',
     isComponent: false,
     recipe: ['needlessly_large_rod', 'needlessly_large_rod'],
     description: 'Tăng cực đại Sức Mạnh Phép Thuật (+50 AP) và gây thêm 20% sát thương kỹ năng.',
@@ -191,7 +191,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'archangels_staff',
     name: 'Quyền Tiêu Phù Thủy (Quyền Trượng Thiên Thần)',
-    icon: '🪄',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_archangelsstaff.png',
     isComponent: false,
     recipe: ['needlessly_large_rod', 'tear_of_the_goddess'],
     description: 'Trong giao tranh, mỗi 5 giây nhận thêm +30 Sức Mạnh Phép Thuật.',
@@ -201,7 +201,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'blue_buff',
     name: 'Bùa Xanh',
-    icon: '🔹',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_bluebuff.png',
     isComponent: false,
     recipe: ['tear_of_the_goddess', 'tear_of_the_goddess'],
     description: 'Giảm 10 Năng Lượng tối đa của tướng. Hồi 10 Năng Lượng khi tham gia hạ gục trong 3 giây.',
@@ -211,7 +211,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'morellonomicon',
     name: 'Quỷ Thư Morello',
-    icon: '📖',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_morellonomicon.png',
     isComponent: false,
     recipe: ['needlessly_large_rod', 'giant_belt'],
     description: 'Kỹ năng gây Thiêu Đốt gây 1% Máu tối đa thành Sát Thương Chuẩn mỗi giây và giảm 33% Hồi Máu trong 10s.',
@@ -220,8 +220,8 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   },
   {
     id: 'statikk_shiv',
-    name: 'Dao Điện Statikk',
-    icon: '⚡',
+    name: 'Gậy Hư Không (Void Staff)',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_voidstaff.png',
     isComponent: false,
     recipe: ['recurve_bow', 'tear_of_the_goddess'],
     description: 'Mỗi đòn đánh thứ 3 phóng tia sét sang 4 mục tiêu, giảm 30% Kháng Phép của chúng trong 5s.',
@@ -233,7 +233,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'warmogs_armor',
     name: 'Giáp Máu Warmog',
-    icon: '💚',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_warmogsarmor.png',
     isComponent: false,
     recipe: ['giant_belt', 'giant_belt'],
     description: 'Tăng +800 Máu tối đa và cộng thêm 12% Máu tối đa.',
@@ -243,7 +243,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'bramble_vest',
     name: 'Giáp Gai',
-    icon: '🦔',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_bramblevest.png',
     isComponent: false,
     recipe: ['chain_vest', 'chain_vest'],
     description: 'Cho +55 Giáp. Giảm 8% sát thương từ đòn đánh chí mạng. Khi bị trúng đòn đánh, gây 100 sát thương phép ra xung quanh.',
@@ -253,7 +253,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'dragons_claw',
     name: 'Vuốt Rồng',
-    icon: '🐉',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_dragonsclaw.png',
     isComponent: false,
     recipe: ['negatron_cloak', 'negatron_cloak'],
     description: 'Cho +65 Kháng Phép. Mỗi 2 giây, hồi lại 5% Máu tối đa.',
@@ -263,7 +263,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'gargoyle_stoneplate',
     name: 'Thạch Anh Giáp (Giáp Thạch Anh)',
-    icon: '🗿',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_gargoylestoneplate.png',
     isComponent: false,
     recipe: ['chain_vest', 'negatron_cloak'],
     description: 'Nhận +10 Giáp và Kháng Phép với mỗi kẻ địch chọn bản thân làm mục tiêu.',
@@ -273,7 +273,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'sunfire_cape',
     name: 'Áo Mới Thái Dương',
-    icon: '☀️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_redbuff.png',
     isComponent: false,
     recipe: ['chain_vest', 'giant_belt'],
     description: 'Mỗi 2 giây, Thiêu Đốt kẻ địch trong tầm 2 ô, gây 1% Máu tối đa thành Sát Thương Chuẩn mỗi giây và giảm Hồi Máu.',
@@ -282,8 +282,8 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   },
   {
     id: 'redemption',
-    name: 'Dây Chuyện Redemption (Dây Chuyện Chuộc Tội)',
-    icon: '💚',
+    name: 'Diện Mạo Tinh Linh',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_spiritvisagerr.png',
     isComponent: false,
     recipe: ['tear_of_the_goddess', 'giant_belt'],
     description: 'Mỗi 5 giây hồi 15% Máu đã mất cho đồng minh trong tầm 1 ô và giảm 10% sát thương diện rộng nhận vào.',
@@ -293,7 +293,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'crownguard',
     name: 'Vương Miện Hộ Vệ',
-    icon: '👑',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_crownguard.png',
     isComponent: false,
     recipe: ['needlessly_large_rod', 'chain_vest'],
     description: 'Bắt đầu giao tranh: Nhận lá chắn bằng 30% Máu tối đa trong 8 giây. Khi lá chắn hết, nhận +35 AP.',
@@ -304,7 +304,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'hextech_gunblade',
     name: 'Kiếm Súng Hextech (Gunblade)',
-    icon: '🔫',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_hextechgunblade.png',
     isComponent: false,
     recipe: ['bf_sword', 'needlessly_large_rod'],
     description:
@@ -317,7 +317,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'hand_of_justice',
     name: 'Bàn Tay Lý Tưởng (Bàn Tay Công Lý)',
-    icon: '🖐️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_unstableconcoction.png',
     isComponent: false,
     recipe: ['tear_of_the_goddess', 'sparring_gloves'],
     description: 'Nhận 2 hiệu ứng: +15% AD/AP và +15% Hút máu toàn phần. Đầu giao tranh ngẫu nhiên x2 một trong hai hiệu ứng.',
@@ -327,7 +327,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'thiefs_gloves',
     name: 'Găng Đạo Tặc',
-    icon: '🥊',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_thiefsgloves.png',
     isComponent: false,
     recipe: ['sparring_gloves', 'sparring_gloves'],
     description: 'Mỗi vòng đấu nhận ngẫu nhiên 2 trang bị hoàn chỉnh phù hợp với cấp độ người chơi.',
@@ -337,7 +337,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'quicksilver',
     name: 'Áo Mới Choạng (Áo Mới Khống Chế)',
-    icon: '🌪️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_quicksilver.png',
     isComponent: false,
     recipe: ['negatron_cloak', 'sparring_gloves'],
     description: 'Miễn nhiễm với mọi hiệu ứng khống chế (CC) trong 14 giây đầu giao tranh. Tăng +30% Tốc Độ Đánh.',
@@ -347,7 +347,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
   {
     id: 'edge_of_night',
     name: 'Áo Mới Bóng Đêm',
-    icon: '🌙',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_guardianangel.png',
     isComponent: false,
     recipe: ['bf_sword', 'chain_vest'],
     description: 'Lần đầu tiên Máu xuống dưới 60%, trở nên không thể bị chọn làm mục tiêu trong 1s, giải hiệu ứng xấu và nhận 15% AS.',

@@ -4,8 +4,8 @@ export const TFT_TRAITS: Trait[] = [
   // ORIGINS
   {
     id: 'anima',
-    name: 'Anima',
-    icon: '🧬',
+    name: 'Siêu Thú',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_animatech.png',
     type: 'origin',
     description:
       'Thua trận nhận Tech (mất chuỗi càng dài càng nhiều). Hạ gục cũng sinh Tech. Đủ 100 Tech chọn Anima Weapon — vũ khí mạnh, hiệu quả cao hơn trên tướng Anima.',
@@ -18,7 +18,7 @@ export const TFT_TRAITS: Trait[] = [
   {
     id: 'nova',
     name: 'N.O.V.A.',
-    icon: '☄️',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_nova.png',
     type: 'origin',
     description:
       'Sau ~6 giây giao tranh kích hoạt Power Surge (N.O.V.A. Strike): toàn đội nhận buff chiến đấu theo từng tướng N.O.V.A.',
@@ -30,8 +30,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'stargazer',
-    name: 'Stargazer',
-    icon: '✨',
+    name: 'Chiêm Tinh',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_stargazer.png',
     type: 'origin',
     description:
       'Mỗi ván có một Chòm Sao ngẫu nhiên. Các ô hex trên board nhận buff riêng; đứng đúng hex được cường hóa.',
@@ -44,8 +44,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'space_groove',
-    name: 'Space Groove',
-    icon: '🪩',
+    name: 'Hành Tinh',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_spacegroove.png',
     type: 'origin',
     description:
       'Tướng vào The Groove nhận cộng dồn Tốc Độ Đánh và hồi máu. Nhiều đơn vị Groove = nhịp combat càng mạnh.',
@@ -60,8 +60,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'dark_star',
-    name: 'Dark Star',
-    icon: '🕳️',
+    name: 'Hắc Tinh',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_darkstar.png',
     type: 'origin',
     description:
       'Tạo hố đen nuốt kẻ địch máu thấp. Scale cao khiến Dark Star mạnh nhất trở thành Supermassive.',
@@ -75,8 +75,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'meeple',
-    name: 'Meeple',
-    icon: '🛸',
+    name: 'Tinh Linh Chuông',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_astronaut.png',
     type: 'origin',
     description:
       'Thu hút Meep cường hóa kỹ năng. Star cao + nhiều Meeple = nhiều Meep hơn; mốc cao clone Meep / triệu hồi MeepLord.',
@@ -90,8 +90,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'mecha',
-    name: 'Mecha',
-    icon: '🤖',
+    name: 'Máy Móc',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_mecha.png',
     type: 'origin',
     description:
       'Mecha biến hình Ultimate: +60% Máu, nâng cấp kỹ năng. Mỗi Mecha biến hình chiếm 2 slot và đếm x2 trait.',
@@ -104,8 +104,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'arbiter',
-    name: 'Arbiter',
-    icon: '⚖️',
+    name: 'Thần Phán',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_arbiter.png',
     type: 'origin',
     description:
       'Arbiter hỗ trợ combat và synergize mạnh với Conduit / Vanguard. Thường là xương sống các bài Zoe / LeBlanc.',
@@ -117,8 +117,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'timebreaker',
-    name: 'Timebreaker',
-    icon: '⏳',
+    name: 'Thời Không',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_timebreaker.png',
     type: 'origin',
     description:
       'Thua trận nhận free reroll; thắng trận tích XP vào Temporal Core. Bài mid-roll / Fast 8 linh hoạt.',
@@ -131,8 +131,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'psionic',
-    name: 'Psionic',
-    icon: '🧠',
+    name: 'Siêu Linh',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_psyops.png',
     type: 'origin',
     description:
       'Tộc sát thương phép / vật lý linh hoạt quanh Viktor, Master Yi, Sona — mạnh khi có item AP hoặc AD phù hợp.',
@@ -144,8 +144,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'primordian',
-    name: 'Primordian',
-    icon: '👾',
+    name: 'Tộc Thượng Cổ',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_primordian.png',
     type: 'origin',
     description:
       'Gây/nhận sát thương sinh Swarmling. Star cao = nhiều Swarmling hơn; đầu vòng có cơ hội nhận tướng 1–2 vàng.',
@@ -157,8 +157,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'shepherd',
-    name: 'Shepherd',
-    icon: '🐑',
+    name: 'Du Mục',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_shepherd.png',
     type: 'origin',
     description:
       'Triệu hồi Bia & Bayin qua Bond of the Stars. Star Shepherd càng cao, summons càng mạnh.',
@@ -171,8 +171,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'gun_goddess',
-    name: 'Gun Goddess',
-    icon: '🔫',
+    name: 'Xạ Thần',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_gungoddess.png',
     type: 'origin',
     description:
       'Trait độc quyền Miss Fortune: chọn Mode (Conduit / Challenger / Replicator) để đổi skill và tộc phụ.',
@@ -181,8 +181,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'oracle',
-    name: 'Oracle',
-    icon: '🔮',
+    name: 'Tiên Tri',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_12_arcana.png',
     type: 'origin',
     description: 'Trait độc quyền Tahm Kench — tanker hồi phục và shield theo lượng heal đã nhận.',
     color: 'from-amber-600 to-stone-800',
@@ -190,8 +190,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'dark_lady',
-    name: 'Dark Lady',
-    icon: '🌑',
+    name: 'Ác Nữ',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_darklady.png',
     type: 'origin',
     description: 'Trait độc quyền Morgana — biến hình hút máu địch và hồi máu đồng minh.',
     color: 'from-violet-700 to-black',
@@ -199,8 +199,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'doomer',
-    name: 'Doomer',
-    icon: '😈',
+    name: 'U Sầu',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_doomer.png',
     type: 'origin',
     description: 'Trait độc quyền Vex — Shadow tấn địch liên tục; Fast 9 mạnh khi có Stargazer.',
     color: 'from-slate-500 to-indigo-950',
@@ -208,8 +208,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'factory_new',
-    name: 'Factory New',
-    icon: '🛠️',
+    name: 'Tối Tân',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_factorynew.png',
     type: 'origin',
     description: 'Trait độc quyền Graves — mỗi vài vòng chọn upgrade vĩnh viễn (tank hoặc carry).',
     color: 'from-orange-400 to-amber-800',
@@ -217,8 +217,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'galaxy_hunter',
-    name: 'Galaxy Hunter',
-    icon: '🗡️',
+    name: 'Thợ Săn Vũ Trụ',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_galaxyhunter.png',
     type: 'origin',
     description: 'Trait độc quyền Zed (thường từ Hero Augment) — clone vô hạn, bài situational.',
     color: 'from-red-600 to-zinc-900',
@@ -226,8 +226,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'redeemer',
-    name: 'Redeemer',
-    icon: '🩸',
+    name: 'Chuộc Tội',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_redeemer.png',
     type: 'origin',
     description: 'Trait độc quyền Rhaast — scythe + durability, frontline vật lý linh hoạt.',
     color: 'from-red-500 to-rose-900',
@@ -235,8 +235,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'bulwark',
-    name: 'Bulwark',
-    icon: '🛡️',
+    name: 'Chiến Lũy',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_bulwark.png',
     type: 'origin',
     description: 'Trait độc quyền Shen — lá chắn + rift AS, kết hợp Timebreaker/Bastion.',
     color: 'from-blue-300 to-slate-700',
@@ -244,8 +244,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'eradicator',
-    name: 'Eradicator',
-    icon: '💀',
+    name: 'Hủy Diệt',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_singularity.png',
     type: 'origin',
     description: 'Trait phụ của Jhin — nhấn mạnh burst vật lý theo nhịp bắn cố định.',
     color: 'from-zinc-400 to-red-900',
@@ -255,8 +255,8 @@ export const TFT_TRAITS: Trait[] = [
   // CLASSES
   {
     id: 'bastion',
-    name: 'Bastion',
-    icon: '🏰',
+    name: 'Can Trường',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_9_bastion.png',
     type: 'class',
     description:
       'Nhận Giáp & Kháng Phép; nhân đôi trong ~10 giây đầu combat — frontline chuẩn meta.',
@@ -270,8 +270,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'vanguard',
-    name: 'Vanguard',
-    icon: '🛡️',
+    name: 'Tiên Phong',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_12_vanguard.png',
     type: 'class',
     description: 'Tank hàng đầu nhận Máu/lá chắn và khả năng giữ tuyến. Xương sống Zoe Reroll & Space Groove.',
     color: 'from-blue-400 to-blue-800',
@@ -283,8 +283,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'brawler',
-    name: 'Brawler',
-    icon: '👊',
+    name: 'Đấu Sĩ',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_brawler.png',
     type: 'class',
     description: 'Tăng Máu tối đa và khả năng sống sót cận chiến — Maokai, Gragas, Tahm Kench.',
     color: 'from-orange-500 to-red-700',
@@ -296,8 +296,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'conduit',
-    name: 'Conduit',
-    icon: '⚡',
+    name: 'Dẫn Truyền',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_channeler.png',
     type: 'class',
     description:
       'Dẫn nguồn sát thương phép / utility. Mốc 5 Conduit là breakpoint quan trọng của Zoe / Miss Fortune.',
@@ -310,8 +310,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'sniper',
-    name: 'Sniper',
-    icon: '🎯',
+    name: 'Bắn Tỉa',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_6_sniper.png',
     type: 'class',
     description: 'Damage Amp theo khoảng cách tới mục tiêu — Xayah, Samira, Jhin, Ezreal.',
     color: 'from-red-400 to-orange-700',
@@ -323,8 +323,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'challenger',
-    name: 'Challenger',
-    icon: '⚔️',
+    name: 'Thách Đấu',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_challenger.png',
     type: 'class',
     description: 'Tăng Tốc Độ Đánh và mobility — Kindred, Jinx, Bel\'Veth, Diana.',
     color: 'from-rose-400 to-red-700',
@@ -336,8 +336,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'marauder',
-    name: 'Marauder',
-    icon: '🔪',
+    name: 'Toán Cướp',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_16_slayer.png',
     type: 'class',
     description: 'Assassin/diver vật lý — Akali, Master Yi, Urgot. Xuyên tuyến sau.',
     color: 'from-red-600 to-zinc-800',
@@ -348,8 +348,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'rogue',
-    name: 'Rogue',
-    icon: '🥷',
+    name: 'Vô Pháp',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_rogue.png',
     type: 'class',
     description: 'Dash / reposition gây sát thương — Talon, Gwen, Riven, Kai\'Sa, Fizz.',
     color: 'from-emerald-500 to-slate-800',
@@ -360,8 +360,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'voyager',
-    name: 'Voyager',
-    icon: '🚀',
+    name: 'Viễn Chinh',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_voyager.png',
     type: 'class',
     description: 'Utility/AoE và buff phòng thủ diện rộng — Aurora, Karma, Galio, Meepsie.',
     color: 'from-cyan-300 to-indigo-600',
@@ -372,8 +372,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'fateweaver',
-    name: 'Fateweaver',
-    icon: '🎴',
+    name: 'Định Mệnh',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_fateweaver.png',
     type: 'class',
     description:
       'Skill có crit chance nội tại; nhiều Fateweaver hơn = tỉ lệ "Lucky" cao hơn (Caitlyn, Twisted Fate, Milio, Corki).',
@@ -386,8 +386,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'replicator',
-    name: 'Replicator',
-    icon: '🪞',
+    name: 'Nhân Bản',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_replicator.png',
     type: 'class',
     description: 'Clone / hiệu ứng nhân bản — Nami, Lulu, Veigar, Lissandra, Pantheon.',
     color: 'from-sky-300 to-blue-700',
@@ -398,8 +398,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'party_animal',
-    name: 'Party Animal',
-    icon: '🎉',
+    name: 'Tiệc Tùng',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_partyanimal.png',
     type: 'class',
     description: 'Trait phụ của Blitzcrank Space Groove — crowd control diện rộng + Groove.',
     color: 'from-pink-400 to-yellow-500',
@@ -407,8 +407,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'divine_duelist',
-    name: 'Divine Duelist',
-    icon: '💫',
+    name: 'Song Đấu',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_divineduelist.png',
     type: 'class',
     description: 'Trait phụ của Fiora — đánh Vital gây true damage và aura hồi máu.',
     color: 'from-amber-200 to-rose-500',
@@ -416,8 +416,8 @@ export const TFT_TRAITS: Trait[] = [
   },
   {
     id: 'commander',
-    name: 'Commander',
-    icon: '👑',
+    name: 'Chỉ Huy',
+    icon: 'https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_commander.png',
     type: 'class',
     description: 'Trait phụ của Sona — điều khiển debris Psionic và burst muộn trận.',
     color: 'from-violet-300 to-indigo-800',

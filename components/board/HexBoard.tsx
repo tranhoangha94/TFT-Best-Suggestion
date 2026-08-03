@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { HexPosition } from '@/types';
 import { getChampionById } from '@/data/champions';
 import { getItemById } from '@/data/items';
+import { AssetIcon } from '@/components/ui/AssetIcon';
 import { Sparkles, Info, Shield, Zap, Sword, Crown } from 'lucide-react';
 
 interface HexBoardProps {
@@ -129,9 +130,9 @@ export const HexBoard: React.FC<HexBoardProps> = ({
                                   <span
                                     key={idx}
                                     title={item.name}
-                                    className="w-3.5 h-3.5 sm:w-4 sm:h-4 bg-slate-950/95 border border-amber-400/80 rounded flex items-center justify-center text-[8px] sm:text-[10px] shadow-md"
+                                    className="w-3.5 h-3.5 sm:w-4 sm:h-4 bg-slate-950/95 border border-amber-400/80 rounded flex items-center justify-center overflow-hidden shadow-md"
                                   >
-                                    {item.icon}
+                                    <AssetIcon src={item.icon} alt={item.name} size={14} />
                                   </span>
                                 ) : null;
                               })}
@@ -204,7 +205,7 @@ export const HexBoard: React.FC<HexBoardProps> = ({
                             key={i}
                             className="flex items-center gap-1 bg-slate-800/90 border border-amber-500/40 px-2 py-1 rounded text-[11px]"
                           >
-                            <span>{item.icon}</span>
+                            <AssetIcon src={item.icon} alt={item.name} size={16} />
                             <span className="font-semibold text-amber-200">{item.name}</span>
                           </div>
                         ) : null;

@@ -7,6 +7,7 @@ import { getChampionById } from '@/data/champions';
 import { getItemById } from '@/data/items';
 import { getTraitById } from '@/data/traits';
 import { getAugmentById } from '@/data/augments';
+import { AssetIcon } from '@/components/ui/AssetIcon';
 import { X, Trophy, Shield, Zap, Sparkles, AlertCircle, ArrowUpRight, ChevronRight, CheckCircle2, Crosshair, HelpCircle } from 'lucide-react';
 
 interface CompDetailModalProps {
@@ -167,7 +168,7 @@ export const CompDetailModal: React.FC<CompDetailModalProps> = ({ comp, onClose,
                     return (
                       <React.Fragment key={i}>
                         <div className="flex items-center gap-2 p-2 bg-slate-900 rounded-lg border border-slate-800 shrink-0">
-                          <span className="text-xl">{itemComp.icon}</span>
+                          <AssetIcon src={itemComp.icon} alt={itemComp.name} size={24} />
                           <div>
                             <div className="text-xs font-bold text-slate-200">{itemComp.name}</div>
                             <div className="text-[10px] text-slate-400">{itemComp.stats}</div>
@@ -232,7 +233,7 @@ export const CompDetailModal: React.FC<CompDetailModalProps> = ({ comp, onClose,
                             if (!item) return null;
                             return (
                               <div key={i} className="flex items-center gap-2 p-1.5 bg-slate-900 rounded-lg border border-slate-800 text-xs">
-                                <span className="text-base">{item.icon}</span>
+                                <AssetIcon src={item.icon} alt={item.name} size={20} />
                                 <div className="flex-1">
                                   <div className="font-bold text-amber-200">{item.name}</div>
                                   <div className="text-[10px] text-slate-400">{item.description}</div>
@@ -259,7 +260,7 @@ export const CompDetailModal: React.FC<CompDetailModalProps> = ({ comp, onClose,
                     return (
                       <div key={idx} className="p-3 bg-slate-950/80 rounded-xl border border-slate-800">
                         <div className="flex items-center gap-2 mb-1.5">
-                          <span className="text-lg">{trait.icon}</span>
+                          <AssetIcon src={trait.icon} alt={trait.name} size={20} />
                           <span className="font-bold text-white text-sm">{trait.name}</span>
                           <span className="px-2 py-0.5 rounded bg-amber-500 text-slate-950 font-black text-xs">
                             {t.count} Active

@@ -5,6 +5,7 @@ import { MetaComp } from '@/types';
 import { getChampionById } from '@/data/champions';
 import { getItemById } from '@/data/items';
 import { getTraitById } from '@/data/traits';
+import { AssetIcon } from '@/components/ui/AssetIcon';
 import { Trophy, TrendingUp, TrendingDown, Minus, ArrowRight, Shield, Zap, Sparkles } from 'lucide-react';
 
 interface CompCardProps {
@@ -133,9 +134,9 @@ export const CompCard: React.FC<CompCardProps> = ({ comp, onSelectComp }) => {
                           <span
                             key={i}
                             title={item.name}
-                            className="w-3.5 h-3.5 bg-slate-950 border border-amber-400/80 rounded flex items-center justify-center text-[9px]"
+                            className="w-3.5 h-3.5 bg-slate-950 border border-amber-400/80 rounded flex items-center justify-center overflow-hidden"
                           >
-                            {item.icon}
+                            <AssetIcon src={item.icon} alt={item.name} size={12} />
                           </span>
                         ) : null;
                       })}
@@ -161,7 +162,7 @@ export const CompCard: React.FC<CompCardProps> = ({ comp, onSelectComp }) => {
                   key={idx}
                   className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-950 border border-slate-800 text-slate-300"
                 >
-                  <span>{trait.icon}</span>
+                  <AssetIcon src={trait.icon} alt={trait.name} size={14} />
                   <span className="font-bold text-amber-300">{t.count}</span>
                   <span>{trait.name}</span>
                 </span>
@@ -177,8 +178,8 @@ export const CompCard: React.FC<CompCardProps> = ({ comp, onSelectComp }) => {
             {comp.componentPriority.slice(0, 5).map((compData, i) => {
               const itemComp = getItemById(compData);
               return itemComp ? (
-                <span key={i} title={itemComp.name} className="p-1 bg-slate-950 border border-slate-800 rounded text-xs">
-                  {itemComp.icon}
+                <span key={i} title={itemComp.name} className="p-1 bg-slate-950 border border-slate-800 rounded overflow-hidden inline-flex">
+                  <AssetIcon src={itemComp.icon} alt={itemComp.name} size={16} />
                 </span>
               ) : null;
             })}

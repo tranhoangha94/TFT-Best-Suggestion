@@ -5,8 +5,8 @@ const PATCH = 'Set 17 - Patch 17.8';
 export const META_COMPS: MetaComp[] = [
   {
     id: 'anima_fiora',
-    name: '5 Anima Fiora',
-    subtitle: 'Lose-streak Tech farm → Fiora / Jinx / Aurora cap cực mạnh',
+    name: '5 Siêu Thú Fiora',
+    subtitle: 'Lose-streak farm Linh Kiện → Fiora / Jinx / Aurora cap cực mạnh',
     tier: 'S+',
     playstyle: 'Fast 8',
     difficulty: 'Khó',
@@ -87,7 +87,7 @@ export const META_COMPS: MetaComp[] = [
 
   {
     id: 'zoe_conduit_reroll',
-    name: 'Zoe Conduit Reroll',
+    name: 'Zoe Dẫn Truyền Reroll',
     subtitle: 'Zoe 3 + Leona / Morde frontline — Concentration = S+',
     tier: 'S+',
     playstyle: 'Reroll Lvl 6',
@@ -247,8 +247,8 @@ export const META_COMPS: MetaComp[] = [
 
   {
     id: 'stargazer_xayah',
-    name: 'Stargazer Xayah',
-    subtitle: 'The Mountain — Xayah Fast 8 + Constellation hex',
+    name: 'Chiêm Tinh Xayah',
+    subtitle: 'The Mountain — Xayah Fast 8 + hex Chòm Sao',
     tier: 'S',
     playstyle: 'Fast 8',
     difficulty: 'Trung Bình',
@@ -328,8 +328,8 @@ export const META_COMPS: MetaComp[] = [
 
   {
     id: 'space_groove_nami',
-    name: 'Space Groove Nami',
-    subtitle: 'Nami Fast 8 + Ornn / Blitzcrank Groove engine',
+    name: 'Hành Tinh Nami',
+    subtitle: 'Nami Fast 8 + Ornn / Blitzcrank engine Phiêu',
     tier: 'S',
     playstyle: 'Fast 8',
     difficulty: 'Khó',
@@ -409,8 +409,8 @@ export const META_COMPS: MetaComp[] = [
 
   {
     id: 'conduit_miss_fortune',
-    name: 'Conduit Miss Fortune',
-    subtitle: 'MF Mode Conduit — roll cấp 7 cùng Viktor / Ornn / Rhaast',
+    name: 'Dẫn Truyền Miss Fortune',
+    subtitle: 'MF Mode Dẫn Truyền — roll cấp 7 cùng Viktor / Ornn / Rhaast',
     tier: 'S',
     playstyle: 'Reroll Lvl 7',
     difficulty: 'Dễ',

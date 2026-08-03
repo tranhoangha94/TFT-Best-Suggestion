@@ -34,7 +34,7 @@ export function Navbar() {
                   <span className="text-amber-400">META</span>
                 </h1>
                 <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40">
-                  SET 17 - PATCH 17.8
+                  MÙA 17 THẦN KHÔNG GIAN · 17.8
                 </span>
               </div>
               <p className="text-xs text-slate-400">

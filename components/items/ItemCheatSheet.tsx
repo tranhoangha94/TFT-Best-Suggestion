@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { TFT_COMPONENTS, TFT_COMPLETED_ITEMS, getItemById } from '@/data/items';
+import { AssetIcon } from '@/components/ui/AssetIcon';
 import { Search, Hammer, Shield, Zap, Sparkles, Filter } from 'lucide-react';
 
 export const ItemCheatSheet: React.FC = () => {
@@ -87,7 +88,7 @@ export const ItemCheatSheet: React.FC = () => {
                     : 'bg-slate-950 text-slate-300 border-slate-800 hover:border-slate-700'
                 }`}
               >
-                <span className="text-2xl mb-1">{comp.icon}</span>
+                <AssetIcon src={comp.icon} alt={comp.name} size={28} className="mb-1" />
                 <span className="text-[11px] font-bold leading-tight truncate max-w-[70px]">
                   {comp.name}
                 </span>
@@ -139,8 +140,8 @@ export const ItemCheatSheet: React.FC = () => {
                 {/* Item Header */}
                 <div className="flex items-center justify-between gap-3 mb-3">
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-xl bg-slate-950 border border-amber-400/80 flex items-center justify-center text-xl shadow-inner">
-                      {item.icon}
+                    <div className="w-10 h-10 rounded-xl bg-slate-950 border border-amber-400/80 flex items-center justify-center shadow-inner overflow-hidden">
+                      <AssetIcon src={item.icon} alt={item.name} size={28} />
                     </div>
                     <div>
                       <h4 className="font-extrabold text-white text-sm">{item.name}</h4>
@@ -155,11 +156,11 @@ export const ItemCheatSheet: React.FC = () => {
                     <span className="text-slate-400 text-[10px] font-semibold uppercase">Công Thức:</span>
                     <div className="flex items-center gap-1.5 font-bold text-slate-200">
                       <span className="flex items-center gap-1 bg-slate-900 px-2 py-0.5 rounded border border-slate-800">
-                        {recipeA.icon} {recipeA.name}
+                        <AssetIcon src={recipeA.icon} alt={recipeA.name} size={16} /> {recipeA.name}
                       </span>
                       <span className="text-amber-400 font-extrabold">+</span>
                       <span className="flex items-center gap-1 bg-slate-900 px-2 py-0.5 rounded border border-slate-800">
-                        {recipeB.icon} {recipeB.name}
+                        <AssetIcon src={recipeB.icon} alt={recipeB.name} size={16} /> {recipeB.name}
                       </span>
                     </div>
                   </div>

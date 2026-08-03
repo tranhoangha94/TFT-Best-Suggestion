@@ -1,0 +1,155 @@
+﻿count 154
+TFT17_Aatrox | Aatrox | /lol-game-data/assets/ASSETS/Characters/TFT17_Aatrox/HUD/TFT17_Aatrox_Square.TFT_Set17.png
+TFT17_Aatrox | Aatrox | /lol-game-data/assets/ASSETS/Characters/TFT17_Aatrox/HUD/TFT17_Aatrox_Square.TFT_Set17.png
+TFT17_Akali | Akali | /lol-game-data/assets/ASSETS/Characters/TFT17_Akali/HUD/TFT17_Akali_Square.TFT_Set17.png
+TFT17_Akali | Akali | /lol-game-data/assets/ASSETS/Characters/TFT17_Akali/HUD/TFT17_Akali_Square.TFT_Set17.png
+TFT17_AnimaSquadProp | Shimmer Vial | /lol-game-data/assets/ASSETS/Characters/TFT13_Lieutenant/HUD/TFT13_Lieutenant_Square.png
+TFT17_AnimaSquadProp | Shimmer Vial | /lol-game-data/assets/ASSETS/Characters/TFT13_Lieutenant/HUD/TFT13_Lieutenant_Square.png
+TFT17_AurelionSol | Aurelion Sol | /lol-game-data/assets/ASSETS/Characters/TFT17_AurelionSol/HUD/TFT17_AurelionSol_Square.TFT_Set17.png
+TFT17_AurelionSol | Aurelion Sol | /lol-game-data/assets/ASSETS/Characters/TFT17_AurelionSol/HUD/TFT17_AurelionSol_Square.TFT_Set17.png
+TFT17_Aurora | Aurora | /lol-game-data/assets/ASSETS/Characters/TFT17_Aurora/HUD/TFT17_Aurora_Square.TFT_Set17.png
+TFT17_Aurora | Aurora | /lol-game-data/assets/ASSETS/Characters/TFT17_Aurora/HUD/TFT17_Aurora_Square.TFT_Set17.png
+TFT17_Bard | Bard | /lol-game-data/assets/ASSETS/Characters/TFT17_Bard/HUD/TFT17_Bard_Square.TFT_Set17.png
+TFT17_Bard | Bard | /lol-game-data/assets/ASSETS/Characters/TFT17_Bard/HUD/TFT17_Bard_Square.TFT_Set17.png
+TFT17_BardFollower | Meeplord | /lol-game-data/assets/ASSETS/Characters/TFT_ItemUnknown/Skins/Skin0/TFT_Item_Unknown.png
+TFT17_BardFollower | Meeplord | /lol-game-data/assets/ASSETS/Characters/TFT_ItemUnknown/Skins/Skin0/TFT_Item_Unknown.png
+TFT17_Belveth | Bel'Veth | /lol-game-data/assets/ASSETS/Characters/TFT17_Belveth/HUD/TFT17_Belveth_Square.TFT_Set17.png
+TFT17_Belveth | Bel'Veth | /lol-game-data/assets/ASSETS/Characters/TFT17_Belveth/HUD/TFT17_Belveth_Square.TFT_Set17.png
+TFT17_Blitzcrank | Blitzcrank | /lol-game-data/assets/ASSETS/Characters/TFT17_Blitzcrank/HUD/TFT17_Blitzcrank_Square.TFT_Set17.png
+TFT17_Blitzcrank | Blitzcrank | /lol-game-data/assets/ASSETS/Characters/TFT17_Blitzcrank/HUD/TFT17_Blitzcrank_Square.TFT_Set17.png
+TFT17_Briar | Briar | /lol-game-data/assets/ASSETS/Characters/TFT17_Briar/HUD/TFT17_Briar_Square.TFT_Set17.png
+TFT17_Briar | Briar | /lol-game-data/assets/ASSETS/Characters/TFT17_Briar/HUD/TFT17_Briar_Square.TFT_Set17.png
+TFT17_Caitlyn | Caitlyn | /lol-game-data/assets/ASSETS/Characters/TFT17_Caitlyn/HUD/TFT17_Caitlyn_Square.TFT_Set17.png
+TFT17_Caitlyn | Caitlyn | /lol-game-data/assets/ASSETS/Characters/TFT17_Caitlyn/HUD/TFT17_Caitlyn_Square.TFT_Set17.png
+TFT17_Chogath | Cho'Gath | /lol-game-data/assets/ASSETS/Characters/TFT17_Chogath/HUD/TFT17_Chogath_Square.TFT_Set17.png
+TFT17_Chogath | Cho'Gath | /lol-game-data/assets/ASSETS/Characters/TFT17_Chogath/HUD/TFT17_Chogath_Square.TFT_Set17.png
+TFT17_Corki | Corki | /lol-game-data/assets/ASSETS/Characters/TFT17_Corki/HUD/TFT17_Corki_Square.TFT_Set17.png
+TFT17_Corki | Corki | /lol-game-data/assets/ASSETS/Characters/TFT17_Corki/HUD/TFT17_Corki_Square.TFT_Set17.png
+TFT17_DRXTracker | N.O.V.A. Team Attack | /lol-game-data/assets/ASSETS/Characters/TFT17_DRXTracker/Skins/Base/DamageUI_Icon/TFT17_NOVA_Square.TFT_Set17.png
+TFT17_DRXTracker | N.O.V.A. Team Attack | /lol-game-data/assets/ASSETS/Characters/TFT17_DRXTracker/Skins/Base/DamageUI_Icon/TFT17_NOVA_Square.TFT_Set17.png
+TFT17_DarkStarDamageTracker | Black Hole | /lol-game-data/assets/ASSETS/Characters/TFT17_AnimaSquadProp/TFT17_DarkStar_Square.png
+TFT17_DarkStarDamageTracker | Black Hole | /lol-game-data/assets/ASSETS/Characters/TFT17_AnimaSquadProp/TFT17_DarkStar_Square.png
+TFT17_DarkStar_FakeUnit | Mini Black Hole | /lol-game-data/assets/ASSETS/Characters/TFT17_AnimaSquadProp/TFT17_DarkStar_Square.png
+TFT17_DarkStar_FakeUnit | Mini Black Hole | /lol-game-data/assets/ASSETS/Characters/TFT17_AnimaSquadProp/TFT17_DarkStar_Square.png
+TFT17_Diana | Diana | /lol-game-data/assets/ASSETS/Characters/TFT17_Diana/HUD/TFT17_DianaCrop.TFT_Set17.png
+TFT17_Diana | Diana | /lol-game-data/assets/ASSETS/Characters/TFT17_Diana/HUD/TFT17_DianaCrop.TFT_Set17.png
+TFT17_Enemy_Aatrox | Apex Primordian | /lol-game-data/assets/ASSETS/Characters/TFT17_Enemy_Aatrox/HUD/TFT17_Enemy_Aatrox_Square.TFT_Set17.png
+TFT17_Enemy_Aatrox | Apex Primordian | /lol-game-data/assets/ASSETS/Characters/TFT17_Enemy_Aatrox/HUD/TFT17_Enemy_Aatrox_Square.TFT_Set17.png
+TFT17_Ezreal | Ezreal | /lol-game-data/assets/ASSETS/Characters/TFT17_Ezreal/HUD/TFT17_Ezreal_Square.TFT_Set17.png
+TFT17_Ezreal | Ezreal | /lol-game-data/assets/ASSETS/Characters/TFT17_Ezreal/HUD/TFT17_Ezreal_Square.TFT_Set17.png
+TFT17_Fiora | Fiora | /lol-game-data/assets/ASSETS/Characters/TFT17_Fiora/HUD/TFT17_Fiora_Square.TFT_Set17.png
+TFT17_Fiora | Fiora | /lol-game-data/assets/ASSETS/Characters/TFT17_Fiora/HUD/TFT17_Fiora_Square.TFT_Set17.png
+TFT17_Fizz | Fizz | /lol-game-data/assets/ASSETS/Characters/TFT17_Fizz/HUD/TFT17_Fizz_Square.TFT_Set17.png
+TFT17_Fizz | Fizz | /lol-game-data/assets/ASSETS/Characters/TFT17_Fizz/HUD/TFT17_Fizz_Square.TFT_Set17.png
+TFT17_Galio | The Mighty Mech | /lol-game-data/assets/ASSETS/Characters/TFT17_Galio/HUD/TFT17_Galio_Square.TFT_Set17.png
+TFT17_Galio | The Mighty Mech | /lol-game-data/assets/ASSETS/Characters/TFT17_Galio/HUD/TFT17_Galio_Square.TFT_Set17.png
+TFT17_Gnar | Gnar | /lol-game-data/assets/ASSETS/Characters/TFT17_Gnar/HUD/TFT17_Gnar_Square.TFT_Set17.png
+TFT17_Gnar | Gnar | /lol-game-data/assets/ASSETS/Characters/TFT17_Gnar/HUD/TFT17_Gnar_Square.TFT_Set17.png
+TFT17_God_Ahri | Garen | /lol-game-data/assets/ASSETS/Characters/TFT_ItemUnknown/Skins/Skin0/TFT_Item_Unknown.png
+TFT17_God_Ahri | Garen | /lol-game-data/assets/ASSETS/Characters/TFT_ItemUnknown/Skins/Skin0/TFT_Item_Unknown.png
+TFT17_Gragas | Gragas | /lol-game-data/assets/ASSETS/Characters/TFT17_Gragas/HUD/TFT17_Gragas_Square.TFT_Set17.png
+TFT17_Gragas | Gragas | /lol-game-data/assets/ASSETS/Characters/TFT17_Gragas/HUD/TFT17_Gragas_Square.TFT_Set17.png
+TFT17_Graves | Graves | /lol-game-data/assets/ASSETS/Characters/TFT17_Graves/HUD/TFT17_Graves_Square.TFT_Set17.png
+TFT17_Graves | Graves | /lol-game-data/assets/ASSETS/Characters/TFT17_Graves/HUD/TFT17_Graves_Square.TFT_Set17.png
+TFT17_Gwen | Gwen | /lol-game-data/assets/ASSETS/Characters/TFT17_Gwen/HUD/TFT17_Gwen_Square.TFT_Set17.png
+TFT17_Gwen | Gwen | /lol-game-data/assets/ASSETS/Characters/TFT17_Gwen/HUD/TFT17_Gwen_Square.TFT_Set17.png
+TFT17_Illaoi | Illaoi | /lol-game-data/assets/ASSETS/Characters/TFT17_Illaoi/HUD/TFT17_Illaoi_Square.TFT_Set17.png
+TFT17_Illaoi | Illaoi | /lol-game-data/assets/ASSETS/Characters/TFT17_Illaoi/HUD/TFT17_Illaoi_Square.TFT_Set17.png
+TFT17_IvernMinion | Meepsie | /lol-game-data/assets/ASSETS/Characters/TFT17_IvernMinion/HUD/TFT17_IvernMinion_Square.TFT_Set17.png
+TFT17_IvernMinion | Meepsie | /lol-game-data/assets/ASSETS/Characters/TFT17_IvernMinion/HUD/TFT17_IvernMinion_Square.TFT_Set17.png
+TFT17_Jax | Jax | /lol-game-data/assets/ASSETS/Characters/TFT17_Jax/HUD/TFT17_Jax_Square.TFT_Set17.png
+TFT17_Jax | Jax | /lol-game-data/assets/ASSETS/Characters/TFT17_Jax/HUD/TFT17_Jax_Square.TFT_Set17.png
+TFT17_Jhin | Jhin | /lol-game-data/assets/ASSETS/Characters/TFT17_Jhin/HUD/TFT17_Jhin_Square.TFT_Set17.png
+TFT17_Jhin | Jhin | /lol-game-data/assets/ASSETS/Characters/TFT17_Jhin/HUD/TFT17_Jhin_Square.TFT_Set17.png
+TFT17_Jinx | Jinx | /lol-game-data/assets/ASSETS/Characters/TFT17_Jinx/HUD/TFT17_Jinx_Square.TFT_Set17.png
+TFT17_Jinx | Jinx | /lol-game-data/assets/ASSETS/Characters/TFT17_Jinx/HUD/TFT17_Jinx_Square.TFT_Set17.png
+TFT17_Kaisa | Kai'Sa | /lol-game-data/assets/ASSETS/Characters/TFT17_Kaisa/HUD/TFT17_Kaisa_Square.TFT_Set17.png
+TFT17_Kaisa | Kai'Sa | /lol-game-data/assets/ASSETS/Characters/TFT17_Kaisa/HUD/TFT17_Kaisa_Square.TFT_Set17.png
+TFT17_Karma | Karma | /lol-game-data/assets/ASSETS/Characters/TFT17_Karma/HUD/TFT17_Karma_Square.TFT_Set17.png
+TFT17_Karma | Karma | /lol-game-data/assets/ASSETS/Characters/TFT17_Karma/HUD/TFT17_Karma_Square.TFT_Set17.png
+TFT17_Kindred | Kindred | /lol-game-data/assets/ASSETS/Characters/TFT17_Kindred/HUD/TFT17_Kindred_Square.TFT_Set17.png
+TFT17_Kindred | Kindred | /lol-game-data/assets/ASSETS/Characters/TFT17_Kindred/HUD/TFT17_Kindred_Square.TFT_Set17.png
+TFT17_Leblanc | LeBlanc | /lol-game-data/assets/ASSETS/Characters/TFT17_Leblanc/HUD/TFT17_Leblanc_Square.TFT_Set17.png
+TFT17_Leblanc | LeBlanc | /lol-game-data/assets/ASSETS/Characters/TFT17_Leblanc/HUD/TFT17_Leblanc_Square.TFT_Set17.png
+TFT17_Leona | Leona | /lol-game-data/assets/ASSETS/Characters/TFT17_Leona/HUD/TFT17_Leona_Square.TFT_Set17.png
+TFT17_Leona | Leona | /lol-game-data/assets/ASSETS/Characters/TFT17_Leona/HUD/TFT17_Leona_Square.TFT_Set17.png
+TFT17_Lissandra | Lissandra | /lol-game-data/assets/ASSETS/Characters/TFT17_Lissandra/HUD/TFT17_Lissandra_Square.TFT_Set17.png
+TFT17_Lissandra | Lissandra | /lol-game-data/assets/ASSETS/Characters/TFT17_Lissandra/HUD/TFT17_Lissandra_Square.TFT_Set17.png
+TFT17_Lulu | Lulu | /lol-game-data/assets/ASSETS/Characters/TFT17_Lulu/HUD/TFT17_Lulu_Square.TFT_Set17.png
+TFT17_Lulu | Lulu | /lol-game-data/assets/ASSETS/Characters/TFT17_Lulu/HUD/TFT17_Lulu_Square.TFT_Set17.png
+TFT17_Maokai | Maokai | /lol-game-data/assets/ASSETS/Characters/TFT17_Maokai/HUD/TFT17_Maokai_Square.TFT_Set17.png
+TFT17_Maokai | Maokai | /lol-game-data/assets/ASSETS/Characters/TFT17_Maokai/HUD/TFT17_Maokai_Square.TFT_Set17.png
+TFT17_MasterYi | Master Yi | /lol-game-data/assets/ASSETS/Characters/TFT17_MasterYi/HUD/TFT17_MasterYi_Square.TFT_Set17.png
+TFT17_MasterYi | Master Yi | /lol-game-data/assets/ASSETS/Characters/TFT17_MasterYi/HUD/TFT17_MasterYi_Square.TFT_Set17.png
+TFT17_Milio | Milio | /lol-game-data/assets/ASSETS/Characters/TFT17_Milio/HUD/TFT17_Milio_Square.TFT_Set17.png
+TFT17_Milio | Milio | /lol-game-data/assets/ASSETS/Characters/TFT17_Milio/HUD/TFT17_Milio_Square.TFT_Set17.png
+TFT17_MissFortune | Miss Fortune | /lol-game-data/assets/ASSETS/Characters/TFT17_MissFortune/HUD/TFT17_MissFortune_Square.TFT_Set17.png
+TFT17_MissFortune | Miss Fortune | /lol-game-data/assets/ASSETS/Characters/TFT17_MissFortune/HUD/TFT17_MissFortune_Square.TFT_Set17.png
+TFT17_MissFortune_TraitClone | Miss Fortune | /lol-game-data/assets/ASSETS/Characters/TFT17_MissFortune/HUD/TFT17_MissFortune_Square.TFT_Set17.png
+TFT17_MissFortune_TraitClone | Miss Fortune | /lol-game-data/assets/ASSETS/Characters/TFT17_MissFortune/HUD/TFT17_MissFortune_Square.TFT_Set17.png
+TFT17_Mordekaiser | Mordekaiser | /lol-game-data/assets/ASSETS/Characters/TFT17_Mordekaiser/HUD/TFT17_Mordekaiser_Square.TFT_Set17.png
+TFT17_Mordekaiser | Mordekaiser | /lol-game-data/assets/ASSETS/Characters/TFT17_Mordekaiser/HUD/TFT17_Mordekaiser_Square.TFT_Set17.png
+TFT17_Morgana | Morgana | /lol-game-data/assets/ASSETS/Characters/TFT17_Morgana/HUD/TFT17_Morgana_Square.TFT_Set17.png
+TFT17_Morgana | Morgana | /lol-game-data/assets/ASSETS/Characters/TFT17_Morgana/HUD/TFT17_Morgana_Square.TFT_Set17.png
+TFT17_Nami | Nami | /lol-game-data/assets/ASSETS/Characters/TFT17_Nami/HUD/TFT17_Nami_Square.TFT_Set17.png
+TFT17_Nami | Nami | /lol-game-data/assets/ASSETS/Characters/TFT17_Nami/HUD/TFT17_Nami_Square.TFT_Set17.png
+TFT17_Nasus | Nasus | /lol-game-data/assets/ASSETS/Characters/TFT17_Nasus/HUD/TFT17_Nasus_Square.TFT_Set17.png
+TFT17_Nasus | Nasus | /lol-game-data/assets/ASSETS/Characters/TFT17_Nasus/HUD/TFT17_Nasus_Square.TFT_Set17.png
+TFT17_Nunu | Nunu & Willump | /lol-game-data/assets/ASSETS/Characters/TFT17_Nunu/HUD/TFT17_Nunu_Square.TFT_Set17.png
+TFT17_Nunu | Nunu & Willump | /lol-game-data/assets/ASSETS/Characters/TFT17_Nunu/HUD/TFT17_Nunu_Square.TFT_Set17.png
+TFT17_Ornn | Ornn | /lol-game-data/assets/ASSETS/Characters/TFT17_Ornn/HUD/TFT17_Ornn_Square.TFT_Set17.png
+TFT17_Ornn | Ornn | /lol-game-data/assets/ASSETS/Characters/TFT17_Ornn/HUD/TFT17_Ornn_Square.TFT_Set17.png
+TFT17_PVE_ElderDragon | Cosmic Elder Dragon | /lol-game-data/assets/ASSETS/Characters/TFT17_PVE_ElderDragon/HUD/TFT17_PVE_ElderDragon_Square.TFT_Set17.png
+TFT17_PVE_Gromp | Cosmic Gromp | /lol-game-data/assets/ASSETS/Characters/TFT17_PVE_Gromp/HUD/TFT17_PVE_Gromp_Square.TFT_Set17.png
+TFT17_PVE_Krug | Cosmic Bruiser | /lol-game-data/assets/ASSETS/Characters/TFT15_SwarmKrug/HUD/TFT15_SwarmKrug_Square.png
+TFT17_PVE_Minion | Cosmic Squid | /lol-game-data/assets/ASSETS/Characters/TFT17_PVE_Minion/HUD/TFT17_PVE_Minion_Square.TFT_Set17.png
+TFT17_PVE_Pix | Cosmic Flutterbye | /lol-game-data/assets/ASSETS/Characters/TFT17_PVE_Pix/HUD/TFT17_PVE_Pix_Square.TFT_Set17.png
+TFT17_PVE_Raptor | Cosmic Scrapper | /lol-game-data/assets/ASSETS/Characters/TFT17_PVE_Raptor/HUD/TFT17_PVE_Raptor_Square.TFT_Set17.png
+TFT17_Pantheon | Pantheon | /lol-game-data/assets/ASSETS/Characters/TFT17_Pantheon/HUD/TFT17_Pantheon_Square.TFT_Set17.png
+TFT17_Pantheon | Pantheon | /lol-game-data/assets/ASSETS/Characters/TFT17_Pantheon/HUD/TFT17_Pantheon_Square.TFT_Set17.png
+TFT17_Poppy | Poppy | /lol-game-data/assets/ASSETS/Characters/TFT17_Poppy/HUD/TFT17_Poppy_Square.TFT_Set17.png
+TFT17_Poppy | Poppy | /lol-game-data/assets/ASSETS/Characters/TFT17_Poppy/HUD/TFT17_Poppy_Square.TFT_Set17.png
+TFT17_PrimordianTracker | Swarmling Damage | /lol-game-data/assets/ASSETS/Characters/TFT17_PrimordianTracker/HUD/TFT17_PrimordianTracker_Square.TFT_Set17.png
+TFT17_PrimordianTracker | Swarmling Damage | /lol-game-data/assets/ASSETS/Characters/TFT17_PrimordianTracker/HUD/TFT17_PrimordianTracker_Square.TFT_Set17.png
+TFT17_Pyke | Pyke | /lol-game-data/assets/ASSETS/Characters/TFT17_Pyke/HUD/TFT17_Pyke_Square.TFT_Set17.png
+TFT17_Pyke | Pyke | /lol-game-data/assets/ASSETS/Characters/TFT17_Pyke/HUD/TFT17_Pyke_Square.TFT_Set17.png
+TFT17_Rammus | Rammus | /lol-game-data/assets/ASSETS/Characters/TFT17_Rammus/HUD/TFT17_Rammus_Square.TFT_Set17.png
+TFT17_Rammus | Rammus | /lol-game-data/assets/ASSETS/Characters/TFT17_Rammus/HUD/TFT17_Rammus_Square.TFT_Set17.png
+TFT17_RekSai | Rek'Sai | /lol-game-data/assets/ASSETS/Characters/TFT17_RekSai/HUD/TFT17_RekSai_Square.TFT_Set17.png
+TFT17_RekSai | Rek'Sai | /lol-game-data/assets/ASSETS/Characters/TFT17_RekSai/HUD/TFT17_RekSai_Square.TFT_Set17.png
+TFT17_Rhaast | Rhaast | /lol-game-data/assets/ASSETS/Characters/TFT17_Rhaast/HUD/TFT17_Kayn_Slay_Square.TFT_Set17.png
+TFT17_Rhaast | Rhaast | /lol-game-data/assets/ASSETS/Characters/TFT17_Rhaast/HUD/TFT17_Kayn_Slay_Square.TFT_Set17.png
+TFT17_Riven | Riven | /lol-game-data/assets/ASSETS/Characters/TFT17_Riven/HUD/TFT17_Riven_Square.TFT_Set17.png
+TFT17_Riven | Riven | /lol-game-data/assets/ASSETS/Characters/TFT17_Riven/HUD/TFT17_Riven_Square.TFT_Set17.png
+TFT17_Samira | Samira | /lol-game-data/assets/ASSETS/Characters/TFT17_Samira/HUD/TFT17_Samira_Square.TFT_Set17.png
+TFT17_Samira | Samira | /lol-game-data/assets/ASSETS/Characters/TFT17_Samira/HUD/TFT17_Samira_Square.TFT_Set17.png
+TFT17_Shen | Shen | /lol-game-data/assets/ASSETS/Characters/TFT17_Shen/HUD/TFT17_Shen_Square.TFT_Set17.png
+TFT17_Shen | Shen | /lol-game-data/assets/ASSETS/Characters/TFT17_Shen/HUD/TFT17_Shen_Square.TFT_Set17.png
+TFT17_Sona | Sona | /lol-game-data/assets/ASSETS/Characters/TFT17_Sona/HUD/TFT17_Sona_Square.TFT_Set17.png
+TFT17_Sona | Sona | /lol-game-data/assets/ASSETS/Characters/TFT17_Sona/HUD/TFT17_Sona_Square.TFT_Set17.png
+TFT17_Summon | Bia & Bayin | /lol-game-data/assets/ASSETS/Characters/TFT17_Summon/HUD/TFT17_Summon_Square.TFT_Set17.png
+TFT17_Summon | Bia & Bayin | /lol-game-data/assets/ASSETS/Characters/TFT17_Summon/HUD/TFT17_Summon_Square.TFT_Set17.png
+TFT17_TahmKench | Tahm Kench | /lol-game-data/assets/ASSETS/Characters/TFT17_TahmKench/HUD/TFT17_TahmKench_Square.TFT_Set17.png
+TFT17_TahmKench | Tahm Kench | /lol-game-data/assets/ASSETS/Characters/TFT17_TahmKench/HUD/TFT17_TahmKench_Square.TFT_Set17.png
+TFT17_Talon | Talon | /lol-game-data/assets/ASSETS/Characters/TFT17_Talon/HUD/TFT17_Talon_Square.TFT_Set17.png
+TFT17_Talon | Talon | /lol-game-data/assets/ASSETS/Characters/TFT17_Talon/HUD/TFT17_Talon_Square.TFT_Set17.png
+TFT17_Teemo | Teemo | /lol-game-data/assets/ASSETS/Characters/TFT17_Teemo/HUD/TFT17_Teemo_Square.TFT_Set17.png
+TFT17_Teemo | Teemo | /lol-game-data/assets/ASSETS/Characters/TFT17_Teemo/HUD/TFT17_Teemo_Square.TFT_Set17.png
+TFT17_TimebreakerCore | TimebreakerCore | /lol-game-data/assets/ASSETS/Characters/TFT17_TimebreakerCore/HUD/TFT17_TimebreakerCore_Square.TFT_Set17.png
+TFT17_TimebreakerCore | TimebreakerCore | /lol-game-data/assets/ASSETS/Characters/TFT17_TimebreakerCore/HUD/TFT17_TimebreakerCore_Square.TFT_Set17.png
+TFT17_TwistedFate | Twisted Fate | /lol-game-data/assets/ASSETS/Characters/TFT17_TwistedFate/HUD/TFT17_TwistedFate_Square.TFT_Set17.png
+TFT17_TwistedFate | Twisted Fate | /lol-game-data/assets/ASSETS/Characters/TFT17_TwistedFate/HUD/TFT17_TwistedFate_Square.TFT_Set17.png
+TFT17_Urgot | Urgot | /lol-game-data/assets/ASSETS/Characters/TFT17_Urgot/HUD/TFT17_Urgot_Square.TFT_Set17.png
+TFT17_Urgot | Urgot | /lol-game-data/assets/ASSETS/Characters/TFT17_Urgot/HUD/TFT17_Urgot_Square.TFT_Set17.png
+TFT17_Veigar | Veigar | /lol-game-data/assets/ASSETS/Characters/TFT17_Veigar/HUD/TFT17_Veigar_Square.TFT_Set17.png
+TFT17_Veigar | Veigar | /lol-game-data/assets/ASSETS/Characters/TFT17_Veigar/HUD/TFT17_Veigar_Square.TFT_Set17.png
+TFT17_Vex | Vex | /lol-game-data/assets/ASSETS/Characters/TFT17_Vex/HUD/TFT17_Vex_Square.TFT_Set17.png
+TFT17_Vex | Vex | /lol-game-data/assets/ASSETS/Characters/TFT17_Vex/HUD/TFT17_Vex_Square.TFT_Set17.png
+TFT17_Viktor | Viktor | /lol-game-data/assets/ASSETS/Characters/TFT17_Viktor/HUD/TFT17_Viktor_Square.TFT_Set17.png
+TFT17_Viktor | Viktor | /lol-game-data/assets/ASSETS/Characters/TFT17_Viktor/HUD/TFT17_Viktor_Square.TFT_Set17.png
+TFT17_Xayah | Xayah | /lol-game-data/assets/ASSETS/Characters/TFT17_Xayah/HUD/TFT17_Xayah_Square.TFT_Set17.png
+TFT17_Xayah | Xayah | /lol-game-data/assets/ASSETS/Characters/TFT17_Xayah/HUD/TFT17_Xayah_Square.TFT_Set17.png
+TFT17_Zed | Zed | /lol-game-data/assets/ASSETS/Characters/TFT17_Zed/HUD/TFT17_Zed_Square.TFT_Set17.png
+TFT17_Zed | Zed | /lol-game-data/assets/ASSETS/Characters/TFT17_Zed/HUD/TFT17_Zed_Square.TFT_Set17.png
+TFT17_Zoe | Zoe | /lol-game-data/assets/ASSETS/Characters/TFT17_Zoe/HUD/TFT17_Zoe_Square.TFT_Set17.png
+TFT17_Zoe | Zoe | /lol-game-data/assets/ASSETS/Characters/TFT17_Zoe/HUD/TFT17_Zoe_Square.TFT_Set17.png

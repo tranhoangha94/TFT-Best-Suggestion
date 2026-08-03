@@ -1,0 +1,214 @@
+{
+  "bf_sword": {
+    "name_id": "TFT_Item_BFSword",
+    "display": "B.F. Sword",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_bfsword.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_BFSword.png"
+  },
+  "recurve_bow": {
+    "name_id": "TFT_Item_RecurveBow",
+    "display": "Recurve Bow",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_recurvebow.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_RecurveBow.png"
+  },
+  "needlessly_large_rod": {
+    "name_id": "TFT_Item_NeedlesslyLargeRod",
+    "display": "Needlessly Large Rod",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_needlesslylargerod.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_NeedlesslyLargeRod.png"
+  },
+  "tear_of_the_goddess": {
+    "name_id": "TFT_Item_TearOfTheGoddess",
+    "display": "Tear of the Goddess",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_tearofthegoddess.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_TearOfTheGoddess.png"
+  },
+  "chain_vest": {
+    "name_id": "TFT_Item_ChainVest",
+    "display": "Chain Vest",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_chainvest.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_ChainVest.png"
+  },
+  "negatron_cloak": {
+    "name_id": "TFT_Item_NegatronCloak",
+    "display": "Negatron Cloak",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_negatroncloak.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_NegatronCloak.png"
+  },
+  "sparring_gloves": {
+    "name_id": "TFT_Item_SparringGloves",
+    "display": "Sparring Gloves",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_sparringgloves.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_SparringGloves.png"
+  },
+  "spatula": {
+    "name_id": "TFT_Item_Spatula",
+    "display": "Spatula",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_spatula.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_Spatula.png"
+  },
+  "giant_belt": {
+    "name_id": "TFT_Item_GiantsBelt",
+    "display": "Giant's Belt",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_giantsbelt.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_GiantsBelt.png"
+  },
+  "infinity_edge": {
+    "name_id": "TFT_Item_InfinityEdge",
+    "display": "Infinity Edge",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_infinityedge.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_InfinityEdge.png"
+  },
+  "giant_slayer": {
+    "name_id": "TFT_Item_MadredsBloodrazor",
+    "display": "Giant Slayer",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_madredsbloodrazor.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_MadredsBloodrazor.png"
+  },
+  "bloodthirster": {
+    "name_id": "TFT_Item_Bloodthirster",
+    "display": "Bloodthirster",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_bloodthirster.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_Bloodthirster.png"
+  },
+  "deathblade": {
+    "name_id": "TFT_Item_Deathblade",
+    "display": "Deathblade",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_deathblade.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_Deathblade.png"
+  },
+  "guinsoos_rageblade": {
+    "name_id": "TFT_Item_GuinsoosRageblade",
+    "display": "Guinsoo's Rageblade",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_guinsoosrageblade.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_GuinsoosRageblade.png"
+  },
+  "last_whisper": {
+    "name_id": "TFT_Item_LastWhisper",
+    "display": "Last Whisper",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_lastwhisper.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_LastWhisper.png"
+  },
+  "titan_resolve": {
+    "name_id": "TFT_Item_TitansResolve",
+    "display": "Titan's Resolve",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_titansresolve.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_TitansResolve.png"
+  },
+  "spear_of_shojin": {
+    "name_id": "TFT_Item_SpearOfShojin",
+    "display": "Spear of Shojin",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_spearofshojin.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_SpearOfShojin.png"
+  },
+  "jeweled_gauntlet": {
+    "name_id": "TFT_Item_JeweledGauntlet",
+    "display": "Jeweled Gauntlet",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_jeweledgauntlet.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_JeweledGauntlet.png"
+  },
+  "rabadons_deathcap": {
+    "name_id": "TFT_Item_RabadonsDeathcap",
+    "display": "Rabadon's Deathcap",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_rabadonsdeathcap.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_RabadonsDeathcap.png"
+  },
+  "archangels_staff": {
+    "name_id": "TFT_Item_ArchangelsStaff",
+    "display": "Archangel's Staff",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_archangelsstaff.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_ArchangelsStaff.png"
+  },
+  "blue_buff": {
+    "name_id": "TFT_Item_BlueBuff",
+    "display": "Blue Buff",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_bluebuff.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_BlueBuff.png"
+  },
+  "morellonomicon": {
+    "name_id": "TFT_Item_Morellonomicon",
+    "display": "Morellonomicon",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_morellonomicon.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_Morellonomicon.png"
+  },
+  "statikk_shiv": {
+    "name_id": "TFT_Item_StatikkShiv",
+    "display": "Void Staff",
+    "name_vi": "Gậy Hư Không",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_voidstaff.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_VoidStaff.png"
+  },
+  "warmogs_armor": {
+    "name_id": "TFT_Item_WarmogsArmor",
+    "display": "Warmog's Armor",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_warmogsarmor.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_WarmogsArmor.png"
+  },
+  "bramble_vest": {
+    "name_id": "TFT_Item_BrambleVest",
+    "display": "Bramble Vest",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_bramblevest.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_BrambleVest.png"
+  },
+  "dragons_claw": {
+    "name_id": "TFT_Item_DragonsClaw",
+    "display": "Dragon's Claw",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_dragonsclaw.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_DragonsClaw.png"
+  },
+  "gargoyle_stoneplate": {
+    "name_id": "TFT_Item_GargoyleStoneplate",
+    "display": "Gargoyle Stoneplate",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_gargoylestoneplate.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_GargoyleStoneplate.png"
+  },
+  "sunfire_cape": {
+    "name_id": "TFT_Item_RedBuff",
+    "display": "Sunfire Cape",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_redbuff.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_RedBuff.png"
+  },
+  "redemption": {
+    "name_id": "TFT_Item_Redemption",
+    "display": "Spirit Visage",
+    "name_vi": "Diện Mạo Tinh Linh",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_spiritvisagerr.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_SpiritVisageRR.png"
+  },
+  "crownguard": {
+    "name_id": "TFT_Item_Crownguard",
+    "display": "Crownguard",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_crownguard.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_Crownguard.png"
+  },
+  "hextech_gunblade": {
+    "name_id": "TFT_Item_HextechGunblade",
+    "display": "Hextech Gunblade",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_hextechgunblade.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_HextechGunblade.png"
+  },
+  "hand_of_justice": {
+    "name_id": "TFT_Item_UnstableConcoction",
+    "display": "Hand Of Justice",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_unstableconcoction.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_UnstableConcoction.png"
+  },
+  "thiefs_gloves": {
+    "name_id": "TFT_Item_ThiefsGloves",
+    "display": "Thief's Gloves",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_thiefsgloves.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_ThiefsGloves.png"
+  },
+  "quicksilver": {
+    "name_id": "TFT_Item_Quicksilver",
+    "display": "Quicksilver",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_quicksilver.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_Quicksilver.png"
+  },
+  "edge_of_night": {
+    "name_id": "TFT_Item_GuardianAngel",
+    "display": "Edge of Night",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft_item_guardianangel.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/Maps/TFT/Icons/Items/Hexcore/TFT_Item_GuardianAngel.png"
+  }
+}

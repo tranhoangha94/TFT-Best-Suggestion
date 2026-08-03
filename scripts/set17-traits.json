@@ -1,0 +1,212 @@
+{
+  "anima": {
+    "name_vi": "Siêu Thú",
+    "name_en": "Anima",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_animatech.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_AnimaTech.TFT_Set17.png"
+  },
+  "arbiter": {
+    "name_vi": "Thần Phán",
+    "name_en": "Arbiter",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_arbiter.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Arbiter.TFT_Set17.png"
+  },
+  "nova": {
+    "name_vi": "N.O.V.A.",
+    "name_en": "N.O.V.A.",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_nova.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_NOVA.TFT_Set17.png"
+  },
+  "stargazer": {
+    "name_vi": "Chiêm Tinh",
+    "name_en": "Stargazer",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_stargazer.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Stargazer.TFT_Set17.png"
+  },
+  "space_groove": {
+    "name_vi": "Hành Tinh",
+    "name_en": "Space Groove",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_spacegroove.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_SpaceGroove.TFT_Set17.png"
+  },
+  "dark_star": {
+    "name_vi": "Hắc Tinh",
+    "name_en": "Dark Star",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_darkstar.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_DarkStar.TFT_Set17.png"
+  },
+  "meeple": {
+    "name_vi": "Tinh Linh Chuông",
+    "name_en": "Meeple",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_astronaut.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Astronaut.TFT_Set17.png"
+  },
+  "mecha": {
+    "name_vi": "Máy Móc",
+    "name_en": "Mecha",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_mecha.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Mecha.TFT_Set17.png"
+  },
+  "primordian": {
+    "name_vi": "Tộc Thượng Cổ",
+    "name_en": "Primordian",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_primordian.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Primordian.TFT_Set17.png"
+  },
+  "psionic": {
+    "name_vi": "Siêu Linh",
+    "name_en": "Psionic",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_psyops.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_PsyOps.TFT_Set17.png"
+  },
+  "shepherd": {
+    "name_vi": "Du Mục",
+    "name_en": "Shepherd",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_shepherd.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Shepherd.TFT_Set17.png"
+  },
+  "timebreaker": {
+    "name_vi": "Thời Không",
+    "name_en": "Timebreaker",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_timebreaker.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Timebreaker.TFT_Set17.png"
+  },
+  "gun_goddess": {
+    "name_vi": "Xạ Thần",
+    "name_en": "Gun Goddess",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_gungoddess.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_GunGoddess.TFT_Set17.png"
+  },
+  "oracle": {
+    "name_vi": "Tiên Tri",
+    "name_en": "Oracle",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_12_arcana.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_12_Arcana.png"
+  },
+  "dark_lady": {
+    "name_vi": "Ác Nữ",
+    "name_en": "Dark Lady",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_darklady.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_DarkLady.TFT_Set17.png"
+  },
+  "doomer": {
+    "name_vi": "U Sầu",
+    "name_en": "Doomer",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_doomer.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Doomer.TFT_Set17.png"
+  },
+  "factory_new": {
+    "name_vi": "Tối Tân",
+    "name_en": "Factory New",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_factorynew.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_FactoryNew.TFT_Set17.png"
+  },
+  "galaxy_hunter": {
+    "name_vi": "Thợ Săn Vũ Trụ",
+    "name_en": "Galaxy Hunter",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_galaxyhunter.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_GalaxyHunter.TFT_Set17.png"
+  },
+  "redeemer": {
+    "name_vi": "Chuộc Tội",
+    "name_en": "Redeemer",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_redeemer.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Redeemer.TFT_Set17.png"
+  },
+  "bulwark": {
+    "name_vi": "Chiến Lũy",
+    "name_en": "Bulwark",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_bulwark.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Bulwark.TFT_Set17.png"
+  },
+  "eradicator": {
+    "name_vi": "Hủy Diệt",
+    "name_en": "Eradicator",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_singularity.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Singularity.TFT_Set17.png"
+  },
+  "bastion": {
+    "name_vi": "Can Trường",
+    "name_en": "Bastion",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_9_bastion.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_9_Bastion.png"
+  },
+  "vanguard": {
+    "name_vi": "Tiên Phong",
+    "name_en": "Vanguard",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_12_vanguard.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_12_Vanguard.png"
+  },
+  "brawler": {
+    "name_vi": "Đấu Sĩ",
+    "name_en": "Brawler",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_brawler.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_Brawler.png"
+  },
+  "conduit": {
+    "name_vi": "Dẫn Truyền",
+    "name_en": "Conduit",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_channeler.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Channeler.TFT_Set17.png"
+  },
+  "sniper": {
+    "name_vi": "Bắn Tỉa",
+    "name_en": "Sniper",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_6_sniper.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_6_Sniper.png"
+  },
+  "challenger": {
+    "name_vi": "Thách Đấu",
+    "name_en": "Challenger",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_challenger.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Challenger.TFT_Set17.png"
+  },
+  "marauder": {
+    "name_vi": "Toán Cướp",
+    "name_en": "Marauder",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_16_slayer.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_16_Slayer.png"
+  },
+  "rogue": {
+    "name_vi": "Vô Pháp",
+    "name_en": "Rogue",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_rogue.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Rogue.TFT_Set17.png"
+  },
+  "voyager": {
+    "name_vi": "Viễn Chinh",
+    "name_en": "Voyager",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_voyager.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Voyager.TFT_Set17.png"
+  },
+  "fateweaver": {
+    "name_vi": "Định Mệnh",
+    "name_en": "Fateweaver",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_fateweaver.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Fateweaver.TFT_Set17.png"
+  },
+  "replicator": {
+    "name_vi": "Nhân Bản",
+    "name_en": "Replicator",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_replicator.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Replicator.TFT_Set17.png"
+  },
+  "party_animal": {
+    "name_vi": "Tiệc Tùng",
+    "name_en": "Party Animal",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_partyanimal.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_PartyAnimal.TFT_Set17.png"
+  },
+  "divine_duelist": {
+    "name_vi": "Song Đấu",
+    "name_en": "Divine Duelist",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_divineduelist.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_DivineDuelist.TFT_Set17.png"
+  },
+  "commander": {
+    "name_vi": "Chỉ Huy",
+    "name_en": "Commander",
+    "icon": "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_17_commander.png",
+    "icon_path_raw": "/lol-game-data/assets/ASSETS/UX/TraitIcons/Trait_Icon_17_Commander.TFT_Set17.png"
+  }
+}

@@ -6,6 +6,7 @@ import { HexBoard } from '@/components/board/HexBoard';
 import { TFT_CHAMPIONS } from '@/data/champions';
 import { TFT_COMPLETED_ITEMS } from '@/data/items';
 import { TFT_TRAITS, getTraitById } from '@/data/traits';
+import { AssetIcon } from '@/components/ui/AssetIcon';
 import { Sparkles, Trash2, Plus, X, RefreshCw, Layers, ShieldAlert, Bot } from 'lucide-react';
 
 interface CustomBoardBuilderProps {
@@ -198,7 +199,7 @@ export const CustomBoardBuilder: React.FC<CustomBoardBuilderProps> = ({ onAskAIC
                     key={idx}
                     className="flex items-center gap-2 px-3 py-1.5 bg-slate-950 border border-slate-800 rounded-xl text-xs"
                   >
-                    <span>{trait.icon}</span>
+                    <AssetIcon src={trait.icon} alt={trait.name} size={16} />
                     <span className="font-extrabold text-amber-300">{count}</span>
                     <span className="font-bold text-white">{trait.name}</span>
                   </div>
@@ -275,7 +276,7 @@ export const CustomBoardBuilder: React.FC<CustomBoardBuilderProps> = ({ onAskAIC
                                 : 'bg-slate-950 text-slate-400 hover:text-slate-200 border border-slate-800'
                             }`}
                           >
-                            <span>{item.icon}</span>
+                            <AssetIcon src={item.icon} alt={item.name} size={16} />
                             <span className="truncate">{item.name}</span>
                           </button>
                         );
