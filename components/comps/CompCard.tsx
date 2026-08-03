@@ -98,15 +98,15 @@ export const CompCard: React.FC<CompCardProps> = ({ comp, onSelectComp }) => {
           <span className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider block mb-2">
             Tướng Cốt Lõi & Trang Bị BiS:
           </span>
-          <div className="flex flex-wrap items-center gap-2.5">
+          <div className="flex flex-wrap items-start gap-3">
             {comp.positions.map((pos, idx) => {
               const champ = getChampionById(pos.championId);
               if (!champ) return null;
 
               return (
-                <div key={idx} className="relative flex flex-col items-center">
+                <div key={idx} className="relative flex flex-col items-center w-[72px]">
                   <div
-                    className={`relative w-10 h-10 rounded-full border-2 overflow-hidden shadow-md ${
+                    className={`relative w-20 h-20 rounded-full border-2 overflow-hidden shadow-md ${
                       pos.isMainCarry
                         ? 'border-red-500 ring-2 ring-red-500/30'
                         : pos.isMainTank
@@ -116,32 +116,30 @@ export const CompCard: React.FC<CompCardProps> = ({ comp, onSelectComp }) => {
                   >
                     <img src={champ.avatar} alt={champ.name} className="w-full h-full object-cover" />
                     {pos.starLevel > 1 && (
-                      <span className="absolute top-0 right-0 bg-slate-950/90 text-amber-300 text-[9px] font-extrabold px-1 leading-none rounded-bl">
+                      <span className="absolute top-0 right-0 bg-slate-950/90 text-amber-300 text-[11px] font-extrabold px-1.5 leading-none rounded-bl">
                         ★{pos.starLevel}
                       </span>
                     )}
                   </div>
-                  <span className="text-[10px] font-medium text-slate-300 truncate max-w-[46px] mt-0.5">
+                  <span className="text-xs font-semibold text-slate-200 truncate w-full text-center mt-1">
                     {champ.name}
                   </span>
 
-                  {/* Equipped Items Bar */}
-                  {pos.items && pos.items.length > 0 && (
-                    <div className="flex gap-0.5 mt-0.5">
-                      {pos.items.map((itemId, i) => {
-                        const item = getItemById(itemId);
-                        return item ? (
-                          <span
-                            key={i}
-                            title={item.name}
-                            className="w-3.5 h-3.5 bg-slate-950 border border-amber-400/80 rounded flex items-center justify-center overflow-hidden"
-                          >
-                            <AssetIcon src={item.icon} alt={item.name} size={12} />
-                          </span>
-                        ) : null;
-                      })}
-                    </div>
-                  )}
+                  {/* Always reserve item-row height so units without BiS stay top-aligned */}
+                  <div className="flex gap-0.5 mt-1 min-h-[28px] items-center justify-center">
+                    {pos.items?.map((itemId, i) => {
+                      const item = getItemById(itemId);
+                      return item ? (
+                        <span
+                          key={i}
+                          title={item.name}
+                          className="w-7 h-7 bg-slate-950 border border-amber-400/80 rounded-md flex items-center justify-center overflow-hidden"
+                        >
+                          <AssetIcon src={item.icon} alt={item.name} size={24} />
+                        </span>
+                      ) : null;
+                    })}
+                  </div>
                 </div>
               );
             })}
@@ -162,7 +160,7 @@ export const CompCard: React.FC<CompCardProps> = ({ comp, onSelectComp }) => {
                   key={idx}
                   className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-950 border border-slate-800 text-slate-300"
                 >
-                  <AssetIcon src={trait.icon} alt={trait.name} size={14} />
+                  <AssetIcon src={trait.icon} alt={trait.name} size={18} />
                   <span className="font-bold text-amber-300">{t.count}</span>
                   <span>{trait.name}</span>
                 </span>
@@ -178,8 +176,8 @@ export const CompCard: React.FC<CompCardProps> = ({ comp, onSelectComp }) => {
             {comp.componentPriority.slice(0, 5).map((compData, i) => {
               const itemComp = getItemById(compData);
               return itemComp ? (
-                <span key={i} title={itemComp.name} className="p-1 bg-slate-950 border border-slate-800 rounded overflow-hidden inline-flex">
-                  <AssetIcon src={itemComp.icon} alt={itemComp.name} size={16} />
+                <span key={i} title={itemComp.name} className="p-1.5 bg-slate-950 border border-slate-800 rounded-md overflow-hidden inline-flex">
+                  <AssetIcon src={itemComp.icon} alt={itemComp.name} size={28} />
                 </span>
               ) : null;
             })}
