@@ -1,12 +1,14 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useEffect, useState } from 'react';
 import { Bot, Sparkles, Send, RefreshCw, X, Shield, Trophy, Zap, AlertCircle } from 'lucide-react';
 
-interface AICoachModalProps {
+interface AICoachProps {
   initialQuestion?: string;
   onClose?: () => void;
 }
 
-export const AICoachModal: React.FC<AICoachModalProps> = ({ initialQuestion = '', onClose }) => {
+export const AICoach: React.FC<AICoachProps> = ({ initialQuestion = '', onClose }) => {
   const [stage, setStage] = useState<string>('3-2');
   const [hp, setHp] = useState<string>('75');
   const [gold, setGold] = useState<string>('45');
@@ -14,6 +16,10 @@ export const AICoachModal: React.FC<AICoachModalProps> = ({ initialQuestion = ''
   const [benchItems, setBenchItems] = useState<string>('');
   const [augmentChoices, setAugmentChoices] = useState<string>('');
   const [userQuestion, setUserQuestion] = useState<string>(initialQuestion);
+
+  useEffect(() => {
+    if (initialQuestion) setUserQuestion(initialQuestion);
+  }, [initialQuestion]);
 
   const [loading, setLoading] = useState<boolean>(false);
   const [advice, setAdvice] = useState<string | null>(null);

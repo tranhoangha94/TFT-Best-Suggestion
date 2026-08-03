@@ -1,7 +1,9 @@
+"use client";
+
 import React, { useState } from 'react';
-import { HexPosition } from '../types';
-import { getChampionById } from '../data/champions';
-import { getItemById } from '../data/items';
+import { HexPosition } from '@/types';
+import { getChampionById } from '@/data/champions';
+import { getItemById } from '@/data/items';
 import { Sparkles, Info, Shield, Zap, Sword, Crown } from 'lucide-react';
 
 interface HexBoardProps {

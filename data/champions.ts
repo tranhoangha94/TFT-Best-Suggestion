@@ -1,4 +1,4 @@
-import { Champion } from '../types';
+import { Champion } from '@/types';
 
 export const TFT_CHAMPIONS: Champion[] = [
   // COST 1

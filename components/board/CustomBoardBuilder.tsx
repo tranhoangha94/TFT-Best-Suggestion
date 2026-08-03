@@ -1,9 +1,11 @@
+"use client";
+
 import React, { useState } from 'react';
-import { HexPosition } from '../types';
-import { HexBoard } from './HexBoard';
-import { TFT_CHAMPIONS } from '../data/champions';
-import { TFT_COMPLETED_ITEMS } from '../data/items';
-import { TFT_TRAITS, getTraitById } from '../data/traits';
+import { HexPosition } from '@/types';
+import { HexBoard } from '@/components/board/HexBoard';
+import { TFT_CHAMPIONS } from '@/data/champions';
+import { TFT_COMPLETED_ITEMS } from '@/data/items';
+import { TFT_TRAITS, getTraitById } from '@/data/traits';
 import { Sparkles, Trash2, Plus, X, RefreshCw, Layers, ShieldAlert, Bot } from 'lucide-react';
 
 interface CustomBoardBuilderProps {

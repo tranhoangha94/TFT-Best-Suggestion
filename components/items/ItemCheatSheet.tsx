@@ -1,5 +1,7 @@
+"use client";
+
 import React, { useState } from 'react';
-import { TFT_COMPONENTS, TFT_COMPLETED_ITEMS, getItemById } from '../data/items';
+import { TFT_COMPONENTS, TFT_COMPLETED_ITEMS, getItemById } from '@/data/items';
 import { Search, Hammer, Shield, Zap, Sparkles, Filter } from 'lucide-react';
 
 export const ItemCheatSheet: React.FC = () => {

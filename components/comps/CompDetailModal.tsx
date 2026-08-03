@@ -1,10 +1,12 @@
+"use client";
+
 import React, { useState } from 'react';
-import { MetaComp } from '../types';
-import { HexBoard } from './HexBoard';
-import { getChampionById } from '../data/champions';
-import { getItemById } from '../data/items';
-import { getTraitById } from '../data/traits';
-import { getAugmentById } from '../data/augments';
+import { MetaComp } from '@/types';
+import { HexBoard } from '@/components/board/HexBoard';
+import { getChampionById } from '@/data/champions';
+import { getItemById } from '@/data/items';
+import { getTraitById } from '@/data/traits';
+import { getAugmentById } from '@/data/augments';
 import { X, Trophy, Shield, Zap, Sparkles, AlertCircle, ArrowUpRight, ChevronRight, CheckCircle2, Crosshair, HelpCircle } from 'lucide-react';
 
 interface CompDetailModalProps {

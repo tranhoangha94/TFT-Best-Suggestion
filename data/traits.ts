@@ -1,4 +1,4 @@
-import { Trait } from '../types';
+import { Trait } from '@/types';
 
 export const TFT_TRAITS: Trait[] = [
   // ORIGINS (TỘC)

@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #020617;
+  --bg-panel: #0f172a;
+  --accent: #f59e0b;
+  --accent-soft: #fbbf24;
+  --line: #1e293b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg-deep);
+  color: var(--text);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.35s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fadeIn {
+    animation: none;
+  }
+}

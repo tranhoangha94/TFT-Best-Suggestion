@@ -1,8 +1,10 @@
+"use client";
+
 import React from 'react';
-import { MetaComp } from '../types';
-import { getChampionById } from '../data/champions';
-import { getItemById } from '../data/items';
-import { getTraitById } from '../data/traits';
+import { MetaComp } from '@/types';
+import { getChampionById } from '@/data/champions';
+import { getItemById } from '@/data/items';
+import { getTraitById } from '@/data/traits';
 import { Trophy, TrendingUp, TrendingDown, Minus, ArrowRight, Shield, Zap, Sparkles } from 'lucide-react';
 
 interface CompCardProps {

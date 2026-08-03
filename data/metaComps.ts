@@ -1,4 +1,4 @@
-import { MetaComp } from '../types';
+import { MetaComp } from '@/types';
 
 export const META_COMPS: MetaComp[] = [
   {

@@ -1,6 +1,5 @@
-{
-  "name": "DTCL Meta - Đấu Trường Chân Lý Meta & Team Builder",
-  "description": "Cẩm nang Đấu Trường Chân Lý (TFT) chuẩn nhất: Sơ đồ vị trí 28 ô hex, Tộc hệ kích hoạt, Trang bị BiS, Lõi công nghệ và Thống kê tỷ lệ thắng.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+﻿{
+  "name": "ĐTCL Meta - Đấu Trường Chân Lý Meta & Team Builder",
+  "description": "Cẩm nang Đấu Trường Chân Lý (TFT): đội hình meta mạnh nhất, sơ đồ hex 28 ô, trang bị BiS, lõi công nghệ và trợ lý AI huấn luyện.",
+  "framework": "nextjs"
 }

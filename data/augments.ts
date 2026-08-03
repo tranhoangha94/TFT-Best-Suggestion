@@ -1,4 +1,4 @@
-import { Augment } from '../types';
+import { Augment } from '@/types';
 
 export const TFT_AUGMENTS: Augment[] = [
   // SILVER (BẠC)
