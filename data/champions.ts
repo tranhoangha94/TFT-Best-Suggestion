@@ -472,7 +472,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     name: 'Rhaast',
     cost: 3,
     traits: ['redeemer'],
-    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_rhaast/hud/tft17_rhaast_square.png',
+    avatar: 'https://raw.communitydragon.org/latest/game/assets/characters/tft17_rhaast/hud/tft17_kayn_slay_square.png',
     role: 'Main Tank',
     skillName: 'Divine Scythe',
     skillDescription:

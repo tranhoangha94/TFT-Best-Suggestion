@@ -72,7 +72,14 @@ export const CHAMPION_ASSET_KEYS: Record<string, string> = {
   zed: "tft17_zed",
 };
 
+/** Overrides when CDragon square filename ≠ {character}/hud/{character}_square.png */
+const AVATAR_URL_OVERRIDES: Record<string, string> = {
+  rhaast:
+    "https://raw.communitydragon.org/latest/game/assets/characters/tft17_rhaast/hud/tft17_kayn_slay_square.png",
+};
+
 export function getChampionAvatar(championId: string): string {
+  if (AVATAR_URL_OVERRIDES[championId]) return AVATAR_URL_OVERRIDES[championId];
   const key = CHAMPION_ASSET_KEYS[championId] ?? `tft17_${championId.replace(/_/g, "")}`;
   return championSquareUrl(key);
 }
