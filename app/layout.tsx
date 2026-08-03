@@ -17,9 +17,9 @@ const body = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: "ĐTCL Meta — Đội Hình Mạnh Nhất Đấu Trường Chân Lý",
+  title: "ĐTCL Meta — Set 17 Space Gods | Đội Hình Mạnh Nhất",
   description:
-    "Cẩm nang Đấu Trường Chân Lý: đội hình meta mạnh nhất, sơ đồ hex 28 ô, trang bị BiS, lõi công nghệ và trợ lý AI huấn luyện.",
+    "Cẩm nang Đấu Trường Chân Lý Set 17 Space Gods (Patch 17.8): đội hình meta, sơ đồ hex, trang bị BiS và trợ lý AI huấn luyện.",
 };
 
 export default function RootLayout({

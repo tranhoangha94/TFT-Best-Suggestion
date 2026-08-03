@@ -1,6 +1,6 @@
 # ĐTCL Meta — TFT Best Suggestion
 
-Web app gợi ý đội hình mạnh nhất hiện tại trong **Đấu Trường Chân Lý** (TFT): meta comps, sơ đồ hex, công thức trang bị và trợ lý AI Coach.
+Web app gợi ý đội hình mạnh nhất hiện tại trong **Đấu Trường Chân Lý** (TFT) — **Set 17: Space Gods (Patch 17.8)**: meta comps, sơ đồ hex, công thức trang bị và trợ lý AI Coach.
 
 ## Stack
 

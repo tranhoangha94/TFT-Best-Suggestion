@@ -301,6 +301,18 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
     category: 'tank',
   },
 
+  {
+    id: 'hextech_gunblade',
+    name: 'Kiếm Súng Hextech (Gunblade)',
+    icon: '🔫',
+    isComponent: false,
+    recipe: ['bf_sword', 'needlessly_large_rod'],
+    description:
+      'Gây sát thương phép hoặc vật lý đều hồi máu theo % sát thương. Bắt buộc trên Akali N.O.V.A. để stall DoT.',
+    stats: '+15% AD, +20 AP',
+    category: 'utility',
+  },
+
   // Utility Items
   {
     id: 'hand_of_justice',

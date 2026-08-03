@@ -142,7 +142,7 @@ export const AICoach: React.FC<AICoachProps> = ({ initialQuestion = '', onClose 
             </label>
             <textarea
               rows={2}
-              placeholder="VD: Có Draven 2 sao, Swain 1 sao, Violet 2 sao, đang giữ Ambessa 1 sao trên hàng chờ..."
+              placeholder="VD: Có Zoe 2 sao, Leona 2 sao, Akali 1 sao, đang giữ Xayah trên hàng chờ..."
               value={currentBoard}
               onChange={(e) => setCurrentBoard(e.target.value)}
               className="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-xs text-slate-200 focus:outline-none focus:border-purple-500 resize-none"
@@ -171,7 +171,7 @@ export const AICoach: React.FC<AICoachProps> = ({ initialQuestion = '', onClose 
           </label>
           <input
             type="text"
-            placeholder="VD: Lõi 1: Huy Hiệu Chinh Phục, Lõi 2: Hàng Chờ Tiến Hóa, Lõi 3: Tiếp Sức Combat"
+            placeholder="VD: Lõi 1: Huy Hiệu Anima, Lõi 2: Concentration, Lõi 3: Kho Artifact"
             value={augmentChoices}
             onChange={(e) => setAugmentChoices(e.target.value)}
             className="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-purple-500"
