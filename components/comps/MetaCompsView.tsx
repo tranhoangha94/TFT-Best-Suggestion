@@ -59,8 +59,8 @@ export function MetaCompsView() {
             CẬP NHẬT ĐỘI HÌNH META MỚI NHẤT SET 17 — SPACE GODS (PATCH 17.8)
           </h2>
           <p className="text-xs text-slate-400 mt-0.5">
-            Meta hiện tại: 5 Siêu Thú, Zoe Dẫn Truyền, N.O.V.A. Akali, Chiêm
-            Tinh Xayah, Hành Tinh Nami & Miss Fortune — kèm sơ đồ hex & lộ trình
+            Meta hiện tại: Xayah Chiêm Tinh, MF Dẫn Truyền, N.O.V.A. Akali,
+            Zoe Reroll — kèm sơ đồ hex & lộ trình
             xoay bài.
           </p>
         </div>

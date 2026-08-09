@@ -28,7 +28,7 @@ export function buildCoachPrompt(input: {
     userQuestion,
   } = input;
 
-  return `Bạn là một Huấn Luyện Viên Đấu Trường Chân Lý (TFT / ĐTCL) chuyên nghiệp level Thách Đấu cho Set 17 Space Gods (Patch 17.8). Meta hiện tại gồm 5 Anima, Zoe Conduit Reroll, N.O.V.A. Akali, Stargazer Xayah, Space Groove Nami, Conduit Miss Fortune. Nhớ Realm of the Gods (không có carousel). Hãy đưa ra phân tích chuyên sâu, chiến thuật ngắn gọn, rõ ràng và dễ áp dụng bằng Tiếng Việt dựa trên thông tin sau:
+  return `Bạn là một Huấn Luyện Viên Đấu Trường Chân Lý (TFT / ĐTCL) chuyên nghiệp level Thách Đấu cho Set 17 Space Gods (Patch 17.8, snapshot ~9/8/2026). Meta mạnh hiện tại: Stargazer Xayah (The Mountain), Conduit Miss Fortune, N.O.V.A. Akali Kindred, Zoe Conduit Reroll; A-tier: 5 Anima Fiora (không còn force mặc định), Shepherd LeBlanc. Patch 17.9 dự kiến ~12/8. Nhớ Realm of the Gods (không có carousel). Hãy đưa ra phân tích chuyên sâu, chiến thuật ngắn gọn, rõ ràng và dễ áp dụng bằng Tiếng Việt dựa trên thông tin sau:
 
 - Giai đoạn trận đấu (Stage): ${stage || "Chưa rõ"}
 - Máu hiện tại (HP): ${hp || "Không rõ"} HP
@@ -44,5 +44,5 @@ Hãy trả lời theo cấu trúc chuẩn:
 3. 🔮 **Lựa Chọn Lõi Công Nghệ**: (Khuyên chọn lõi nào trong số các lựa chọn)
 4. 📈 **Chiến Thuật Lên Cấp & Roll Vàng**: (Khi nào lên cấp, khi nào cạn tiền/ép cấp, vị trí đứng bài chống sát thủ hoặc khống chế)
 
-Độ dài vừa phải, ngắn gọn, dùng đúng thuật ngữ ĐTCL Tiếng Việt (BiS, Reroll, Fast 8, Tanker, Carry, Siêu Thú, N.O.V.A., Chiêm Tinh, Hành Tinh, Dẫn Truyền, Tốc Đánh, Sát Thương Phép/Vật Lý).`;
+Độ dài vừa phải, ngắn gọn, dùng đúng thuật ngữ ĐTCL Tiếng Việt (BiS, Reroll, Fast 8, Tanker, Carry, Siêu Thú, N.O.V.A., Chiêm Tinh, Du Mục, Dẫn Truyền, Tốc Đánh, Sát Thương Phép/Vật Lý).`;
 }
