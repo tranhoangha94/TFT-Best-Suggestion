@@ -56,12 +56,11 @@ export function MetaCompsView() {
       <div className="p-5 bg-gradient-to-r from-amber-950/60 via-slate-900 to-orange-950/60 border border-amber-500/30 rounded-2xl shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div>
           <h2 className="text-base font-extrabold text-white">
-            CẬP NHẬT ĐỘI HÌNH META MỚI NHẤT SET 17 — SPACE GODS (PATCH 17.8)
+            CẬP NHẬT ĐỘI HÌNH META MỚI NHẤT SET 18 — ENCHANTED WILDS (PATCH 18.1)
           </h2>
           <p className="text-xs text-slate-400 mt-0.5">
-            Meta hiện tại: Xayah Chiêm Tinh, MF Dẫn Truyền, N.O.V.A. Akali,
-            Zoe Reroll — kèm sơ đồ hex & lộ trình
-            xoay bài.
+            Meta hiện tại: Hoa Linh Ahri, Tiên Phong Aphelios, Draven Fast 9 —
+            kèm sơ đồ hex, Wisp tip & lộ trình xoay bài.
           </p>
         </div>
 
@@ -76,7 +75,7 @@ export function MetaCompsView() {
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
           <input
             type="text"
-            placeholder="Tìm tướng (Xayah, Akali...), tộc (Siêu Thú, Chiêm Tinh)..."
+            placeholder="Tìm tướng (Ahri, Aphelios...), tộc (Hoa Linh, Quái Rừng)..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             className="w-full bg-slate-950 border border-slate-800 rounded-lg pl-9 pr-4 py-1.5 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-amber-500 transition-colors"

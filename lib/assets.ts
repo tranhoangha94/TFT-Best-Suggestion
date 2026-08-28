@@ -1,85 +1,78 @@
-/** CommunityDragon asset helpers for TFT Set 17 (Space Gods). */
+/** CommunityDragon asset helpers for TFT Set 18 (Enchanted Wilds). */
 
-const CDRAGON = "https://raw.communitydragon.org/latest/game/assets";
+const CDRAGON_ASSETS =
+  "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default";
 
-/** Champion square portrait, e.g. tft17_xayah */
-export function championSquareUrl(characterKey: string): string {
-  const key = characterKey.toLowerCase();
-  return `${CDRAGON}/characters/${key}/hud/${key}_square.png`;
-}
-
-/** Map local champion id → TFT17 character folder key */
-export const CHAMPION_ASSET_KEYS: Record<string, string> = {
-  aatrox: "tft17_aatrox",
-  briar: "tft17_briar",
-  caitlyn: "tft17_caitlyn",
-  chogath: "tft17_chogath",
-  ezreal: "tft17_ezreal",
-  leona: "tft17_leona",
-  lissandra: "tft17_lissandra",
-  nasus: "tft17_nasus",
-  poppy: "tft17_poppy",
-  reksai: "tft17_reksai",
-  talon: "tft17_talon",
-  teemo: "tft17_teemo",
-  twisted_fate: "tft17_twistedfate",
-  veigar: "tft17_veigar",
-  akali: "tft17_akali",
-  belveth: "tft17_belveth",
-  gnar: "tft17_gnar",
-  gragas: "tft17_gragas",
-  gwen: "tft17_gwen",
-  jax: "tft17_jax",
-  jinx: "tft17_jinx",
-  meepsie: "tft17_ivernminion",
-  milio: "tft17_milio",
-  mordekaiser: "tft17_mordekaiser",
-  pantheon: "tft17_pantheon",
-  pyke: "tft17_pyke",
-  zoe: "tft17_zoe",
-  aurora: "tft17_aurora",
-  diana: "tft17_diana",
-  illaoi: "tft17_illaoi",
-  kaisa: "tft17_kaisa",
-  lulu: "tft17_lulu",
-  maokai: "tft17_maokai",
-  miss_fortune: "tft17_missfortune",
-  ornn: "tft17_ornn",
-  rhaast: "tft17_rhaast",
-  samira: "tft17_samira",
-  urgot: "tft17_urgot",
-  viktor: "tft17_viktor",
-  aurelion_sol: "tft17_aurelionsol",
-  corki: "tft17_corki",
-  karma: "tft17_karma",
-  kindred: "tft17_kindred",
-  leblanc: "tft17_leblanc",
-  master_yi: "tft17_masteryi",
-  nami: "tft17_nami",
-  nunu: "tft17_nunu",
-  riven: "tft17_riven",
-  tahm_kench: "tft17_tahmkench",
-  xayah: "tft17_xayah",
-  morgana: "tft17_morgana",
-  bard: "tft17_bard",
-  blitzcrank: "tft17_blitzcrank",
-  fiora: "tft17_fiora",
-  graves: "tft17_graves",
-  jhin: "tft17_jhin",
-  shen: "tft17_shen",
-  sona: "tft17_sona",
-  vex: "tft17_vex",
-  zed: "tft17_zed",
-};
-
-/** Overrides when CDragon square filename ≠ {character}/hud/{character}_square.png */
-const AVATAR_URL_OVERRIDES: Record<string, string> = {
-  rhaast:
-    "https://raw.communitydragon.org/latest/game/assets/characters/tft17_rhaast/hud/tft17_kayn_slay_square.png",
+export const CHAMPION_AVATARS: Record<string, string> = {
+  "ahri": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ahri/tft18_ahri_square.png",
+  "akali": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_akali/tft18_akali_square.png",
+  "alistar": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_alistar/tft18_alistar_square.png",
+  "alune": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_alune/tft18_alune_square.png",
+  "amumu": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_amumu/tft18_amumu_square.png",
+  "aphelios": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_aphelios/tft18_aphelios_square.png",
+  "ashe": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ashe/tft18_ashe_square.png",
+  "azir": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_azir/tft18_azir_square.png",
+  "brambleback": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_brambleback/tft18_brambleback_square.png",
+  "caitlyn": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_caitlyn/tft18_caitlyn_square.png",
+  "camille": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_camille/tft18_camille_square.png",
+  "cassiopeia": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_cassiopeia/tft18_cassiopeia_square.png",
+  "cinderling": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_cinderling/tft18_cinderling_square.png",
+  "diana": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_diana/tft18_diana_square.png",
+  "draven": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_draven/tft18_draven_square.png",
+  "elder_dragon": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_elderdragon/tft18_elderdragon_square.png",
+  "elise": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_elise/tft18_elise_square.png",
+  "ezreal": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ezreal/tft18_ezreal_square.png",
+  "fiddlesticks": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_fiddlesticks/tft18_fiddlesticks_square.png",
+  "gnar": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_gnar/tft18_gnar_square.png",
+  "gromp": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_gromp/tft18_gromp_square.png",
+  "hecarim": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_hecarim/tft18_hecarim_square.png",
+  "ivern": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ivern/tft18_ivern_square.png",
+  "karma": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_karma/tft18_karma_square.png",
+  "kayle": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_kayle/tft18_kayle_square.png",
+  "kennen": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_kennen/tft18_kennen_square.png",
+  "khazix": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_khazix/tft18_khazix_square.png",
+  "kobuko": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_kobuko/tft18_kobuko_square.png",
+  "kogmaw": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_kogmaw/tft18_kogmaw_square.png",
+  "krug": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_krug/tft18_krug_square.png",
+  "leblanc": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_leblanc/tft18_leblanc_square.png",
+  "leona": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_leona/tft18_leona_square.png",
+  "lillia": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lillia/tft18_lillia_square.png",
+  "lux": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_lux/tft18_lux_square.png",
+  "malphite": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_malphite/tft18_malphite_square.png",
+  "mama_beak": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/tft18_raptor/hud/tft18_raptor_square.tft_set18.png",
+  "maokai": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_maokai/tft18_maokai_square.png",
+  "master_yi": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_masteryi/tft18_masteryi_square.png",
+  "morgana": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_morgana/tft18_morgana_square.png",
+  "murkwolf": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_murkwolf/tft18_murkwolf_square.png",
+  "nidalee": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_nidalee/tft18_nidalee_square.png",
+  "ornn": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_ornn/tft18_ornn_square.png",
+  "pebbles": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sentry/tft18_sentry_square.png",
+  "rakan": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_rakan/tft18_rakan_square.png",
+  "rammus": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_rammus/tft18_rammus_square.png",
+  "reksai": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_reksai/tft18_reksai_square.png",
+  "rengar": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_rengar/tft18_rengar_square.png",
+  "scuttlecrab": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_scuttlecrab/tft18_scuttlecrab_square.png",
+  "sejuani": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sejuani/tft18_sejuani_square.png",
+  "sentinel": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sentinel/tft18_sentinel_square.png",
+  "sett": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sett/tft18_sett_square.png",
+  "shen": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_shen/tft18_shen_square.png",
+  "sivir": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_sivir/tft18_sivir_square.png",
+  "soraka": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_soraka/tft18_soraka_square.png",
+  "taric": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_taric/tft18_taric_square.png",
+  "teemo": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_teemo/tft18_teemo_square.png",
+  "tristana": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_tristana/tft18_tristana_square.png",
+  "varus": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_varus/tft18_varus_square.png",
+  "veigar": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_veigar/tft18_veigar_square.png",
+  "vi": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_vi/tft18_vi_square.png",
+  "warwick": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_warwick/tft18_warwick_square.png",
+  "xayah": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_xayah/tft18_xayah_square.png",
+  "yorick": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_yorick/tft18_yorick_square.png",
+  "yunara": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_yunara/tft18_yunara_square.png",
+  "zyra": "https://raw.communitydragon.org/latest/game/assets/characters/tft18_zyra/tft18_zyra_square.png"
 };
 
 export function getChampionAvatar(championId: string): string {
-  if (AVATAR_URL_OVERRIDES[championId]) return AVATAR_URL_OVERRIDES[championId];
-  const key = CHAMPION_ASSET_KEYS[championId] ?? `tft17_${championId.replace(/_/g, "")}`;
-  return championSquareUrl(key);
+  if (CHAMPION_AVATARS[championId]) return CHAMPION_AVATARS[championId];
+  const key = championId.replace(/_/g, "");
+  return `${CDRAGON_ASSETS}/assets/characters/tft18_${key}/tft18_${key}_square.tft_set18.png`;
 }

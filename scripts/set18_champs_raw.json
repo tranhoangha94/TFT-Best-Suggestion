@@ -1,0 +1,1296 @@
+[
+  {
+    "apiName": "DA_Gromp18_AP",
+    "displayName": "Gromp",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Adaptor",
+        "id": "DA_18_Adaptor"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Gromp/TFT18_Gromp_Square.TFT_Set18.png",
+    "character_id": "DA_Gromp18_AP"
+  },
+  {
+    "apiName": "DA_Murkwolf18",
+    "displayName": "Murkwolf",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Ravager",
+        "id": "DA_18_Slayer"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Murkwolf/TFT18_MurkWolf_Square.TFT_Set18.png",
+    "character_id": "DA_Murkwolf18"
+  },
+  {
+    "apiName": "DA_18_Sentry",
+    "displayName": "Pebbles",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Invoker",
+        "id": "DA_18_Invoker"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Sentry/TFT18_Sentry_Square.TFT_Set18.png",
+    "character_id": "DA_18_Sentry"
+  },
+  {
+    "apiName": "DA_Cinderling18",
+    "displayName": "Cinderling",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Hunter",
+        "id": "DA_18_Hunter"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Cinderling/TFT18_Cinderling_Square.TFT_Set18.png",
+    "character_id": "DA_Cinderling18"
+  },
+  {
+    "apiName": "DA_Scuttlecrab18",
+    "displayName": "Scuttlecrab",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Juggernaut",
+        "id": "DA_Juggernaut18"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Scuttlecrab/TFT18_Scuttlecrab_Square.TFT_Set18.png",
+    "character_id": "DA_Scuttlecrab18"
+  },
+  {
+    "apiName": "DA_Krug18",
+    "displayName": "Krug",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Brawler",
+        "id": "DA_18_Brawler"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Krug/TFT18_Krug_Square.TFT_Set18.png",
+    "character_id": "DA_Krug18"
+  },
+  {
+    "apiName": "DA_Sentinel18",
+    "displayName": "Sentinel",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Vanguard",
+        "id": "DA_18_Vanguard"
+      },
+      {
+        "name": "Invoker",
+        "id": "DA_18_Invoker"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Sentinel/TFT18_Sentinel_Square.TFT_Set18.png",
+    "character_id": "DA_Sentinel18"
+  },
+  {
+    "apiName": "DA_Brambleback18",
+    "displayName": "Brambleback",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Ravager",
+        "id": "DA_18_Slayer"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Brambleback/TFT18_Brambleback_Square.TFT_Set18.png",
+    "character_id": "DA_Brambleback18"
+  },
+  {
+    "apiName": "DA_18_Xayah",
+    "displayName": "Xayah",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Elderwood",
+        "id": "DA_18_Elderwood"
+      },
+      {
+        "name": "Fae",
+        "id": "DA_18_Fae"
+      },
+      {
+        "name": "Rapidfire",
+        "id": "DA_18_Rapidfire"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Xayah/TFT18_Xayah_Square.TFT_Set18.png",
+    "character_id": "DA_18_Xayah"
+  },
+  {
+    "apiName": "DA_18_Ornn",
+    "displayName": "Ornn",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Elderwood",
+        "id": "DA_18_Elderwood"
+      },
+      {
+        "name": "Defender",
+        "id": "DA_18_Defender"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Ornn/TFT18_Ornn_Square.TFT_Set18.png",
+    "character_id": "DA_18_Ornn"
+  },
+  {
+    "apiName": "DA_Nidalee18_AP",
+    "displayName": "Nidalee",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Primal",
+        "id": "DA_Primal18"
+      },
+      {
+        "name": "Adaptor",
+        "id": "DA_18_Adaptor"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Nidalee/TFT18_Nidalee_Square.TFT_Set18.png",
+    "character_id": "DA_Nidalee18_AP"
+  },
+  {
+    "apiName": "DA_18_Hecarim",
+    "displayName": "Hecarim",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Elderwood",
+        "id": "DA_18_Elderwood"
+      },
+      {
+        "name": "Vanguard",
+        "id": "DA_18_Vanguard"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Hecarim/TFT18_Hecarim_Square.TFT_Set18.png",
+    "character_id": "DA_18_Hecarim"
+  },
+  {
+    "apiName": "DA_18_Ezreal",
+    "displayName": "Ezreal",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Elderwood",
+        "id": "DA_18_Elderwood"
+      },
+      {
+        "name": "Executioner",
+        "id": "DA_18_Executioner"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Ezreal/TFT18_Ezreal_Square.TFT_Set18.png",
+    "character_id": "DA_18_Ezreal"
+  },
+  {
+    "apiName": "DA_18_Azir",
+    "displayName": "Azir",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blackthorn",
+        "id": "DA_18_Blackthorn"
+      },
+      {
+        "name": "Executioner",
+        "id": "DA_18_Executioner"
+      },
+      {
+        "name": "Summoner",
+        "id": "DA_18_Summoner"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Azir/TFT18_Azir_Square.TFT_Set18.png",
+    "character_id": "DA_18_Azir"
+  },
+  {
+    "apiName": "DA_18_RekSai",
+    "displayName": "Rek'Sai",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blackthorn",
+        "id": "DA_18_Blackthorn"
+      },
+      {
+        "name": "Brawler",
+        "id": "DA_18_Brawler"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_RekSai/TFT18_Reksai_Square.TFT_Set18.png",
+    "character_id": "DA_18_RekSai"
+  },
+  {
+    "apiName": "DA_18_Veigar",
+    "displayName": "Veigar",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blackthorn",
+        "id": "DA_18_Blackthorn"
+      },
+      {
+        "name": "Sprykin",
+        "id": "DA_18_Sprykin"
+      },
+      {
+        "name": "Spellweaver",
+        "id": "DA_18_Spellweaver"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Veigar/TFT18_Veigar_Square.TFT_Set18.png",
+    "character_id": "DA_18_Veigar"
+  },
+  {
+    "apiName": "DA_18_Maokai",
+    "displayName": "Maokai",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Old Growth",
+        "id": "DA_18_Maokai_UniqueTrait"
+      },
+      {
+        "name": "Juggernaut",
+        "id": "DA_Juggernaut18"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Maokai/TFT18_Maokai_Square.TFT_Set18.png",
+    "character_id": "DA_18_Maokai"
+  },
+  {
+    "apiName": "DA_18_Malphite",
+    "displayName": "Malphite",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blackthorn",
+        "id": "DA_18_Blackthorn"
+      },
+      {
+        "name": "Monolith",
+        "id": "DA_18_Battlemage"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Malphite/TFT18_Malphite_Square.TFT_Set18.png",
+    "character_id": "DA_18_Malphite"
+  },
+  {
+    "apiName": "DA_18_Yorick",
+    "displayName": "Yorick",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blossom",
+        "id": "DA_18_Blossom"
+      },
+      {
+        "name": "Juggernaut",
+        "id": "DA_Juggernaut18"
+      },
+      {
+        "name": "Summoner",
+        "id": "DA_18_Summoner"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Yorick/TFT18_Yorick_Square.TFT_Set18.png",
+    "character_id": "DA_18_Yorick"
+  },
+  {
+    "apiName": "DA_18_Yunara",
+    "displayName": "Yunara",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blossom",
+        "id": "DA_18_Blossom"
+      },
+      {
+        "name": "Executioner",
+        "id": "DA_18_Executioner"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Yunara/TFT18_Yunara_Square.TFT_Set18.png",
+    "character_id": "DA_18_Yunara"
+  },
+  {
+    "apiName": "DA_18_Sett",
+    "displayName": "Sett",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blossom",
+        "id": "DA_18_Blossom"
+      },
+      {
+        "name": "Brawler",
+        "id": "DA_18_Brawler"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Sett/TFT18_Sett_Square.TFT_Set18.png",
+    "character_id": "DA_18_Sett"
+  },
+  {
+    "apiName": "DA_18_Ahri",
+    "displayName": "Ahri",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blossom",
+        "id": "DA_18_Blossom"
+      },
+      {
+        "name": "Spellweaver",
+        "id": "DA_18_Spellweaver"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Ahri/TFT18_Ahri_Square.TFT_Set18.png",
+    "character_id": "DA_18_Ahri"
+  },
+  {
+    "apiName": "DA_18_Ashe",
+    "displayName": "Ashe",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blossom",
+        "id": "DA_18_Blossom"
+      },
+      {
+        "name": "Hunter",
+        "id": "DA_18_Hunter"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Ashe/TFT18_Ashe_Square.TFT_Set18.png",
+    "character_id": "DA_18_Ashe"
+  },
+  {
+    "apiName": "DA_18_Elise",
+    "displayName": "Elise",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Coven",
+        "id": "DA_18_Coven"
+      },
+      {
+        "name": "Vanguard",
+        "id": "DA_18_Vanguard"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Elise/TFT18_Elise_Square.TFT_Set18.png",
+    "character_id": "DA_18_Elise"
+  },
+  {
+    "apiName": "DA_18_Caitlyn",
+    "displayName": "Caitlyn",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Coven",
+        "id": "DA_18_Coven"
+      },
+      {
+        "name": "Hunter",
+        "id": "DA_18_Hunter"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Caitlyn/TFT18_Caitlyn_Square.TFT_Set18.png",
+    "character_id": "DA_18_Caitlyn"
+  },
+  {
+    "apiName": "DA_18_Cassiopeia",
+    "displayName": "Cassiopeia",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Coven",
+        "id": "DA_18_Coven"
+      },
+      {
+        "name": "Spellweaver",
+        "id": "DA_18_Spellweaver"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Cassiopeia/TFT18_Cassiopeia_Square.TFT_Set18.png",
+    "character_id": "DA_18_Cassiopeia"
+  },
+  {
+    "apiName": "DA_18_Morgana",
+    "displayName": "Morgana",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Coven",
+        "id": "DA_18_Coven"
+      },
+      {
+        "name": "Invoker",
+        "id": "DA_18_Invoker"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Morgana/TFT18_Morgana_Square.TFT_Set18.png",
+    "character_id": "DA_18_Morgana"
+  },
+  {
+    "apiName": "DA_18_Rakan",
+    "displayName": "Rakan",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Fae",
+        "id": "DA_18_Fae"
+      },
+      {
+        "name": "Juggernaut",
+        "id": "DA_Juggernaut18"
+      },
+      {
+        "name": "Vanguard",
+        "id": "DA_18_Vanguard"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Rakan/TFT18_Rakan_Square.TFT_Set18.png",
+    "character_id": "DA_18_Rakan"
+  },
+  {
+    "apiName": "DA_18_Lillia",
+    "displayName": "Lillia",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Fae",
+        "id": "DA_18_Fae"
+      },
+      {
+        "name": "Defender",
+        "id": "DA_18_Defender"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lillia/TFT18_Lillia_Square.TFT_Set18.png",
+    "character_id": "DA_18_Lillia"
+  },
+  {
+    "apiName": "DA_18_Kobuko",
+    "displayName": "Kobuko",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Sprykin",
+        "id": "DA_18_Sprykin"
+      },
+      {
+        "name": "Brawler",
+        "id": "DA_18_Brawler"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Kobuko/TFT18_Kobuko_Square.TFT_Set18.png",
+    "character_id": "DA_18_Kobuko"
+  },
+  {
+    "apiName": "DA_18_Teemo",
+    "displayName": "Teemo",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Sprykin",
+        "id": "DA_18_Sprykin"
+      },
+      {
+        "name": "Invoker",
+        "id": "DA_18_Invoker"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Teemo/TFT18_Teemo_Square.TFT_Set18.png",
+    "character_id": "DA_18_Teemo"
+  },
+  {
+    "apiName": "DA_18_Rammus",
+    "displayName": "Rammus",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Sprykin",
+        "id": "DA_18_Sprykin"
+      },
+      {
+        "name": "Defender",
+        "id": "DA_18_Defender"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Rammus/TFT18_Rammus_Square.TFT_Set18.png",
+    "character_id": "DA_18_Rammus"
+  },
+  {
+    "apiName": "DA_18_GnarSmall",
+    "displayName": "Gnar",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Elderwood",
+        "id": "DA_18_Elderwood"
+      },
+      {
+        "name": "Sprykin",
+        "id": "DA_18_Sprykin"
+      },
+      {
+        "name": "Brawler",
+        "id": "DA_18_Brawler"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Gnar/TFT18_Gnar_Square.TFT_Set18.png",
+    "character_id": "DA_18_GnarSmall"
+  },
+  {
+    "apiName": "DA_18_Tristana",
+    "displayName": "Tristana",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Fae",
+        "id": "DA_18_Fae"
+      },
+      {
+        "name": "Sprykin",
+        "id": "DA_18_Sprykin"
+      },
+      {
+        "name": "Hunter",
+        "id": "DA_18_Hunter"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Tristana/TFT18_Tristana_Square.TFT_Set18.png",
+    "character_id": "DA_18_Tristana"
+  },
+  {
+    "apiName": "DA_18_Sivir",
+    "displayName": "Sivir",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Primal",
+        "id": "DA_Primal18"
+      },
+      {
+        "name": "Hunter",
+        "id": "DA_18_Hunter"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Sivir/TFT18_Sivir_Square.TFT_Set18.png",
+    "character_id": "DA_18_Sivir"
+  },
+  {
+    "apiName": "DA_Vi18",
+    "displayName": "Vi",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Primal",
+        "id": "DA_Primal18"
+      },
+      {
+        "name": "Juggernaut",
+        "id": "DA_Juggernaut18"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Vi/TFT18_VI_Square.TFT_Set18.png",
+    "character_id": "DA_Vi18"
+  },
+  {
+    "apiName": "DA_18_Akali_AD",
+    "displayName": "Akali",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Inferno",
+        "id": "DA_18_Inferno"
+      },
+      {
+        "name": "Adaptor",
+        "id": "DA_18_Adaptor"
+      },
+      {
+        "name": "Ravager",
+        "id": "DA_18_Slayer"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Akali/TFT18_Akali_Square.TFT_Set18.png",
+    "character_id": "DA_18_Akali_AD"
+  },
+  {
+    "apiName": "DA_18_Varus",
+    "displayName": "Varus",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Inferno",
+        "id": "DA_18_Inferno"
+      },
+      {
+        "name": "Rapidfire",
+        "id": "DA_18_Rapidfire"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Varus/TFT18_Varus_Square.TFT_Set18.png",
+    "character_id": "DA_18_Varus"
+  },
+  {
+    "apiName": "DA_Amumu18",
+    "displayName": "Amumu",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Inferno",
+        "id": "DA_18_Inferno"
+      },
+      {
+        "name": "Juggernaut",
+        "id": "DA_Juggernaut18"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Amumu/TFT18_Amumu_Square.TFT_Set18.png",
+    "character_id": "DA_Amumu18"
+  },
+  {
+    "apiName": "DA_18_Kennen",
+    "displayName": "Kennen",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Inferno",
+        "id": "DA_18_Inferno"
+      },
+      {
+        "name": "Executioner",
+        "id": "DA_18_Executioner"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Kennen/TFT18_Kennen_Square.TFT_Set18.png",
+    "character_id": "DA_18_Kennen"
+  },
+  {
+    "apiName": "DA_18_Aphelios",
+    "displayName": "Aphelios",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Lunar",
+        "id": "DA_18_Lunar"
+      },
+      {
+        "name": "Rapidfire",
+        "id": "DA_18_Rapidfire"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Aphelios/TFT18_Aphelios_Square.TFT_Set18.png",
+    "character_id": "DA_18_Aphelios"
+  },
+  {
+    "apiName": "DA_18_Diana",
+    "displayName": "Diana",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Lunar",
+        "id": "DA_18_Lunar"
+      },
+      {
+        "name": "Ravager",
+        "id": "DA_18_Slayer"
+      },
+      {
+        "name": "Vanguard",
+        "id": "DA_18_Vanguard"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Diana/TFT18_Diana_Square.TFT_Set18.png",
+    "character_id": "DA_18_Diana"
+  },
+  {
+    "apiName": "DA_18_Alune",
+    "displayName": "Alune",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Attuned",
+        "id": "DA_AluneUniqueTrait18"
+      },
+      {
+        "name": "Lunar",
+        "id": "DA_18_Lunar"
+      },
+      {
+        "name": "Spellweaver",
+        "id": "DA_18_Spellweaver"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Alune/TFT18_Alune_Square.TFT_Set18.png",
+    "character_id": "DA_18_Alune"
+  },
+  {
+    "apiName": "DA_18_Leona",
+    "displayName": "Leona",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Solar",
+        "id": "DA_18_Solar"
+      },
+      {
+        "name": "Defender",
+        "id": "DA_18_Defender"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Leona/TFT18_Leona_Square.TFT_Set18.png",
+    "character_id": "DA_18_Leona"
+  },
+  {
+    "apiName": "DA_18_Kayle",
+    "displayName": "Kayle",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Solar",
+        "id": "DA_18_Solar"
+      },
+      {
+        "name": "Rapidfire",
+        "id": "DA_18_Rapidfire"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Kayle/TFT18_Kayle_Square.TFT_Set18.png",
+    "character_id": "DA_18_Kayle"
+  },
+  {
+    "apiName": "DA_18_Sejuani",
+    "displayName": "Sejuani",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Solar",
+        "id": "DA_18_Solar"
+      },
+      {
+        "name": "Juggernaut",
+        "id": "DA_Juggernaut18"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Sejuani/TFT18_Sejuani_Square.TFT_Set18.png",
+    "character_id": "DA_18_Sejuani"
+  },
+  {
+    "apiName": "DA_18_KhaZix",
+    "displayName": "Kha'Zix",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Rival",
+        "id": "DA_18_Rival"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_KhaZix/TFT18_Khazix_Square.TFT_Set18.png",
+    "character_id": "DA_18_KhaZix"
+  },
+  {
+    "apiName": "DA_18_Rengar",
+    "displayName": "Rengar",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Rival",
+        "id": "DA_18_Rival"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Rengar/TFT18_Rengar_Square.TFT_Set18.png",
+    "character_id": "DA_18_Rengar"
+  },
+  {
+    "apiName": "DA_KogMaw18_AD",
+    "displayName": "Kog'Maw",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Caustic",
+        "id": "DA_18_Caustic"
+      },
+      {
+        "name": "Adaptor",
+        "id": "DA_18_Adaptor"
+      },
+      {
+        "name": "Invoker",
+        "id": "DA_18_Invoker"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_KogMaw/TFT18_KogMaw_Square.TFT_Set18.png",
+    "character_id": "DA_KogMaw18_AD"
+  },
+  {
+    "apiName": "DA_18_Zyra",
+    "displayName": "Zyra",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Thornmaiden",
+        "id": "DA_18_ZyraUniqueTrait"
+      },
+      {
+        "name": "Summoner",
+        "id": "DA_18_Summoner"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Zyra/TFT18_Zyra_Square.TFT_Set18.png",
+    "character_id": "DA_18_Zyra"
+  },
+  {
+    "apiName": "DA_Fiddlesticks18",
+    "displayName": "Fiddlesticks",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Flora Fatalis",
+        "id": "DA_FloraFatalis18"
+      },
+      {
+        "name": "Defender",
+        "id": "DA_18_Defender"
+      },
+      {
+        "name": "Spellweaver",
+        "id": "DA_18_Spellweaver"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Fiddlesticks/TFT18_Fiddlesticks_Square.TFT_Set18.png",
+    "character_id": "DA_Fiddlesticks18"
+  },
+  {
+    "apiName": "DA_18_Soraka",
+    "displayName": "Soraka",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Flora Fatalis",
+        "id": "DA_FloraFatalis18"
+      },
+      {
+        "name": "Executioner",
+        "id": "DA_18_Executioner"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Soraka/TFT18_Soraka_Square.TFT_Set18.png",
+    "character_id": "DA_18_Soraka"
+  },
+  {
+    "apiName": "DA_Taric18",
+    "displayName": "Taric",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Emerald Aspect",
+        "id": "DA_Emerald18"
+      },
+      {
+        "name": "Vanguard",
+        "id": "DA_18_Vanguard"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Taric/TFT18_Taric_Square.TFT_Set18.png",
+    "character_id": "DA_Taric18"
+  },
+  {
+    "apiName": "DA_18_Ivern",
+    "displayName": "Ivern",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Greenfather",
+        "id": "DA_18_Greenfather"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Ivern/TFT18_Ivern_Square.TFT_Set18.png",
+    "character_id": "DA_18_Ivern"
+  },
+  {
+    "apiName": "DA_Lux18_Base",
+    "displayName": "Lux",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/HUD/TFT18_Lux_Square.TFT_Set18.png",
+    "character_id": "DA_Lux18_Base"
+  },
+  {
+    "apiName": "DA_18_Alistar",
+    "displayName": "Alistar",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Elderwood",
+        "id": "DA_18_Elderwood"
+      },
+      {
+        "name": "Brawler",
+        "id": "DA_18_Brawler"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Alistar/TFT18_Alistar_Square.TFT_Set18.png",
+    "character_id": "DA_18_Alistar"
+  },
+  {
+    "apiName": "DA_Draven18",
+    "displayName": "Draven",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Bounty Seeker",
+        "id": "DA_DravenUniqueTrait18"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Draven/TFT18_Draven_Square.TFT_Set18.png",
+    "character_id": "DA_Draven18"
+  },
+  {
+    "apiName": "DA_18_ElderDragon",
+    "displayName": "Elder Dragon",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Apex Predator",
+        "id": "DA_18_ApexPredator"
+      },
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_ElderDragon/TFT18_ElderDragon_Square.TFT_Set18.png",
+    "character_id": "DA_18_ElderDragon"
+  },
+  {
+    "apiName": "DA_Karma18",
+    "displayName": "Karma",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blossom",
+        "id": "DA_18_Blossom"
+      },
+      {
+        "name": "Spellweaver",
+        "id": "DA_18_Spellweaver"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Karma/TFT18_Karma_Square.TFT_Set18.png",
+    "character_id": "DA_Karma18"
+  },
+  {
+    "apiName": "DA_18_LeBlanc",
+    "displayName": "LeBlanc",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Elderwood",
+        "id": "DA_18_Elderwood"
+      },
+      {
+        "name": "Spellweaver",
+        "id": "DA_18_Spellweaver"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Leblanc/TFT18_Leblanc_Square.TFT_Set18.png",
+    "character_id": "DA_18_LeBlanc"
+  },
+  {
+    "apiName": "DA_18_MasterYi_AD",
+    "displayName": "Master Yi",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blossom",
+        "id": "DA_18_Blossom"
+      },
+      {
+        "name": "Adaptor",
+        "id": "DA_18_Adaptor"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_MasterYi/TFT18_MasterYi_Square.TFT_Set18.png",
+    "character_id": "DA_18_MasterYi_AD"
+  },
+  {
+    "apiName": "DA_18_Shen",
+    "displayName": "Shen",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Inferno",
+        "id": "DA_18_Inferno"
+      },
+      {
+        "name": "Defender",
+        "id": "DA_18_Defender"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Shen/TFT18_Shen_Square.TFT_Set18.png",
+    "character_id": "DA_18_Shen"
+  },
+  {
+    "apiName": "DA_18_Warwick",
+    "displayName": "Warwick",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blackthorn",
+        "id": "DA_18_Blackthorn"
+      },
+      {
+        "name": "Ravager",
+        "id": "DA_18_Slayer"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Warwick/TFT18_Warwick_Square.TFT_Set18.png",
+    "character_id": "DA_18_Warwick"
+  },
+  {
+    "apiName": "DA_18_Camille",
+    "displayName": "Camille",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Coven",
+        "id": "DA_18_Coven"
+      },
+      {
+        "name": "Ravager",
+        "id": "DA_18_Slayer"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Camille/TFT18_Camille_Square.TFT_Set18.png",
+    "character_id": "DA_18_Camille"
+  },
+  {
+    "apiName": "DA_Lux18_Blackthorn",
+    "displayName": "Lux (Blackthorn)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blackthorn",
+        "id": "DA_18_Blackthorn"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Blackthorn_Square.TFT_Set18.png",
+    "character_id": "DA_Lux18_Blackthorn"
+  },
+  {
+    "apiName": "DA_Lux18_Blossom",
+    "displayName": "Lux (Blossom)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Blossom",
+        "id": "DA_18_Blossom"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Blossom_Square.TFT_Set18.png",
+    "character_id": "DA_Lux18_Blossom"
+  },
+  {
+    "apiName": "DA_18_Lux_Coven",
+    "displayName": "Lux (Coven)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Coven",
+        "id": "DA_18_Coven"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Coven_Square.TFT_Set18.png",
+    "character_id": "DA_18_Lux_Coven"
+  },
+  {
+    "apiName": "DA_18_Lux_Elderwood",
+    "displayName": "Lux (Elderwood)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Elderwood",
+        "id": "DA_18_Elderwood"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Elderwood_Square.TFT_Set18.png",
+    "character_id": "DA_18_Lux_Elderwood"
+  },
+  {
+    "apiName": "DA_18_Lux_Fae",
+    "displayName": "Lux (Fae)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Fae",
+        "id": "DA_18_Fae"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Fae_Square.TFT_Set18.png",
+    "character_id": "DA_18_Lux_Fae"
+  },
+  {
+    "apiName": "DA_18_Lux_Inferno",
+    "displayName": "Lux (Inferno)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Inferno",
+        "id": "DA_18_Inferno"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Inferno_Square.TFT_Set18.png",
+    "character_id": "DA_18_Lux_Inferno"
+  },
+  {
+    "apiName": "DA_18_Lux_Moonbeam",
+    "displayName": "Lux (Lunar)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Lunar",
+        "id": "DA_18_Lunar"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Moonbeam_Square.TFT_Set18.png",
+    "character_id": "DA_18_Lux_Moonbeam"
+  },
+  {
+    "apiName": "DA_18_Lux_Primal",
+    "displayName": "Lux (Primal)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Primal",
+        "id": "DA_Primal18"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Primal_Square.TFT_Set18.png",
+    "character_id": "DA_18_Lux_Primal"
+  },
+  {
+    "apiName": "DA_18_Lux_Sunbeam",
+    "displayName": "Lux (Solar)",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Solar",
+        "id": "DA_18_Solar"
+      },
+      {
+        "name": "Avatar",
+        "id": "DA_18_LuxUniqueTrait"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Lux/TFT18_Lux_Sunbeam_Square.TFT_Set18.png",
+    "character_id": "DA_18_Lux_Sunbeam"
+  },
+  {
+    "apiName": "DA_CrimsonRaptor18",
+    "displayName": "Mama Beak",
+    "rarity": 9,
+    "traits": [
+      {
+        "name": "Riftbeast",
+        "id": "DA_Riftbeast18"
+      },
+      {
+        "name": "Summoner",
+        "id": "DA_18_Summoner"
+      },
+      {
+        "name": "Rapidfire",
+        "id": "DA_18_Rapidfire"
+      }
+    ],
+    "squareIconPath": "/lol-game-data/assets/ASSETS/Characters/TFT18_Raptor/HUD/TFT18_Raptor_Square.TFT_Set18.png",
+    "character_id": "DA_CrimsonRaptor18"
+  }
+]

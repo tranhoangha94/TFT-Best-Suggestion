@@ -17,9 +17,9 @@ const body = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: "ĐTCL Meta — Set 17 Space Gods | Đội Hình Mạnh Nhất",
+  title: "ĐTCL Meta — Set 18 Enchanted Wilds | Đội Hình Mạnh Nhất",
   description:
-    "Cẩm nang Đấu Trường Chân Lý Set 17 Space Gods (Patch 17.8): đội hình meta, sơ đồ hex, trang bị BiS và trợ lý AI huấn luyện.",
+    "Cẩm nang Đấu Trường Chân Lý Set 18 Enchanted Wilds (Patch 18.1): đội hình meta, sơ đồ hex, trang bị BiS, Wisp và trợ lý AI huấn luyện.",
 };
 
 export default function RootLayout({
