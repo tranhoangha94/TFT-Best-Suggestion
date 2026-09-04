@@ -1,7 +1,7 @@
 ﻿{
   "name": "ĐTCL Meta - Đấu Trường Chân Lý Meta & Team Builder",
-  "description": "Cẩm nang Đấu Trường Chân Lý Set 18 Enchanted Wilds (Patch 18.1): đội hình meta mạnh nhất, sơ đồ hex 28 ô, trang bị BiS, Wisp và trợ lý AI huấn luyện.",
+  "description": "Cẩm nang Đấu Trường Chân Lý Set 18 Enchanted Wilds (Patch 18.1d): đội hình meta mạnh nhất, sơ đồ hex 28 ô, trang bị BiS, Wisp và trợ lý AI huấn luyện.",
   "framework": "nextjs",
   "set": "18",
-  "patch": "18.1"
+  "patch": "18.1d"
 }

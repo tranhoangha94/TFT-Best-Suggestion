@@ -248,7 +248,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     skillName: "Solar Judgement",
     skillDescription:
       "Thăng thiên theo sao: đòn đánh thêm sát thương phép và AOE khi lên cao.",
-    recommendedItems: ["spear_of_shojin", "rabadons_deathcap", "jeweled_gauntlet"],
+    recommendedItems: ["guinsoos_rageblade", "jeweled_gauntlet", "rabadons_deathcap"],
     color: "border-green-500",
   },
   {
@@ -379,7 +379,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     skillName: "Noxious Blast",
     skillDescription:
       "Phun độc AOE; Spellweaver Coven carry mid-cost.",
-    recommendedItems: ["spear_of_shojin", "rabadons_deathcap", "jeweled_gauntlet"],
+    recommendedItems: ["hextech_gunblade", "rabadons_deathcap", "spear_of_shojin"],
     color: "border-blue-500",
   },
   {
@@ -487,7 +487,7 @@ export const TFT_CHAMPIONS: Champion[] = [
     skillName: "Wuju Style",
     skillDescription:
       "Double Strike mỗi 3 hit; Adaptor tăng sát thương crit.",
-    recommendedItems: ["infinity_edge", "last_whisper", "guinsoos_rageblade"],
+    recommendedItems: ["guinsoos_rageblade", "edge_of_night", "titan_resolve"],
     color: "border-blue-500",
   },
   {
@@ -630,8 +630,8 @@ export const TFT_CHAMPIONS: Champion[] = [
     role: "Main Tank",
     skillName: "Petrified Bark",
     skillDescription:
-      "Khiên Monolith cực dày — tank Flora/Blackthorn.",
-    recommendedItems: ["warmogs_armor", "gargoyle_stoneplate", "bramble_vest"],
+      "Khiên Monolith cực dày — tank Flora/Blackthorn. BiS 18.1d: Gargoyle + Spirit Visage + Crownguard.",
+    recommendedItems: ["gargoyle_stoneplate", "redemption", "crownguard"],
     color: "border-purple-500",
   },
   {
@@ -656,8 +656,8 @@ export const TFT_CHAMPIONS: Champion[] = [
     role: "Magic Carry",
     skillName: "Javelin Toss",
     skillDescription:
-      "Ném lao; Adaptor biến thành cougar Assassin.",
-    recommendedItems: ["spear_of_shojin", "rabadons_deathcap", "jeweled_gauntlet"],
+      "Ném lao; Adaptor biến thành cougar Assassin. BiS Primal: IE + Shojin + HoJ.",
+    recommendedItems: ["infinity_edge", "spear_of_shojin", "hand_of_justice"],
     color: "border-purple-500",
   },
   {
@@ -695,8 +695,8 @@ export const TFT_CHAMPIONS: Champion[] = [
     role: "Physical Carry",
     skillName: "Boomerang Blade",
     skillDescription:
-      "Boomerang xuyên hàng — Primal Hunter.",
-    recommendedItems: ["infinity_edge", "last_whisper", "guinsoos_rageblade"],
+      "Boomerang xuyên hàng — Primal Hunter. BiS: IE + Deathblade / Guinsoo.",
+    recommendedItems: ["infinity_edge", "deathblade", "guinsoos_rageblade"],
     color: "border-purple-500",
   },
   {
@@ -708,8 +708,8 @@ export const TFT_CHAMPIONS: Champion[] = [
     role: "Magic Carry",
     skillName: "Starcall",
     skillDescription:
-      "Sao rơi Executioner — cap Flora Fatalis.",
-    recommendedItems: ["spear_of_shojin", "rabadons_deathcap", "jeweled_gauntlet"],
+      "Sao rơi Executioner — cap Flora Fatalis. BiS: Deathcap + Guinsoo/Nashor + Archangel.",
+    recommendedItems: ["rabadons_deathcap", "guinsoos_rageblade", "archangels_staff"],
     color: "border-purple-500",
   },
   {
@@ -721,8 +721,8 @@ export const TFT_CHAMPIONS: Champion[] = [
     role: "Utility",
     skillName: "Rampant Growth",
     skillDescription:
-      "Triệu hồi cây; Thornmaiden unique.",
-    recommendedItems: ["spear_of_shojin", "morellonomicon", "archangels_staff"],
+      "Triệu hồi cây; Thornmaiden unique. BiS Flora: JG + Void Staff + Shojin.",
+    recommendedItems: ["jeweled_gauntlet", "statikk_shiv", "spear_of_shojin"],
     color: "border-purple-500",
   },
   // COST 5
@@ -761,8 +761,8 @@ export const TFT_CHAMPIONS: Champion[] = [
     role: "Physical Carry",
     skillName: "Whirling Death",
     skillDescription:
-      "Rìu quay + Bounty Seeker quest kinh tế.",
-    recommendedItems: ["infinity_edge", "last_whisper", "guinsoos_rageblade"],
+      "Rìu quay + Bounty Seeker quest kinh tế. Guinsoo gần như bắt buộc.",
+    recommendedItems: ["guinsoos_rageblade", "deathblade", "last_whisper"],
     color: "border-amber-400",
   },
   {
@@ -775,8 +775,8 @@ export const TFT_CHAMPIONS: Champion[] = [
     role: "Physical Carry",
     skillName: "Heat Without Equal",
     skillDescription:
-      "Cleave AD; execute địch máu thấp. Chiếm 2 slot.",
-    recommendedItems: ["infinity_edge", "last_whisper", "guinsoos_rageblade"],
+      "Cleave AD; execute địch máu thấp. Chiếm 2 slot. BiS: IE + HoJ + BT/Sterak.",
+    recommendedItems: ["infinity_edge", "hand_of_justice", "bloodthirster"],
     color: "border-amber-400",
   },
   {

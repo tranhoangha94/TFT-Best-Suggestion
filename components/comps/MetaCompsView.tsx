@@ -56,11 +56,11 @@ export function MetaCompsView() {
       <div className="p-5 bg-gradient-to-r from-amber-950/60 via-slate-900 to-orange-950/60 border border-amber-500/30 rounded-2xl shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div>
           <h2 className="text-base font-extrabold text-white">
-            CẬP NHẬT ĐỘI HÌNH META MỚI NHẤT SET 18 — ENCHANTED WILDS (PATCH 18.1)
+            CẬP NHẬT ĐỘI HÌNH META MỚI NHẤT SET 18 — ENCHANTED WILDS (PATCH 18.1d)
           </h2>
           <p className="text-xs text-slate-400 mt-0.5">
-            Meta hiện tại: Hoa Linh Ahri, Tiên Phong Aphelios, Draven Fast 9 —
-            kèm sơ đồ hex, Wisp tip & lộ trình xoay bài.
+            Meta hiện tại: Nguyên Sinh / Thực Vật Malphite, Solar Kayle —
+            kèm BiS đồ, sơ đồ hex & lộ trình xoay bài.
           </p>
         </div>
 
@@ -107,7 +107,7 @@ export function MetaCompsView() {
             Lối Chơi:
           </span>
           {(
-            ["ALL", "Fast 8", "Fast 9", "Reroll Lvl 6", "Reroll Lvl 7"] as const
+            ["ALL", "Fast 8", "Fast 9", "Reroll Lvl 6", "Reroll Lvl 7", "Hyperroll"] as const
           ).map((ps) => (
             <button
               key={ps}

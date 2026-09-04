@@ -308,7 +308,7 @@ export const TFT_COMPLETED_ITEMS: Item[] = [
     isComponent: false,
     recipe: ['bf_sword', 'needlessly_large_rod'],
     description:
-      'Gây sát thương phép hoặc vật lý đều hồi máu theo % sát thương. Bắt buộc trên Akali N.O.V.A. để stall DoT.',
+      'Gây sát thương phép hoặc vật lý đều hồi máu theo % sát thương. BiS Cassio Defender / AP stall carries Patch 18.1d.',
     stats: '+15% AD, +20 AP',
     category: 'utility',
   },
