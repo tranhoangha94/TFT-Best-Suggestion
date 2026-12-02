@@ -1,6 +1,13 @@
 export type TierType = 'S+' | 'S' | 'A+' | 'A' | 'B';
 
-export type PlaystyleType = 'Fast 8' | 'Fast 9' | 'Reroll Lvl 6' | 'Reroll Lvl 7' | 'Hyperroll' | 'Lên Cấp Tiêu Chuẩn';
+export type PlaystyleType =
+  | 'Fast 8'
+  | 'Fast 9'
+  | 'Reroll Lvl 5'
+  | 'Reroll Lvl 6'
+  | 'Reroll Lvl 7'
+  | 'Hyperroll'
+  | 'Lên Cấp Tiêu Chuẩn';
 
 export type DifficultyType = 'Dễ' | 'Trung Bình' | 'Khó';
 
@@ -10,7 +17,7 @@ export interface Champion {
   id: string;
   name: string;
   engName?: string;
-  cost: 1 | 2 | 3 | 4 | 5;
+  cost: 1 | 2 | 3 | 4 | 5 | 7;
   traits: string[]; // trait IDs
   avatar: string; // URL or SVG identifier
   role: RoleType;

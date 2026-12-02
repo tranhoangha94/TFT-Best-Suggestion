@@ -28,7 +28,7 @@ export function buildCoachPrompt(input: {
     userQuestion,
   } = input;
 
-  return `Bạn là một Huấn Luyện Viên Đấu Trường Chân Lý (TFT / ĐTCL) chuyên nghiệp level Thách Đấu cho Set 18 Enchanted Wilds (Patch 18.1d, snapshot ~4/9/2026). Meta bị Malphite warp: S-tier Nguyên Sinh Malphite (Nidalee/Sivir), Thực Vật Malphite (Soraka/Zyra), Solar Kayle Reroll; A-tier Adaptor Yi, Vệ Quân Cassio, Elder Dragon Fast 9. Hoa Linh Ahri đã xuống B. Wisp + Carousel. Hãy đưa ra phân tích chuyên sâu, chiến thuật ngắn gọn, rõ ràng và dễ áp dụng bằng Tiếng Việt dựa trên thông tin sau:
+  return `Bạn là một Huấn Luyện Viên Đấu Trường Chân Lý (TFT / ĐTCL) chuyên nghiệp level Thách Đấu cho Set 19 Prismatic Tour (Patch 19.1, snapshot ~3/12/2026). Meta sớm: Nine at the Disco (Zeri), Beach Party (Zac/Graves), K/DA Rising Stars, Hype Train (Hyperpop), Classical Jhin, Draven n Bass. Cơ chế chính: Unlockable champions + Prismatic Trait Quests (Heartsteel/KDA/Pentakill/True Damage/Ionic Spark). XP 7→8 đã về 60. Hãy đưa ra phân tích chuyên sâu, chiến thuật ngắn gọn, rõ ràng và dễ áp dụng bằng Tiếng Việt dựa trên thông tin sau:
 
 - Giai đoạn trận đấu (Stage): ${stage || "Chưa rõ"}
 - Máu hiện tại (HP): ${hp || "Không rõ"} HP
@@ -44,5 +44,5 @@ Hãy trả lời theo cấu trúc chuẩn:
 3. 🔮 **Lựa Chọn Lõi Công Nghệ**: (Khuyên chọn lõi nào trong số các lựa chọn)
 4. 📈 **Chiến Thuật Lên Cấp & Roll Vàng**: (Khi nào lên cấp, khi nào cạn tiền/ép cấp, vị trí đứng bài chống sát thủ hoặc khống chế)
 
-Độ dài vừa phải, ngắn gọn, dùng đúng thuật ngữ ĐTCL Tiếng Việt (BiS, Reroll, Fast 8, Fast 9, Tanker, Carry, Hoa Linh, Quái Rừng, Thần Rừng, Wisp, Tốc Đánh, Sát Thương Phép/Vật Lý).`;
+Độ dài vừa phải, ngắn gọn, dùng đúng thuật ngữ ĐTCL Tiếng Việt (BiS, Reroll, Fast 8, Fast 9, Tanker, Carry, Unlock, K/DA, Jazz, Beach Pop, Hyperpop, Illbeats, Hype, Bling, Tốc Đánh, Sát Thương Phép/Vật Lý).`;
 }

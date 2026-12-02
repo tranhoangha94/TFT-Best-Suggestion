@@ -1,13 +1,12 @@
 import { Augment } from '@/types';
 
 export const TFT_AUGMENTS: Augment[] = [
-  // SILVER
   {
     id: 'bac_tro_cap',
     name: 'Trợ Cấp',
     tier: 'silver',
     icon: '💰',
-    description: 'Nhận vàng sớm và hỗ trợ lãi suất — quan trọng vì shop xen kẽ Wisp.',
+    description: 'Vàng sớm — quan trọng vì Unlockable cần item/tempo Stage 2.',
     category: 'econ',
   },
   {
@@ -15,66 +14,39 @@ export const TFT_AUGMENTS: Augment[] = [
     name: 'Kho Mảnh',
     tier: 'silver',
     icon: '🧩',
-    description: 'Thêm mảnh trang bị ngẫu nhiên để slam tempo Stage 2–3.',
+    description: 'Thêm component — slam sớm vừa thắng combat vừa mở unlock quest.',
     category: 'combat',
   },
   {
-    id: 'bac_blossom_crest',
-    name: 'Huy Hiệu Hoa Linh',
+    id: 'bac_beach_crest',
+    name: 'Huy Hiệu Beach Pop',
     tier: 'silver',
-    icon: '🌸',
-    description: 'Nhận Huy Hiệu Hoa Linh — giúp chốt 5/7 Blossom và Wisp nâng cấp sớm.',
+    icon: '🏄',
+    description: 'Huy Hiệu Beach Pop — chốt 5/7 Beach và unlock Zac/Ashe dễ hơn.',
     category: 'emblem',
   },
   {
-    id: 'bac_riftbeast_crest',
-    name: 'Huy Hiệu Quái Rừng',
+    id: 'bac_kda_crest',
+    name: 'Huy Hiệu K/DA',
     tier: 'silver',
-    icon: '🦖',
-    description: 'Nhận Huy Hiệu Quái Rừng — Alpha Mark / vertical Riftbeast linh hoạt hơn.',
+    icon: '🎤',
+    description: 'Huy Hiệu K/DA — tăng tổng sao / song stack cho Rising Stars.',
     category: 'emblem',
   },
   {
-    id: 'bac_coven_crest',
-    name: 'Huy Hiệu Tiên Hắc Ám',
-    tier: 'silver',
-    icon: '🕯️',
-    description: 'Nhận Huy Hiệu Coven — hỗ trợ line Cassiopeia / Flora / Morgana.',
-    category: 'emblem',
-  },
-  {
-    id: 'bac_solar_crest',
-    name: 'Huy Hiệu Mặt Trời',
-    tier: 'silver',
-    icon: '☀️',
-    description: 'Nhận Huy Hiệu Solar — mạnh cho Kayle reroll và Eclipse flex.',
-    category: 'emblem',
-  },
-
-  // GOLD
-  {
-    id: 'vang_wisp_rebate',
-    name: 'Wisp Rebate',
+    id: 'vang_star_power',
+    name: 'Star Power',
     tier: 'gold',
-    icon: '✨',
-    description:
-      'Hoàn vàng khi mua Wisp — BiS gần như tuyệt đối trên Hoa Linh Ahri / vertical Blossom.',
-    category: 'econ',
-  },
-  {
-    id: 'vang_artifact_armory',
-    name: 'Kho Artifact',
-    tier: 'gold',
-    icon: '🏺',
-    description: 'Nhận Artifact (kiểm tra tooltip Set 18 — pool đã đổi). Hỗ trợ AD/AP flex.',
-    category: 'combat',
+    icon: '⭐',
+    description: 'Nhận Lillia + Neeko; mỗi lần 2★ K/DA nhận thêm 1 K/DA miễn phí. BiS Rising Stars.',
+    category: 'reroll',
   },
   {
     id: 'vang_tiep_suc',
     name: 'Tiếp Sức',
     tier: 'gold',
     icon: '⚡',
-    description: 'Combat augment linh hoạt — ưu tiên khi đã có item core cho carry.',
+    description: 'Combat augment linh hoạt khi đã có đồ core cho carry.',
     category: 'combat',
   },
   {
@@ -82,26 +54,31 @@ export const TFT_AUGMENTS: Augment[] = [
     name: 'Hàng Chờ Tiến Hóa',
     tier: 'gold',
     icon: '📈',
-    description: 'Hỗ trợ econ / XP hướng Fast 8–9 (Ahri, Aphelios, Draven).',
+    description: 'Econ/XP hỗ trợ Fast 8–9 (Zeri, Jhin, Beach) hoặc ổn định reroll.',
     category: 'econ',
+  },
+  {
+    id: 'vang_artifact_armory',
+    name: 'Kho Artifact',
+    tier: 'gold',
+    icon: '🏺',
+    description: 'Artifact mạnh — đẩy Yi-style / AD carries lên một bậc.',
+    category: 'combat',
   },
   {
     id: 'vang_birthday',
     name: 'Birthday Reunion',
     tier: 'gold',
     icon: '🎂',
-    description:
-      'Rework 18.1: 2★ 2-cost → component lúc level 6 → 2★ 5-cost lúc level 9. Mạnh cho Fast 9.',
+    description: '2★ 2-cost → component level 6 → 2★ 5-cost level 9. Mạnh Fast 9.',
     category: 'econ',
   },
-
-  // PRISMATIC
   {
     id: 'kim_cuong_khuyen_mai_2_1',
     name: 'Khuyến Mãi 2-1',
     tier: 'prismatic',
     icon: '💎',
-    description: 'Econ prismatic mạnh — giữ nhịp mua Wisp và level.',
+    description: 'Econ prismatic — giữ nhịp unlock + level.',
     category: 'econ',
   },
   {
@@ -109,7 +86,7 @@ export const TFT_AUGMENTS: Augment[] = [
     name: 'Level Up',
     tier: 'prismatic',
     icon: '🚀',
-    description: 'BiS cho Draven / Elder Fast 9 — ép lên 9 đúng nhịp 5-1/5-2.',
+    description: 'BiS Fast 9 (Zeri Disco / Classical cap / Gu Feng level 11 path).',
     category: 'econ',
   },
 ];

@@ -1,0 +1,1230 @@
+[
+  {
+    "id": "elise",
+    "name": "Elise",
+    "cost": 1,
+    "traits": [
+      "ionic_spark",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Elise/square",
+    "cdragonKey": "Elise"
+  },
+  {
+    "id": "gnar",
+    "name": "Gnar",
+    "cost": 1,
+    "traits": [
+      "pentakill",
+      "trickshot"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Gnar/square",
+    "cdragonKey": "Gnar"
+  },
+  {
+    "id": "katarina",
+    "name": "Katarina",
+    "cost": 1,
+    "traits": [
+      "classical",
+      "renegade"
+    ],
+    "skill": "Ability",
+    "desc": "Heartsteel Upgrade: At 70% Health, turn into the Shadow Assassin, briefly becoming untargetable and dealing 35% bonus magic damage for the rest of combat.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Katarina/square",
+    "cdragonKey": "Katarina"
+  },
+  {
+    "id": "kayn",
+    "name": "Kayn",
+    "cost": 1,
+    "traits": [
+      "heartsteel",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Kayn/square",
+    "cdragonKey": "Kayn"
+  },
+  {
+    "id": "kennen",
+    "name": "Kennen",
+    "cost": 1,
+    "traits": [
+      "true_damage",
+      "bodyguard"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Kennen/square",
+    "cdragonKey": "Kennen"
+  },
+  {
+    "id": "kobuko",
+    "name": "Kobuko",
+    "cost": 1,
+    "traits": [
+      "hyperpop",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Kobuko/square",
+    "cdragonKey": "Kobuko"
+  },
+  {
+    "id": "lillia",
+    "name": "Lillia",
+    "cost": 1,
+    "traits": [
+      "kda",
+      "bodyguard"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Lillia/square",
+    "cdragonKey": "Lillia"
+  },
+  {
+    "id": "neeko",
+    "name": "Neeko",
+    "cost": 1,
+    "traits": [
+      "kda",
+      "encore"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Neeko/square",
+    "cdragonKey": "Neeko"
+  },
+  {
+    "id": "olaf",
+    "name": "Olaf",
+    "cost": 1,
+    "traits": [
+      "pentakill",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Olaf/square",
+    "cdragonKey": "Olaf"
+  },
+  {
+    "id": "sett",
+    "name": "Sett",
+    "cost": 1,
+    "traits": [
+      "heartsteel",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Sett/square",
+    "cdragonKey": "Sett"
+  },
+  {
+    "id": "taric",
+    "name": "Taric",
+    "cost": 1,
+    "traits": [
+      "beach_pop",
+      "choreographer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Taric/square",
+    "cdragonKey": "Taric"
+  },
+  {
+    "id": "varus",
+    "name": "Varus",
+    "cost": 1,
+    "traits": [
+      "rock",
+      "hitmaker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Varus/square",
+    "cdragonKey": "Varus"
+  },
+  {
+    "id": "yunara",
+    "name": "Yunara",
+    "cost": 1,
+    "traits": [
+      "ionic_spark",
+      "prodigy"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Yunara/square",
+    "cdragonKey": "Yunara"
+  },
+  {
+    "id": "ziggs",
+    "name": "Ziggs",
+    "cost": 1,
+    "traits": [
+      "hyperpop",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Ziggs/square",
+    "cdragonKey": "Ziggs"
+  },
+  {
+    "id": "zoe",
+    "name": "Zoe",
+    "cost": 1,
+    "traits": [
+      "beach_pop",
+      "prodigy"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 1-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Zoe/square",
+    "cdragonKey": "Zoe"
+  },
+  {
+    "id": "annie",
+    "name": "Annie",
+    "cost": 2,
+    "traits": [
+      "ionic_spark",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Annie/square",
+    "cdragonKey": "Annie"
+  },
+  {
+    "id": "ashe",
+    "name": "Ashe",
+    "cost": 2,
+    "traits": [
+      "beach_pop",
+      "swiftstriker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Ashe/square",
+    "cdragonKey": "Ashe"
+  },
+  {
+    "id": "camille",
+    "name": "Camille",
+    "cost": 2,
+    "traits": [
+      "rock",
+      "renegade"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Camille/square",
+    "cdragonKey": "Camille"
+  },
+  {
+    "id": "ezreal",
+    "name": "Ezreal",
+    "cost": 2,
+    "traits": [
+      "heartsteel",
+      "prodigy"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Ezreal/square",
+    "cdragonKey": "Ezreal"
+  },
+  {
+    "id": "gragas",
+    "name": "Gragas",
+    "cost": 2,
+    "traits": [
+      "kda",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Gragas/square",
+    "cdragonKey": "Gragas"
+  },
+  {
+    "id": "illaoi",
+    "name": "Illaoi",
+    "cost": 2,
+    "traits": [
+      "illbeats",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Illaoi/square",
+    "cdragonKey": "Illaoi"
+  },
+  {
+    "id": "jax",
+    "name": "Jax",
+    "cost": 2,
+    "traits": [
+      "edm",
+      "swiftstriker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Jax/square",
+    "cdragonKey": "Jax"
+  },
+  {
+    "id": "karthus",
+    "name": "Karthus",
+    "cost": 2,
+    "traits": [
+      "pentakill",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Karthus/square",
+    "cdragonKey": "Karthus"
+  },
+  {
+    "id": "lucian",
+    "name": "Lucian",
+    "cost": 2,
+    "traits": [
+      "jazz",
+      "trickshot"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Lucian/square",
+    "cdragonKey": "Lucian"
+  },
+  {
+    "id": "lulu",
+    "name": "Lulu",
+    "cost": 2,
+    "traits": [
+      "hyperpop",
+      "prodigy"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Lulu/square",
+    "cdragonKey": "Lulu"
+  },
+  {
+    "id": "lux",
+    "name": "Lux",
+    "cost": 2,
+    "traits": [
+      "ionic_spark",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Lux/square",
+    "cdragonKey": "Lux"
+  },
+  {
+    "id": "nasus",
+    "name": "Nasus",
+    "cost": 2,
+    "traits": [
+      "classical",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Nasus/square",
+    "cdragonKey": "Nasus"
+  },
+  {
+    "id": "qiyana",
+    "name": "Qiyana",
+    "cost": 2,
+    "traits": [
+      "true_damage",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Qiyana/square",
+    "cdragonKey": "Qiyana"
+  },
+  {
+    "id": "renata",
+    "name": "Renata Glasc",
+    "cost": 2,
+    "traits": [
+      "classical",
+      "manager"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Renata/square",
+    "cdragonKey": "Renata"
+  },
+  {
+    "id": "renekton",
+    "name": "Renekton",
+    "cost": 2,
+    "traits": [
+      "beach_pop",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Renekton/square",
+    "cdragonKey": "Renekton"
+  },
+  {
+    "id": "samira",
+    "name": "Samira",
+    "cost": 2,
+    "traits": [
+      "classical",
+      "renegade"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Samira/square",
+    "cdragonKey": "Samira"
+  },
+  {
+    "id": "seraphine",
+    "name": "Seraphine",
+    "cost": 2,
+    "traits": [
+      "indie",
+      "prodigy"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Seraphine/square",
+    "cdragonKey": "Seraphine"
+  },
+  {
+    "id": "tristana",
+    "name": "Tristana",
+    "cost": 2,
+    "traits": [
+      "hyperpop",
+      "hitmaker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 2-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Tristana/square",
+    "cdragonKey": "Tristana"
+  },
+  {
+    "id": "amumu",
+    "name": "Amumu",
+    "cost": 3,
+    "traits": [
+      "emo",
+      "bodyguard"
+    ],
+    "skill": "So Sad and Lorn",
+    "desc": "Heal 450/575/725 . Toss bandages at the 4 nearest enemies, dealing 100/150/240 magic damage and Stunning them for 1.25/1.5/1.75 seconds. Heal: 575",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Amumu/square",
+    "cdragonKey": "Amumu"
+  },
+  {
+    "id": "bard",
+    "name": "Bard",
+    "cost": 3,
+    "traits": [
+      "jazz",
+      "manager"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Bard/square",
+    "cdragonKey": "Bard"
+  },
+  {
+    "id": "braum",
+    "name": "Braum",
+    "cost": 3,
+    "traits": [
+      "illbeats",
+      "bodyguard"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Braum/square",
+    "cdragonKey": "Braum"
+  },
+  {
+    "id": "briar",
+    "name": "Briar",
+    "cost": 3,
+    "traits": [
+      "ionic_spark",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Briar/square",
+    "cdragonKey": "Briar"
+  },
+  {
+    "id": "draven",
+    "name": "Draven",
+    "cost": 3,
+    "traits": [
+      "illbeats",
+      "hitmaker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Draven/square",
+    "cdragonKey": "Draven"
+  },
+  {
+    "id": "ekko",
+    "name": "Ekko",
+    "cost": 3,
+    "traits": [
+      "true_damage",
+      "swiftstriker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Ekko/square",
+    "cdragonKey": "Ekko"
+  },
+  {
+    "id": "evelynn",
+    "name": "Evelynn",
+    "cost": 3,
+    "traits": [
+      "kda",
+      "renegade"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Evelynn/square",
+    "cdragonKey": "Evelynn"
+  },
+  {
+    "id": "galio",
+    "name": "Galio",
+    "cost": 3,
+    "traits": [
+      "jazz",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Galio/square",
+    "cdragonKey": "Galio"
+  },
+  {
+    "id": "ksante",
+    "name": "K'Sante",
+    "cost": 3,
+    "traits": [
+      "heartsteel",
+      "bodyguard"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/KSante/square",
+    "cdragonKey": "KSante"
+  },
+  {
+    "id": "kaisa",
+    "name": "Kai'Sa",
+    "cost": 3,
+    "traits": [
+      "kda",
+      "hitmaker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Kaisa/square",
+    "cdragonKey": "Kaisa"
+  },
+  {
+    "id": "malzahar",
+    "name": "Malzahar",
+    "cost": 3,
+    "traits": [
+      "composer",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Malzahar/square",
+    "cdragonKey": "Malzahar"
+  },
+  {
+    "id": "senna",
+    "name": "Senna",
+    "cost": 3,
+    "traits": [
+      "true_damage",
+      "trickshot"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Senna/square",
+    "cdragonKey": "Senna"
+  },
+  {
+    "id": "swain",
+    "name": "Swain",
+    "cost": 3,
+    "traits": [
+      "rock",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Swain/square",
+    "cdragonKey": "Swain"
+  },
+  {
+    "id": "syndra",
+    "name": "Syndra",
+    "cost": 3,
+    "traits": [
+      "beach_pop",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Syndra/square",
+    "cdragonKey": "Syndra"
+  },
+  {
+    "id": "tibbers",
+    "name": "Tibbers",
+    "cost": 3,
+    "traits": [
+      "ionic_spark",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Annie/square",
+    "cdragonKey": "Annie"
+  },
+  {
+    "id": "viego",
+    "name": "Viego",
+    "cost": 3,
+    "traits": [
+      "pentakill",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 3-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Viego/square",
+    "cdragonKey": "Viego"
+  },
+  {
+    "id": "ahri",
+    "name": "Ahri",
+    "cost": 4,
+    "traits": [
+      "kda",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Ahri/square",
+    "cdragonKey": "Ahri"
+  },
+  {
+    "id": "alistar",
+    "name": "Alistar",
+    "cost": 4,
+    "traits": [
+      "country",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Alistar/square",
+    "cdragonKey": "Alistar"
+  },
+  {
+    "id": "alune",
+    "name": "Alune",
+    "cost": 4,
+    "traits": [
+      "heartsteel",
+      "prodigy"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Alune/square",
+    "cdragonKey": "Alune"
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "cost": 4,
+    "traits": [
+      "ionic_spark",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Aurora/square",
+    "cdragonKey": "Aurora"
+  },
+  {
+    "id": "garen",
+    "name": "Garen",
+    "cost": 4,
+    "traits": [
+      "synthwave",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Garen/square",
+    "cdragonKey": "Garen"
+  },
+  {
+    "id": "graves",
+    "name": "Graves",
+    "cost": 4,
+    "traits": [
+      "beach_pop",
+      "hitmaker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Graves/square",
+    "cdragonKey": "Graves"
+  },
+  {
+    "id": "jhin",
+    "name": "Jhin",
+    "cost": 4,
+    "traits": [
+      "classical",
+      "trickshot"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Jhin/square",
+    "cdragonKey": "Jhin"
+  },
+  {
+    "id": "jinx",
+    "name": "Jinx",
+    "cost": 4,
+    "traits": [
+      "ionic_spark",
+      "hitmaker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Jinx/square",
+    "cdragonKey": "Jinx"
+  },
+  {
+    "id": "kayle",
+    "name": "Kayle",
+    "cost": 4,
+    "traits": [
+      "pentakill",
+      "swiftstriker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Kayle/square",
+    "cdragonKey": "Kayle"
+  },
+  {
+    "id": "leona",
+    "name": "Leona",
+    "cost": 4,
+    "traits": [
+      "kda",
+      "bodyguard"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Leona/square",
+    "cdragonKey": "Leona"
+  },
+  {
+    "id": "locke",
+    "name": "Locke",
+    "cost": 4,
+    "traits": [
+      "rock",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Pyke/square",
+    "cdragonKey": "Pyke"
+  },
+  {
+    "id": "mel",
+    "name": "Mel",
+    "cost": 4,
+    "traits": [
+      "rb",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Mel/square",
+    "cdragonKey": "Mel"
+  },
+  {
+    "id": "shyvana",
+    "name": "Shyvana",
+    "cost": 4,
+    "traits": [
+      "ionic_spark",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Shyvana/square",
+    "cdragonKey": "Shyvana"
+  },
+  {
+    "id": "thresh",
+    "name": "Thresh",
+    "cost": 4,
+    "traits": [
+      "classical",
+      "manager"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Thresh/square",
+    "cdragonKey": "Thresh"
+  },
+  {
+    "id": "vayne",
+    "name": "Vayne",
+    "cost": 4,
+    "traits": [
+      "rock",
+      "swiftstriker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Vayne/square",
+    "cdragonKey": "Vayne"
+  },
+  {
+    "id": "wukong",
+    "name": "Wukong",
+    "cost": 4,
+    "traits": [
+      "gu_feng",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/MonkeyKing/square",
+    "cdragonKey": "MonkeyKing"
+  },
+  {
+    "id": "xayah",
+    "name": "Xayah",
+    "cost": 4,
+    "traits": [
+      "gu_feng",
+      "trickshot"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Xayah/square",
+    "cdragonKey": "Xayah"
+  },
+  {
+    "id": "yasuo",
+    "name": "Yasuo",
+    "cost": 4,
+    "traits": [
+      "true_damage",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Yasuo/square",
+    "cdragonKey": "Yasuo"
+  },
+  {
+    "id": "yone",
+    "name": "Yone",
+    "cost": 4,
+    "traits": [
+      "heartsteel",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Yone/square",
+    "cdragonKey": "Yone"
+  },
+  {
+    "id": "yorick",
+    "name": "Yorick",
+    "cost": 4,
+    "traits": [
+      "pentakill",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Yorick/square",
+    "cdragonKey": "Yorick"
+  },
+  {
+    "id": "yuumi",
+    "name": "Yuumi",
+    "cost": 4,
+    "traits": [
+      "illbeats",
+      "prodigy"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Yuumi/square",
+    "cdragonKey": "Yuumi"
+  },
+  {
+    "id": "zac",
+    "name": "Zac",
+    "cost": 4,
+    "traits": [
+      "beach_pop",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 4-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Zac/square",
+    "cdragonKey": "Zac"
+  },
+  {
+    "id": "akali_kda",
+    "name": "Akali (K/DA)",
+    "cost": 5,
+    "traits": [
+      "kda",
+      "renegade"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Akali/square",
+    "cdragonKey": "Akali"
+  },
+  {
+    "id": "akali_td",
+    "name": "Akali (True Damage)",
+    "cost": 5,
+    "traits": [
+      "true_damage",
+      "freestyle",
+      "freestyle",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Akali/square",
+    "cdragonKey": "Akali"
+  },
+  {
+    "id": "aphelios",
+    "name": "Aphelios",
+    "cost": 5,
+    "traits": [
+      "heartsteel",
+      "hitmaker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Aphelios/square",
+    "cdragonKey": "Aphelios"
+  },
+  {
+    "id": "drmundo",
+    "name": "Dr. Mundo",
+    "cost": 5,
+    "traits": [
+      "record_mogul",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/DrMundo/square",
+    "cdragonKey": "DrMundo"
+  },
+  {
+    "id": "gwen",
+    "name": "Gwen",
+    "cost": 5,
+    "traits": [
+      "ionic_spark",
+      "melodic_heart",
+      "slayer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Gwen/square",
+    "cdragonKey": "Gwen"
+  },
+  {
+    "id": "janna",
+    "name": "Janna",
+    "cost": 5,
+    "traits": [
+      "gu_feng",
+      "windblessed",
+      "manager"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Janna/square",
+    "cdragonKey": "Janna"
+  },
+  {
+    "id": "leesin",
+    "name": "Lee Sin",
+    "cost": 5,
+    "traits": [
+      "gu_feng",
+      "swiftstriker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/LeeSin/square",
+    "cdragonKey": "LeeSin"
+  },
+  {
+    "id": "miss_fortune",
+    "name": "Miss Fortune",
+    "cost": 5,
+    "traits": [
+      "eight_bit",
+      "hitmaker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/MissFortune/square",
+    "cdragonKey": "MissFortune"
+  },
+  {
+    "id": "mordekaiser",
+    "name": "Mordekaiser",
+    "cost": 5,
+    "traits": [
+      "pentakill",
+      "juggernaut"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Mordekaiser/square",
+    "cdragonKey": "Mordekaiser"
+  },
+  {
+    "id": "nidalee",
+    "name": "Nidalee",
+    "cost": 5,
+    "traits": [
+      "mariachi",
+      "renegade"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Nidalee/square",
+    "cdragonKey": "Nidalee"
+  },
+  {
+    "id": "nunu",
+    "name": "Nunu & Willump",
+    "cost": 5,
+    "traits": [
+      "disco",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Nunu/square",
+    "cdragonKey": "Nunu"
+  },
+  {
+    "id": "pyke",
+    "name": "Pyke",
+    "cost": 5,
+    "traits": [
+      "rock",
+      "renegade"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Pyke/square",
+    "cdragonKey": "Pyke"
+  },
+  {
+    "id": "rell",
+    "name": "Rell",
+    "cost": 5,
+    "traits": [
+      "rb",
+      "beat_master",
+      "bodyguard"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Rell/square",
+    "cdragonKey": "Rell"
+  },
+  {
+    "id": "taliyah",
+    "name": "Taliyah",
+    "cost": 5,
+    "traits": [
+      "beach_pop",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Taliyah/square",
+    "cdragonKey": "Taliyah"
+  },
+  {
+    "id": "teemo",
+    "name": "Teemo",
+    "cost": 5,
+    "traits": [
+      "hyperpop",
+      "hype_man",
+      "trickshot"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Teemo/square",
+    "cdragonKey": "Teemo"
+  },
+  {
+    "id": "twisted_fate",
+    "name": "Twisted Fate",
+    "cost": 5,
+    "traits": [
+      "tango",
+      "trickshot"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/TwistedFate/square",
+    "cdragonKey": "TwistedFate"
+  },
+  {
+    "id": "vi",
+    "name": "Vi",
+    "cost": 5,
+    "traits": [
+      "edm",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Classical Arcanist",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Vi/square",
+    "cdragonKey": "Vi"
+  },
+  {
+    "id": "vladimir",
+    "name": "Vladimir",
+    "cost": 5,
+    "traits": [
+      "classical",
+      "arcanist"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Vladimir/square",
+    "cdragonKey": "Vladimir"
+  },
+  {
+    "id": "zeri",
+    "name": "Zeri",
+    "cost": 5,
+    "traits": [
+      "goth",
+      "swiftstriker"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 5-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Zeri/square",
+    "cdragonKey": "Zeri"
+  },
+  {
+    "id": "baron",
+    "name": "Baron Nashor",
+    "cost": 7,
+    "traits": [
+      "one_monster_band",
+      "frontman"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 7-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/ChoGath/square",
+    "cdragonKey": "ChoGath"
+  },
+  {
+    "id": "rakan",
+    "name": "Rakan",
+    "cost": 7,
+    "traits": [
+      "boy_band",
+      "choreographer"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 7-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Rakan/square",
+    "cdragonKey": "Rakan"
+  },
+  {
+    "id": "smeech",
+    "name": "Smeech",
+    "cost": 7,
+    "traits": [
+      "jazz",
+      "manager"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 7-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Gnar/square",
+    "cdragonKey": "Gnar"
+  },
+  {
+    "id": "sona",
+    "name": "Sona",
+    "cost": 7,
+    "traits": [
+      "producer",
+      "prodigy"
+    ],
+    "skill": "Ability",
+    "desc": "Tướng 7-cost của Set 19 Prismatic Tour.",
+    "avatar": "https://cdn.communitydragon.org/latest/champion/Sona/square",
+    "cdragonKey": "Sona"
+  }
+]

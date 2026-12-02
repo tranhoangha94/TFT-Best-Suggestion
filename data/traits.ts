@@ -2,490 +2,581 @@ import { Trait } from '@/types';
 
 export const TFT_TRAITS: Trait[] = [
   {
-    id: "attuned",
-    name: "Hòa Hợp",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_attuned.png",
+    id: "beach_pop",
+    name: "Nhạc Beach Pop",
+    icon: "🏄",
     type: "origin",
-    description:
-      "Alune mạnh nhất của bạn sẽ chuyển sang một pha trăng mới sau mỗi lần thi triển. Khi mặt trăng ở pha bán nguyệt hoặc khuyết hơn, đội của bạn nhận @Durability*100@% Chống Chịu. Khi ở những pha còn lại, đội của bạn nhận @DamageAmp*100@% Khuếch Đại Sát Thương.",
-    color: "from-indigo-200 to-violet-600",
+    description: "Nhạc cụ placeable buff đồng minh kề bên; Beach Pop nhận AS + Mana.",
+    color: "from-cyan-300 to-amber-500",
     breakpoints: [
-      { count: 1, description: "Unique" }
+      { count: 3, description: "1 nhạc cụ placeable" },
+      { count: 5, description: "2 nhạc cụ; buff mạnh hơn" },
+      { count: 7, description: "Ocean breeze heal + Mana" }
     ],
   },
   {
-    id: "avatar",
-    name: "Thế Thần",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_avatar.png",
+    id: "classical",
+    name: "Cổ Điển",
+    icon: "🎻",
     type: "origin",
-    description:
-      "Sở hữu một tướng Thế Thần sẽ biến mọi tướng Thế Thần khác trong cửa hàng của bạn về Tộc/Hệ của tướng Thế Thần đó. Tộc/Hệ được chọn của tướng Thế Thần sẽ được tính gấp đôi cho các mốc thưởng Tộc/Hệ.",
-    color: "from-yellow-200 to-amber-500",
+    description: "Captivate địch; Damage Amp tăng theo số địch bị captivate.",
+    color: "from-amber-200 to-stone-700",
     breakpoints: [
-      { count: 1, description: "Unique" }
+      { count: 2, description: "Captivate cơ bản" },
+      { count: 4, description: "Damage Amp mạnh hơn" },
+      { count: 6, description: "Captivate tối đa" }
     ],
   },
   {
-    id: "blackthorn",
-    name: "Gai Đen",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_oldgod.png",
+    id: "edm",
+    name: "EDM",
+    icon: "🎧",
     type: "origin",
-    description:
-      "Đồng minh trên ô Gai Đen sẽ bị hiến tế trước khi giao tranh, tăng Máu cho các tướng của bạn. Tướng Gai Đen nhận thêm chỉ số dựa trên Vai Trò, Cấp Sao và Giá của vật tế. Health@ %i:scaleHealth%; Hiệu ứng cộng thêm mạnh hơn @StatMultiplier*100@% ...",
-    color: "from-violet-500 to-purple-900",
+    description: "Kỹ năng EDM mạnh hơn / nhanh hơn / cứng hơn.",
+    color: "from-fuchsia-400 to-indigo-700",
     breakpoints: [
-      { count: 2, description: "Bronze: Health 175.0" },
-      { count: 4, description: "Silver: Health 300.0, StatMultiplier 30%" },
-      { count: 6, description: "Gold: Health 550.0, StatMultiplier 60%" }
+      { count: 2, description: "EDM abilities tăng cường" }
     ],
   },
   {
-    id: "blossom",
-    name: "Hoa Linh",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_blossom.png",
+    id: "gu_feng",
+    name: "Cổ Phong",
+    icon: "🧧",
     type: "origin",
-    description:
-      "Sau giao tranh, các Tinh Linh của bạn được cường hóa. Tướng Hoa Linh nhận thêm Sức Mạnh Công Kích, Sức Mạnh Phép Thuật và @BonusHealth*100@% Máu tối đa. :scaleAD%%i:scaleAP% @ADAP*100@% %i:scaleAD%%i:scaleAP% (@M...",
-    color: "from-pink-400 to-rose-700",
+    description: "Chỉ số scale theo cấp người chơi; mốc 4 chọn Scroll (kể cả đường level 11).",
+    color: "from-red-400 to-amber-700",
     breakpoints: [
-      { count: 3, description: "Bronze: ADAP 12%" },
-      { count: 5, description: "Silver: ADAP 30%" },
-      { count: 7, description: "Gold: ADAP 40%, GoldPerCharmPurchased 400%" },
-      { count: 9, description: "Gold: ADAP 45%" },
-      { count: 11, description: "Chromatic: ADAP 100%" }
+      { count: 2, description: "Stats theo level" },
+      { count: 3, description: "Stats mạnh hơn" },
+      { count: 4, description: "Chọn Scroll Heavenly / Beast" }
     ],
   },
   {
-    id: "bounty_seeker",
-    name: "Săn Thưởng",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_bountyseeker.png",
+    id: "heartsteel",
+    name: "Heartsteel",
+    icon: "💓",
     type: "origin",
-    description:
-      "Chọn một nhiệm vụ. Draven mạnh nhất của bạn có thể hoàn thành nhiệm vụ săn thưởng để nhận phần thưởng tương ứng. Sau khi hoàn thành một nhiệm vụ săn thưởng, hãy chọn nhiệm vụ tiếp theo.",
-    color: "from-amber-400 to-yellow-700",
+    description: "Buff đội; chọn Bias cường hóa kỹ năng ở mốc 3 và 5.",
+    color: "from-rose-400 to-red-800",
     breakpoints: [
-      { count: 1, description: "Unique" }
+      { count: 1, description: "Team bonus nhẹ" },
+      { count: 3, description: "Chọn Bias 1" },
+      { count: 5, description: "Chọn Bias 2" },
+      { count: 7, description: "Bias tối đa / Prismatic quest" }
     ],
   },
   {
-    id: "caustic",
-    name: "Ăn Mòn",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_caustic.png",
+    id: "hyperpop",
+    name: "Hyperpop",
+    icon: "🍭",
     type: "origin",
-    description:
-      "Sát thương Ăn Mòn sẽ Cào Xé và Phân Tách kẻ địch @ShredPercent@% trong @ShredDuration@ giây. Cào Xé: giảm Kháng Phép Phân Tách: giảm Giáp",
-    color: "from-lime-500 to-yellow-800",
+    description: "HP + AS; sau combat tạo Hype theo sao/hạ gục để nhận thưởng.",
+    color: "from-pink-300 to-violet-600",
     breakpoints: [
-      { count: 1, description: "Unique" }
+      { count: 2, description: "HP + AS; Hype x1.5" },
+      { count: 3, description: "Hype x3" },
+      { count: 4, description: "Hype cao hơn" },
+      { count: 5, description: "Hype tối đa" }
     ],
   },
   {
-    id: "coven",
-    name: "Tiên Hắc Ám",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_coven.png",
+    id: "illbeats",
+    name: "Illbeats",
+    icon: "🎛️",
     type: "origin",
-    description:
-      "Nhận Tinh Hoa khi hạ gục tướng, và nhận thêm khi thua giao tranh người chơi. Bắt đầu từ mốc @EssenceForRitualTooltip@ Tinh Hoa, bạn có thể chọn chuyển đổi Tinh Hoa thành phần thưởng hoặc tiếp tục tích lũy. Mỗi phần thưởng yêu cầu lượng Tinh Hoa tăng dần. gục, @Esse...",
-    color: "from-fuchsia-500 to-indigo-900",
+    description: "Mixer Decibel phân bổ HP/AD/AP/vàng; cả đội hưởng một phần.",
+    color: "from-lime-400 to-emerald-800",
     breakpoints: [
-      { count: 3, description: "Bronze: EssencePerDeath 200%, EssencePerLoss 18.0" },
-      { count: 4, description: "Silver: EssencePerDeath 200%, EssencePerLoss 25.0" },
-      { count: 5, description: "Silver: EssencePerDeath 300%, EssencePerLoss 32.0" },
-      { count: 7, description: "Gold: EssencePerDeath 10.0, EssencePerLoss 60.0" }
+      { count: 2, description: "10 Decibel Mixer" },
+      { count: 3, description: "14 Decibel" },
+      { count: 4, description: "18 Decibel + mix mạnh hơn 50%" }
     ],
   },
   {
-    id: "eclipse",
-    name: "Thiên Thực",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_eclipse.png",
+    id: "ionic_spark",
+    name: "Ionic Spark",
+    icon: "⚡",
     type: "origin",
-    description:
-      "Sau @DelaySeconds@ giây giao tranh, tướng Thiên Thực sẽ hạ gục kẻ địch có lượng Máu thấp nhất, lặp lại sau mỗi @EclipseBeamPeriod@ giây.",
-    color: "from-slate-400 to-zinc-900",
+    description: "Fan mang quà mỗi vài giây; Ionic Spark nhận thêm Máu.",
+    color: "from-yellow-300 to-orange-600",
     breakpoints: [
-      { count: 0, description: "Bronze" }
+      { count: 3, description: "Fans mang quà" },
+      { count: 5, description: "Quà tốt hơn" },
+      { count: 7, description: "Thưởng vĩnh viễn" },
+      { count: 10, description: "Prismatic: fans rush sân khấu" }
     ],
   },
   {
-    id: "elderwood",
-    name: "Thần Rừng",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_elderwood.png",
+    id: "jazz",
+    name: "Jazz",
+    icon: "🎷",
     type: "origin",
-    description:
-      "Nhận các cây Thần Rừng có thể đặt được. ts@) Cây Vỏ Đá thứ hai & các Cây Vỏ Đá được tăng @StonebarkTreeBonusHealth@ Máu thành 2 sao c hình thành",
-    color: "from-lime-400 to-green-800",
+    description: "Mỗi trait active (không unique) tăng Máu và Damage Amp cả đội.",
+    color: "from-amber-400 to-fuchsia-700",
     breakpoints: [
-      { count: 3, description: "Bronze" },
-      { count: 5, description: "Silver: StonebarkTreeBonusHealth 200.0" },
-      { count: 7, description: "Gold" },
-      { count: 9, description: "Gold" },
-      { count: 11, description: "Chromatic" }
+      { count: 2, description: "HP + DA theo trait" },
+      { count: 3, description: "Hệ số cao hơn" },
+      { count: 4, description: "Hệ số tối đa (~3.5% HP / 2% DA mỗi trait)" }
     ],
   },
   {
-    id: "emerald_aspect",
-    name: "Lục Bảo",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_emeraldaspect.png",
+    id: "kda",
+    name: "K/DA",
+    icon: "🎤",
     type: "origin",
-    description:
-      "Kéo một đồng minh vào Taric mạnh nhất của bạn để ghép đôi họ, ban cho đồng minh các hiệu ứng mạnh mẽ từ Kỹ Năng của Taric.",
-    color: "from-emerald-300 to-green-700",
+    description: "Phát hành bài hát theo tổng cấp sao K/DA; buff theo số bài.",
+    color: "from-pink-400 to-purple-800",
     breakpoints: [
-      { count: 1, description: "Unique" }
+      { count: 3, description: "POP/STARS: -10% Mana skill" },
+      { count: 5, description: "Thêm song" },
+      { count: 7, description: "Thêm song" },
+      { count: 10, description: "Thêm song" },
+      { count: 13, description: "Thêm song" },
+      { count: 15, description: "Thêm song" },
+      { count: 21, description: "Prismatic: K/DA 4★" }
     ],
   },
   {
-    id: "fae",
-    name: "Tiên Linh",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_fae.png",
+    id: "pentakill",
+    name: "Pentakill",
+    icon: "🎸",
     type: "origin",
-    description:
-      "Sát thương, hồi máu và tạo lá chắn của đội bạn sẽ thu hút các Pix. Mỗi Pix sẽ tăng Sức Mạnh Công Kích và Sức Mạnh Phép Thuật cho các tướng Tiên Linh, và sau khi họ tụt xuống dưới @HealThreshold*100@% Máu, họ sẽ hồi máu với mỗi Pix. . . Sau...",
-    color: "from-sky-300 to-blue-600",
+    description: "AD + AP; địch máu thấp bị execute và thay bằng ghoul đồng minh.",
+    color: "from-zinc-400 to-red-900",
     breakpoints: [
-      { count: 2, description: "Bronze: ADAP 5.0, Heal 200%" },
-      { count: 4, description: "Gold: ADAP 8.0, Heal 400%" }
+      { count: 3, description: "AD/AP + execute nhẹ" },
+      { count: 5, description: "Execute mạnh hơn" },
+      { count: 7, description: "Prismatic quest" }
     ],
   },
   {
-    id: "flora_fatalis",
-    name: "Thực Vật",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_florafatalis.png",
+    id: "rb",
+    name: "R&B",
+    icon: "💜",
     type: "origin",
-    description:
-      "Các tướng Thực Vật thu hoạch kẻ địch khi tham gia hạ gục, nhận: ời hồi lại @PercentHeal*100@% Máu tối đa cho đồng minh có lượng Máu thấp nhất.",
-    color: "from-green-400 to-emerald-900",
+    description: "Giảm sát thương skill nhận vào; Mel–Rell soul-link ở mốc 2.",
+    color: "from-violet-300 to-indigo-800",
     breakpoints: [
-      { count: 1, description: "Bronze: Mana 10.0" },
-      { count: 2, description: "Gold: PercentHeal 8%" }
+      { count: 1, description: "Giảm sát thương skill nhận vào" },
+      { count: 2, description: "Soul-link Mel ↔ Rell" }
     ],
   },
   {
-    id: "greenfather",
-    name: "Thụ Thần",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_greenfather.png",
+    id: "rock",
+    name: "Rock",
+    icon: "🤘",
     type: "origin",
-    description:
-      "Nhận @SeedsPerCast@ hạt giống khi Ivern mạnh nhất của bạn thi triển, cộng thêm @CombatStartSeeds@ mỗi giao tranh. Ivern dùng @SeedsToGrowHex@ hạt giống để nuôi lớn 1 ô trên bàn đấu của bạn, trao hiệu ứng cộng thêm cho đơn vị đứng trên ô đó. Hạt Giống: 0 / @SeedsToGrowHex@ Hệ Sinh Thái Hiện Tại:",
-    color: "from-green-300 to-lime-800",
+    description: "Triệu hồi Infernal Idol scale theo Rock champions.",
+    color: "from-orange-500 to-stone-900",
     breakpoints: [
-      { count: 1, description: "Unique" }
+      { count: 3, description: "Summon Infernal Idol" },
+      { count: 4, description: "Idol mạnh hơn" },
+      { count: 5, description: "Heal từ Rock damage" },
+      { count: 7, description: "Blast định kỳ" }
     ],
   },
   {
-    id: "inferno",
-    name: "Hỏa Ngục",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_inferno.png",
+    id: "true_damage",
+    name: "True Damage",
+    icon: "💎",
     type: "origin",
-    description:
-      "Sát thương từ tướng Hỏa Ngục sẽ gây Thiêu Đốt và Vết Thương Sâu lên kẻ địch trong @Duration@ giây. Thiêu Đốt từ Hỏa Ngục cộng dồn với các hiệu ứng Thiêu Đốt khác. g Sâu @WoundPercent@% hàng không chứa tướng Hỏa Ng...",
-    color: "from-orange-500 to-red-800",
+    description: "A-Side thắng / B-Side thua farm Bling; cash-out phần thưởng định kỳ.",
+    color: "from-cyan-300 to-blue-800",
     breakpoints: [
-      { count: 2, description: "Bronze: HPBurnPerSecond 100%, WoundPercent 33.0" },
-      { count: 3, description: "Silver: LuckySlotCount 100%" },
-      { count: 5, description: "Gold: HPBurnPerSecond 200%, LuckySlotCount 200%" },
-      { count: 7, description: "Gold: HPBurnPerSecond 300%, LuckySlotCount 400%" }
+      { count: 3, description: "A/B Side Bling" },
+      { count: 5, description: "Bling / heal / XP mạnh hơn" }
     ],
   },
   {
-    id: "lunar",
-    name: "Mặt Trăng",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_lunar.png",
-    type: "origin",
-    description:
-      "Các tướng Mặt Trăng và đồng minh liền kề nhận Tốc Độ Đánh và Sức Mạnh Phép Thuật. Các tướng Mặt Trăng nhận thêm @LunarMultiplier*100@%. yPower*100@% %i:scaleAP% yPower*100@% %i:scaleAP% ...",
-    color: "from-indigo-300 to-slate-800",
-    breakpoints: [
-      { count: 2, description: "Bronze: AbilityPower 7%, AttackSpeed 7%" },
-      { count: 3, description: "Silver: AbilityPower 10%, AttackSpeed 10%" },
-      { count: 4, description: "Silver: AbilityPower 14%, AttackSpeed 14%" },
-      { count: 5, description: "Gold: AbilityPower 18%, AttackSpeed 18%" }
-    ],
-  },
-  {
-    id: "monolith",
-    name: "Cự Thạch",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_monolith.png",
-    type: "origin",
-    description:
-      "Tướng Cự Thạch tăng @Resists@ Giáp và Kháng Phép với mỗi kẻ địch đang nhắm vào họ.",
-    color: "from-slate-500 to-zinc-800",
-    breakpoints: [
-      { count: 1, description: "Unique" }
-    ],
-  },
-  {
-    id: "old_growth",
-    name: "Cổ Thụ",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_oldgrowth.png",
-    type: "origin",
-    description:
-      "Mỗi khi một kẻ địch trong @UniqueTraitHexRange@ ô bị hạ gục, tướng Cổ Thụ mạnh nhất của bạn nhận @UniqueTraitHealthPerStack@ Máu tối đa vĩnh viễn. Hiện tại: 0",
-    color: "from-stone-500 to-amber-900",
-    breakpoints: [
-      { count: 1, description: "Unique" }
-    ],
-  },
-  {
-    id: "primal",
-    name: "Nguyên Sinh",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_primal.png",
-    type: "origin",
-    description:
-      "Chọn 1 trong 4 Phước Lành Nguyên Sinh.",
-    color: "from-orange-400 to-stone-800",
-    breakpoints: [
-      { count: 2, description: "Bronze" },
-      { count: 4, description: "Gold" }
-    ],
-  },
-  {
-    id: "riftbeast",
-    name: "Quái Rừng",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_riftbeast.png",
-    type: "origin",
-    description:
-      "độc nhất cho một tướng Quái Rừng ng tiếp theo của bạn sẽ tràn ngập tướng Quái Rừng. , tướng Quái Rừng tăng trưởng và nhận @CapstoneAD*100@% %i:scaleAD% @Capstone...",
-    color: "from-emerald-500 to-teal-900",
-    breakpoints: [
-      { count: 3, description: "Bronze" },
-      { count: 5, description: "Silver: OverrunCombats 300%" },
-      { count: 7, description: "Gold: CapstoneAD 6%, CapstoneAP 6%, CapstoneArmor 5.0" },
-      { count: 10, description: "Gold: TeamSize 200%" }
-    ],
-  },
-  {
-    id: "rival",
-    name: "Khắc Tinh",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_rival.png",
-    type: "origin",
-    description:
-      "ắc Tinh. Tướng Khắc Tinh thu thập điểm tham gia hạ gục, nhận 3 điểm nếu tham gia hạ gục một tướng Khắc Tinh khác. hạ gục, nhận 3 điểm nếu tham gia hạ gục một tướng Khắc Tinh khác. Tham gia hạ gục sẽ tiến hóa Kha'Z...",
-    color: "from-orange-500 to-red-700",
-    breakpoints: [
-      { count: 1, description: "Gold" },
-      { count: 1, description: "Bronze: RengarADPerStack 0%, RengarADStackReq 30.0, RengarGold 200%" },
-      { count: 2, description: "Gold" }
-    ],
-  },
-  {
-    id: "solar",
-    name: "Mặt Trời",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_solar.png",
-    type: "origin",
-    description:
-      "Ratio*100@% Máu tối đa và gây @BonusMagicDamage*100@% sát thương phép cộng thêm. Nhận thêm hiệu ứng bổ sung với mỗi tướng 3 sao độc nhất: 1: Tăng lá chắn và sát thương phép thêm @PercentIncreasePer3Star*100@% với mỗi tướng 3 sao. @NumThreeStarThreshold1@: @Threshol...",
-    color: "from-yellow-300 to-amber-700",
-    breakpoints: [
-      { count: 3, description: "Gold: BonusMagicDamage 7%, NumThreeStarThreshold1 300%, NumThreeStarThreshold2 5.0" }
-    ],
-  },
-  {
-    id: "sprykin",
-    name: "Tinh Nghịch",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_sprykin.png",
-    type: "origin",
-    description:
-      "Nhận Lông Xù Khổng Lồ. Thả một tướng Tinh Nghịch lên LXKL để chọn làm Kỵ Sĩ. i:scaleHealth% và @AttackSpeedIncrease*100@% %i:scaleAS% AttackSpeedIncrease*100@% %i:scaleAS%, và @TeamwideRatio*100@% Kỹ năng của LXKL...",
-    color: "from-amber-300 to-orange-600",
-    breakpoints: [
-      { count: 3, description: "Bronze: AttackSpeedIncrease 15%, HealthIncrease 15%" },
-      { count: 5, description: "Silver: AttackSpeedIncrease 35%, HealthIncrease 40%, TeamwideRatio 50%" },
-      { count: 7, description: "Gold: AttackSpeedIncrease 45%, HealthIncrease 45%, TeamwideRatio 100%" }
-    ],
-  },
-  {
-    id: "thornmaiden",
-    name: "Vườn Gai",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_zyraorigin.png",
-    type: "origin",
-    description:
-      "Đội của bạn nhận @BaseDurability*100@% Chống Chịu, tăng lên thành @IncreasedDurability*100@% nếu có tối thiểu @PlantNumThreshold@ cây của Zyra đang còn sống.",
-    color: "from-green-500 to-rose-800",
-    breakpoints: [
-      { count: 1, description: "Unique" }
-    ],
-  },
-  {
-    id: "adaptor",
-    name: "Thích Ứng",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_adaptor.png",
+    id: "arcanist",
+    name: "Pháp Sư",
+    icon: "🔮",
     type: "class",
-    description:
-      "Thiên Phú: Kỹ năng của tướng Thích Ứng sẽ thay đổi tùy theo việc Sức Mạnh Công Kích hay Sức Mạnh Phép Thuật của họ cao hơn. Tướng Thích Ứng nhận thêm Sức Mạnh Phép Thuật hoặc Sức Mạnh Công Kích, tùy vào chỉ số nào cao hơn. Gain*100@% HOẶC ...",
-    color: "from-cyan-400 to-blue-700",
+    description: "Tăng AP cả đội, mạnh hơn trên Arcanist.",
+    color: "from-violet-400 to-indigo-700",
     breakpoints: [
-      { count: 2, description: "Bronze: AD/AP 25%" },
-      { count: 3, description: "Silver: AD/AP 35%" },
-      { count: 4, description: "Gold: AD/AP 50%" }
+      { count: 2, description: "AP đội" },
+      { count: 4, description: "AP mạnh hơn" },
+      { count: 6, description: "AP tối đa" }
     ],
   },
   {
-    id: "apex_predator",
-    name: "Bá Chủ",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_apexpredator.png",
+    id: "bodyguard",
+    name: "Vệ Sĩ",
+    icon: "🛡️",
     type: "class",
-    description:
-      "Rồng Ngàn Tuổi chiếm 2 vị trí đội hình và tăng thêm 2 mốc vào tộc/hệ Quái Rừng.",
-    color: "from-red-500 to-black",
+    description: "Giáp/MR cả đội khi còn Bodyguard sống.",
+    color: "from-sky-400 to-slate-700",
     breakpoints: [
-      { count: 1, description: "Unique" }
+      { count: 2, description: "Giáp/MR đội" },
+      { count: 4, description: "Kháng mạnh hơn" },
+      { count: 6, description: "Kháng tối đa" }
     ],
   },
   {
-    id: "brawler",
-    name: "Đấu Sĩ",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_brawler.png",
+    id: "choreographer",
+    name: "Biên Đạo",
+    icon: "💃",
     type: "class",
-    description:
-      "Đội của bạn nhận thêm @BrawlerTeamHealth@ Máu tối đa. Tướng Đấu Sĩ nhận được nhiều hơn. lth% lth% lth%",
-    color: "from-amber-500 to-orange-800",
+    description: "Khiên 2 hàng trước; Damage Amp hàng sau.",
+    color: "from-pink-300 to-rose-700",
     breakpoints: [
-      { count: 2, description: "Bronze: BrawlerHealthPercent 25%" },
-      { count: 4, description: "Silver: BrawlerHealthPercent 40%" },
-      { count: 6, description: "Gold: BrawlerHealthPercent 65%" }
+      { count: 2, description: "Khiên trước / DA sau" },
+      { count: 3, description: "Mạnh hơn" },
+      { count: 4, description: "Mạnh hơn" },
+      { count: 5, description: "Tối đa" }
     ],
   },
   {
-    id: "defender",
-    name: "Vệ Quân",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_defender.png",
+    id: "collab",
+    name: "Collab",
+    icon: "🤝",
     type: "class",
-    description:
-      "Đội của bạn nhận @NonDefenderDefenseGain@ Giáp và Kháng Phép. Tướng Vệ Quân nhận được nhiều hơn. enderDefenseGain@",
-    color: "from-sky-400 to-cyan-800",
+    description: "AD/AP + copy tướng; danh sách Collab đổi mỗi ván.",
+    color: "from-teal-300 to-cyan-700",
     breakpoints: [
-      { count: 2, description: "Bronze: DefenderDefenseGain 25.0" },
-      { count: 4, description: "Silver: DefenderDefenseGain 60.0" },
-      { count: 6, description: "Gold: DefenderDefenseGain 120.0" }
+      { count: 3, description: "AD/AP + copies" },
+      { count: 5, description: "Mạnh hơn" }
     ],
   },
   {
-    id: "executioner",
-    name: "Đao Phủ",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_executioner.png",
+    id: "encore",
+    name: "Encore",
+    icon: "🔁",
     type: "class",
-    description:
-      "ritChance*100@% Tỉ Lệ Chí Mạng. thêm @BonusBleedPercent*100@% sát thương chuẩn trong @BleedDuration@ giây. eedPercent*100@%.",
-    color: "from-rose-500 to-red-900",
+    description: "Thêm projectile kỹ năng yếu hơn.",
+    color: "from-fuchsia-300 to-pink-700",
     breakpoints: [
-      { count: 2, description: "Bronze: CritChance 15%" },
-      { count: 3, description: "Silver: BleedDuration 300%, BonusBleedPercent 30%" },
-      { count: 4, description: "Gold: BonusBleedPercent 40%" }
+      { count: 2, description: "Thêm projectile" },
+      { count: 4, description: "Projectile mạnh hơn" }
     ],
   },
   {
-    id: "hunter",
-    name: "Thợ Săn",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_hunter.png",
+    id: "frontman",
+    name: "Frontman",
+    icon: "🧍",
     type: "class",
-    description:
-      "Tướng Thợ Săn nhận Sức Mạnh Công Kích. Nếu tướng Thợ Săn không đổi mục tiêu trong @HunterDuration@ giây, họ nhận thêm @DamageAmp*100@% Khuếch Đại Sát Thương. ) @HunterAD*100@% %i:scaleAD% ) @HunterAD*100@% %i:scal...",
-    color: "from-lime-400 to-green-700",
+    description: "Máu cả đội; mạnh hơn sau khi cast.",
+    color: "from-amber-400 to-orange-800",
     breakpoints: [
-      { count: 2, description: "Bronze: HunterAD 20%" },
-      { count: 3, description: "Silver: HunterAD 30%" },
-      { count: 4, description: "Silver: HunterAD 45%" },
-      { count: 5, description: "Gold: HunterAD 65%" }
+      { count: 2, description: "HP đội" },
+      { count: 4, description: "HP sau cast" },
+      { count: 6, description: "Tối đa" }
     ],
   },
   {
-    id: "invoker",
-    name: "Thuật Sĩ",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_invoker.png",
+    id: "hitmaker",
+    name: "Hitmaker",
+    icon: "🎯",
     type: "class",
-    description:
-      "Đội của bạn được tăng Hồi Năng Lượng, tướng Thuật Sĩ nhận được nhiều hơn. nvokerManaBonus@ %i:scaleManaRegen% nvokerManaBonus@ %i:scaleManaRegen% nvokerManaBonus...",
-    color: "from-violet-400 to-purple-700",
+    description: "AD; mạnh nhất trên unit nhiều đồ nhất.",
+    color: "from-yellow-400 to-red-600",
     breakpoints: [
-      { count: 2, description: "Bronze: InvokerManaBonus 300%, TeamManaRegen 100%" },
-      { count: 3, description: "Silver: InvokerManaBonus 400%, TeamManaRegen 100%" },
-      { count: 4, description: "Silver: InvokerManaBonus 6.0, TeamManaRegen 200%" },
-      { count: 5, description: "Gold: InvokerManaBonus 9.0, TeamManaRegen 200%" }
+      { count: 2, description: "AD" },
+      { count: 4, description: "AD mạnh cho unit nhiều đồ" }
     ],
   },
   {
     id: "juggernaut",
     name: "Dũng Sĩ",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_juggernaut.png",
+    icon: "💪",
     type: "class",
-    description:
-      "Đội của bạn nhận Chống Chịu. Tướng Dũng Sĩ nhận được nhiều hơn. @JuggernautDurability*100@% %i:scaleDR% @JuggernautDurability*100@% %i:scaleDR% @JuggernautDurabi...",
+    description: "Durability tăng khi thiếu máu.",
     color: "from-stone-400 to-stone-800",
     breakpoints: [
-      { count: 2, description: "Bronze: JuggernautDurability 20%, TeamDurability 4%" },
-      { count: 4, description: "Silver: JuggernautDurability 30%, TeamDurability 6%" },
-      { count: 6, description: "Gold: JuggernautDurability 40%, TeamDurability 8%" }
+      { count: 2, description: "Durability thiếu máu" },
+      { count: 4, description: "Mạnh hơn" },
+      { count: 6, description: "Tối đa" }
     ],
   },
   {
-    id: "rapidfire",
-    name: "Liên Kích",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_rapidfire.png",
+    id: "manager",
+    name: "Manager",
+    icon: "📌",
     type: "class",
-    description:
-      "Đội của bạn nhận @TeamAS*100@% Tốc Độ Đánh. Các tướng Liên Kích nhận thêm sau mỗi đòn đánh, tối đa @MaxStacks@ cộng dồn. Đánh Đánh Đánh ...",
-    color: "from-yellow-400 to-orange-600",
+    description: "Spotlight Hex buff tướng đứng trong ô.",
+    color: "from-lime-300 to-green-700",
     breakpoints: [
-      { count: 2, description: "Bronze: ASPerAttack 3%" },
-      { count: 3, description: "Silver: ASPerAttack 5%" },
-      { count: 4, description: "Silver: ASPerAttack 9%" },
-      { count: 5, description: "Gold: ASPerAttack 15%" }
+      { count: 2, description: "Spotlight Hex" },
+      { count: 3, description: "Buff mạnh hơn" },
+      { count: 4, description: "Tối đa" }
     ],
   },
   {
-    id: "ravager",
-    name: "Tàn Phá",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_ravager.png",
+    id: "prodigy",
+    name: "Thần Đồng",
+    icon: "🌟",
     type: "class",
-    description:
-      "Tướng Tàn Phá nhận @Omnivamp*100@% Hút Máu Toàn Phần. Ngoài ra, tướng Tàn Phá sẽ gây thêm sát thương, tăng gấp đôi khi tấn công kẻ địch còn dưới @EnemyHealthThreshold*100@% Máu. g Cộng Thêm g Cộng Thêm (@MinUnits@...",
-    color: "from-red-400 to-rose-800",
+    description: "Hồi Mana cả đội.",
+    color: "from-cyan-300 to-blue-600",
     breakpoints: [
-      { count: 2, description: "Bronze: BonusDamagePercentBase 12%" },
-      { count: 4, description: "Silver: BonusDamagePercentBase 25%" },
-      { count: 6, description: "Gold: BonusDamagePercentBase 40%" }
+      { count: 2, description: "Mana regen" },
+      { count: 3, description: "Mạnh hơn" },
+      { count: 4, description: "Mạnh hơn" },
+      { count: 5, description: "Tối đa" }
     ],
   },
   {
-    id: "spellweaver",
-    name: "Thuật Sư",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_spellweaver.png",
+    id: "renegade",
+    name: "Renegade",
+    icon: "🗡️",
     type: "class",
-    description:
-      "Đội của bạn nhận @TeamwideAP*100@% Sức Mạnh Phép Thuật. Các tướng Thuật Sư nhận được nhiều hơn, và nhận thêm Sức Mạnh Phép Thuật mỗi khi một tướng Thuật Sư thi triển Kỹ Năng. erCast*100@% %i:scaleAP% mỗi lần thi triển ...",
-    color: "from-fuchsia-400 to-pink-700",
+    description: "Crit Chance + Crit Damage.",
+    color: "from-red-400 to-rose-900",
     breakpoints: [
-      { count: 2, description: "Bronze: APPerCast 1%, SpellweaverAP 10%" },
-      { count: 4, description: "Silver: APPerCast 1%, SpellweaverAP 30%" },
-      { count: 6, description: "Gold: APPerCast 2%, SpellweaverAP 55%" }
+      { count: 2, description: "Crit" },
+      { count: 3, description: "Crit mạnh hơn" },
+      { count: 4, description: "Mạnh hơn" },
+      { count: 5, description: "Tối đa" }
     ],
   },
   {
-    id: "summoner",
-    name: "Triệu Hồi",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_summoner.png",
+    id: "slayer",
+    name: "Slayer",
+    icon: "⚔️",
     type: "class",
-    description:
-      "Tướng Triệu Hồi cường hóa các đơn vị triệu hồi của mình theo nhiều cách khác nhau. Yorick: +@HealthMult*100@% Máu Azir: +@DamageMult*100@% Sát Thương Chim Mẹ: +@DamageMult*100@% Sát Thương Zyra: +@NumExtraAttacks@ Đòn Đánh Từ Cây Tăng mỗi hiệu ứng thêm 50%",
-    color: "from-teal-400 to-cyan-800",
+    description: "AS + Omnivamp.",
+    color: "from-rose-500 to-red-900",
     breakpoints: [
-      { count: 2, description: "Bronze" },
-      { count: 3, description: "Gold" }
+      { count: 2, description: "AS + Omnivamp" },
+      { count: 4, description: "Mạnh hơn" },
+      { count: 6, description: "Tối đa" }
     ],
   },
   {
-    id: "vanguard",
-    name: "Tiên Phong",
-    icon: "https://raw.communitydragon.org/latest/game/assets/ux/traiticons/trait_icon_18_vanguard.png",
+    id: "swiftstriker",
+    name: "Swiftstriker",
+    icon: "💨",
     type: "class",
-    description:
-      "Khi Bắt đầu giao tranh và khi xuống dưới @HealthThreshold*100@% Máu , tướng Tiên Phong nhận Lá Chắn theo Máu tối đa trong @ShieldDuration@ giây. Units@) @MaxHealthShield*100@% Máu tối đa . Tăng @DurabilityIncrease*100@%...",
-    color: "from-blue-400 to-indigo-800",
+    description: "AS cả đội; Swiftstriker cộng dồn thêm.",
+    color: "from-sky-300 to-indigo-600",
     breakpoints: [
-      { count: 2, description: "Bronze: MaxHealthShield 18%" },
-      { count: 4, description: "Silver: MaxHealthShield 32%" },
-      { count: 6, description: "Gold: DurabilityIncrease 5%, MaxHealthShield 42%" }
+      { count: 2, description: "AS đội" },
+      { count: 3, description: "Stack Swiftstriker" },
+      { count: 4, description: "Mạnh hơn" },
+      { count: 5, description: "Tối đa" }
+    ],
+  },
+  {
+    id: "trickshot",
+    name: "Trickshot",
+    icon: "🎱",
+    type: "class",
+    description: "Đòn đánh/kỹ năng ricochet.",
+    color: "from-emerald-300 to-teal-700",
+    breakpoints: [
+      { count: 2, description: "Ricochet" },
+      { count: 3, description: "Mạnh hơn" },
+      { count: 4, description: "Tối đa" }
+    ],
+  },
+  {
+    id: "indie",
+    name: "Indie",
+    icon: "🎹",
+    type: "origin",
+    description: "Seraphine: sau combat nhận tướng; evolve khi 3★.",
+    color: "from-violet-300 to-fuchsia-600",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "emo",
+    name: "Emo",
+    icon: "🖤",
+    type: "origin",
+    description: "Amumu: Giáp/MR khi không có đồng minh kề.",
+    color: "from-zinc-500 to-black",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "composer",
+    name: "Composer",
+    icon: "🎼",
+    type: "origin",
+    description: "Malzahar: Instrument trong shop; đủ 5 + damage → unlock Baron.",
+    color: "from-indigo-300 to-purple-800",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "country",
+    name: "Country",
+    icon: "🤠",
+    type: "origin",
+    description: "Alistar: Durability khi đủ bonus HP.",
+    color: "from-amber-400 to-yellow-800",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "synthwave",
+    name: "Synthwave",
+    icon: "🌆",
+    type: "origin",
+    description: "Garen: Khiên từ healing/shield đã nhận.",
+    color: "from-pink-400 to-cyan-600",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "freestyle",
+    name: "Freestyle",
+    icon: "🕺",
+    type: "origin",
+    description: "Akali True Damage: vàng A-Side / hồi HP B-Side.",
+    color: "from-yellow-300 to-fuchsia-700",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "record_mogul",
+    name: "Record Mogul",
+    icon: "📀",
+    type: "origin",
+    description: "Dr. Mundo: Record Contracts tăng Damage Amp.",
+    color: "from-amber-300 to-stone-800",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "melodic_heart",
+    name: "Melodic Heart",
+    icon: "💗",
+    type: "origin",
+    description: "Gwen: sương mù không thể bị auto nhắm.",
+    color: "from-rose-300 to-violet-700",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "windblessed",
+    name: "Windblessed",
+    icon: "🌪️",
+    type: "origin",
+    description: "Janna: lốc knock-up đầu combat.",
+    color: "from-sky-200 to-teal-600",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "eight_bit",
+    name: "8-Bit",
+    icon: "👾",
+    type: "origin",
+    description: "Miss Fortune: phá high score sát thương nhận thưởng.",
+    color: "from-lime-300 to-green-800",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "mariachi",
+    name: "Mariachi",
+    icon: "🎺",
+    type: "origin",
+    description: "Nidalee: đổi form Người / Báo.",
+    color: "from-orange-400 to-red-700",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "disco",
+    name: "Disco",
+    icon: "🪩",
+    type: "origin",
+    description: "Nunu: hồi máu đội rồi tăng AS.",
+    color: "from-pink-400 to-yellow-400",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "beat_master",
+    name: "Beat Master",
+    icon: "🥁",
+    type: "origin",
+    description: "Rell: mount up và full heal khi máu thấp.",
+    color: "from-violet-400 to-indigo-900",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "hype_man",
+    name: "Hype Man",
+    icon: "📣",
+    type: "origin",
+    description: "Teemo: thêm Hype Hyperpop từ sát thương.",
+    color: "from-yellow-300 to-pink-600",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "tango",
+    name: "Tango",
+    icon: "💃",
+    type: "origin",
+    description: "Twisted Fate: partner nhận AS + Burn/Wound.",
+    color: "from-red-400 to-rose-700",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "goth",
+    name: "Goth",
+    icon: "🦇",
+    type: "origin",
+    description: "Zeri: hút AD từ mục tiêu đầu tiên.",
+    color: "from-zinc-400 to-purple-950",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "one_monster_band",
+    name: "One Monster Band",
+    icon: "🐉",
+    type: "origin",
+    description: "Baron: chiếm 2 slot, cướp chỉ số địch.",
+    color: "from-green-600 to-black",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "boy_band",
+    name: "Boy Band",
+    icon: "👥",
+    type: "origin",
+    description: "Rakan: clone placeable copy đồ Completed/Radiant.",
+    color: "from-sky-300 to-blue-700",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
+    ],
+  },
+  {
+    id: "producer",
+    name: "Producer",
+    icon: "🎚️",
+    type: "origin",
+    description: "Sona: nhận trait của band bạn chọn.",
+    color: "from-amber-300 to-violet-700",
+    breakpoints: [
+      { count: 1, description: "Trait đặc trưng" }
     ],
   },
 ];

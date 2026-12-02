@@ -34,11 +34,11 @@ export function Navbar() {
                   <span className="text-amber-400">META</span>
                 </h1>
                 <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40">
-                  MÙA 18 RỪNG HUYỄN BÍ · 18.1d
+                  MÙA 19 PRISMATIC TOUR · 19.1
                 </span>
               </div>
               <p className="text-xs text-slate-400">
-                Top Đội Hình Cực Mạnh • Sơ Đồ Ô Hex • Trang Bị BiS • Wisp •
+                Top Đội Hình Cực Mạnh • Sơ Đồ Ô Hex • Trang Bị BiS • Unlockable •
                 Thống Kê Winrate
               </p>
             </div>
